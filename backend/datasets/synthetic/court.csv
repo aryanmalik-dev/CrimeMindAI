@@ -1,0 +1,21 @@
+CourtID,CourtName,DistrictID,StateID,Active
+1,Bengaluru Urban District Court,1,1,1
+2,Bengaluru Rural District Court,2,1,1
+3,Mysuru District Court,3,1,1
+4,Mangaluru District Court,4,1,1
+5,Hubballi-Dharwad District Court,5,1,1
+6,Belagavi District Court,6,1,1
+7,Shivamogga District Court,7,1,1
+8,Tumakuru District Court,8,1,1
+9,Ballari District Court,9,1,1
+10,Kalaburagi District Court,10,1,1
+11,Raichur District Court,11,1,1
+12,Bidar District Court,12,1,1
+13,Koppal District Court,13,1,1
+14,Chikkamagaluru District Court,14,1,1
+15,Hassan District Court,15,1,1
+16,Mandya District Court,16,1,1
+17,Kodagu District Court,17,1,1
+18,Vijayapura District Court,18,1,1
+19,Davanagere District Court,19,1,1
+20,Udupi District Court,20,1,1

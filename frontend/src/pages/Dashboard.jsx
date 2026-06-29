@@ -1,11 +1,12 @@
 import Layout from "../components/Layout";
+import PageHeader from "../components/PageHeader";
+import StatCard from "../components/StatCard";
+import ChartCard from "../components/ChartCard";
 import {
   Activity,
   AlertTriangle,
-  ArrowUpRight,
   BadgeAlert,
   ShieldCheck,
-  Sparkles,
 } from "lucide-react";
 import {
   Area,
@@ -62,66 +63,29 @@ const watchlist = [
   "Forensic review queued for high-priority fraud case",
 ];
 
-function StatCard({ label, value, delta, icon: Icon }) {
-  return (
-    <article className="rounded-3xl border border-white/10 bg-white/[0.04] p-5 shadow-[0_24px_80px_rgba(0,0,0,0.25)] backdrop-blur">
-      <div className="flex items-start justify-between gap-4">
-        <div>
-          <p className="text-sm text-slate-400">{label}</p>
-          <p className="mt-3 text-3xl font-semibold tracking-tight text-white">{value}</p>
-        </div>
-        <div className="rounded-2xl border border-cyan-400/15 bg-cyan-400/10 p-3 text-cyan-300">
-          <Icon className="h-5 w-5" />
-        </div>
-      </div>
-      <div className="mt-4 flex items-center gap-2 text-sm text-emerald-300">
-        <ArrowUpRight className="h-4 w-4" />
-        <span>{delta} from last month</span>
-      </div>
-    </article>
-  );
-}
-
-function ChartCard({ title, subtitle, children, className = "" }) {
-  return (
-    <section className={`rounded-3xl border border-white/10 bg-white/[0.04] p-5 shadow-[0_24px_80px_rgba(0,0,0,0.25)] ${className}`}>
-      <div className="mb-4 flex items-start justify-between gap-4">
-        <div>
-          <h2 className="text-lg font-semibold text-white">{title}</h2>
-          <p className="mt-1 text-sm text-slate-400">{subtitle}</p>
-        </div>
-        <Sparkles className="h-5 w-5 text-cyan-300" />
-      </div>
-      <div className="h-80">{children}</div>
-    </section>
-  );
-}
-
 function Dashboard() {
   return (
     <Layout>
       <div className="space-y-6">
-        <section className="overflow-hidden rounded-[2rem] border border-white/10 bg-gradient-to-br from-cyan-500/12 via-slate-900 to-indigo-500/15 p-6 shadow-[0_30px_120px_rgba(0,0,0,0.35)] sm:p-8">
-          <div className="max-w-3xl">
-            <p className="text-xs uppercase tracking-[0.35em] text-cyan-300/80">Executive intelligence dashboard</p>
-            <h1 className="mt-3 text-3xl font-semibold tracking-tight text-white sm:text-5xl">
-              CrimeMind AI command center
-            </h1>
-            <p className="mt-4 max-w-2xl text-sm leading-7 text-slate-300 sm:text-base">
-              Monitor FIR volume, prioritize investigations, and spot emerging crime patterns with a clean
-              operator-first interface.
-            </p>
-          </div>
-        </section>
+        <PageHeader
+          title="CrimeMind AI command center"
+          subtitle="Monitor FIR volume, prioritize investigations, and spot emerging crime patterns with a clean operator-first interface."
+        />
 
         <section className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
           {kpis.map((item) => (
-            <StatCard key={item.label} {...item} />
+            <StatCard
+              key={item.label}
+              title={item.label}
+              value={item.value}
+              icon={item.icon}
+              trend={`${item.delta} from last month`}
+            />
           ))}
         </section>
 
         <section className="grid gap-6 xl:grid-cols-[2fr_1fr]">
-          <ChartCard title="Crime Trends" subtitle="Monthly incident volume and escalation velocity">
+          <ChartCard title="Crime Trends">
             <ResponsiveContainer width="100%" height="100%">
               <AreaChart data={crimeTrends}>
                 <defs>
@@ -146,7 +110,7 @@ function Dashboard() {
             </ResponsiveContainer>
           </ChartCard>
 
-          <ChartCard title="Live Watchlist" subtitle="Priority intelligence signals">
+          <ChartCard title="Live Watchlist">
             <div className="space-y-3">
               {watchlist.map((item, index) => (
                 <div key={item} className="flex items-start gap-3 rounded-2xl border border-white/8 bg-slate-900/70 p-4">
@@ -162,7 +126,7 @@ function Dashboard() {
         </section>
 
         <section className="grid gap-6 xl:grid-cols-2">
-          <ChartCard title="Crime by District" subtitle="Case density across monitored districts">
+          <ChartCard title="Crime by District">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={districtData}>
                 <CartesianGrid stroke="rgba(255,255,255,0.08)" strokeDasharray="3 3" vertical={false} />
@@ -181,7 +145,7 @@ function Dashboard() {
             </ResponsiveContainer>
           </ChartCard>
 
-          <ChartCard title="Crime by Category" subtitle="Distribution of incident types">
+          <ChartCard title="Crime by Category">
             <ResponsiveContainer width="100%" height="100%">
               <PieChart>
                 <Tooltip

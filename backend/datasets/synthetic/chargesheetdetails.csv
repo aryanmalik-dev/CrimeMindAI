@@ -1,0 +1,5568 @@
+ChargesheetID,CaseMasterID,ChargesheetDate,FinalReport
+1,1,2025-03-14,Submitted
+2,4,2025-10-21,Conviction Recommended
+3,5,2025-09-13,Pending
+4,8,2025-06-03,Submitted
+5,9,2024-11-02,Submitted
+6,10,2025-10-25,Submitted
+7,11,2024-04-18,Conviction Recommended
+8,12,2023-12-01,Submitted
+9,14,2026-01-24,Conviction Recommended
+10,15,2025-09-05,Pending
+11,16,2025-06-17,Pending
+12,17,2023-09-13,Pending
+13,18,2026-03-20,Conviction Recommended
+14,19,2024-11-16,Pending
+15,25,2023-09-26,Conviction Recommended
+16,27,2024-05-08,Pending
+17,28,2024-05-09,Submitted
+18,29,2025-03-11,Submitted
+19,31,2026-06-24,Submitted
+20,32,2026-06-12,Pending
+21,34,2024-11-20,Conviction Recommended
+22,35,2026-02-07,Pending
+23,38,2026-07-01,Pending
+24,39,2024-11-08,Pending
+25,40,2026-05-26,Submitted
+26,42,2026-06-29,Submitted
+27,45,2025-12-09,Submitted
+28,46,2024-05-20,Conviction Recommended
+29,47,2025-05-21,Conviction Recommended
+30,49,2025-09-25,Pending
+31,50,2026-05-07,Pending
+32,51,2025-12-11,Pending
+33,52,2025-08-26,Pending
+34,57,2024-01-31,Conviction Recommended
+35,58,2025-03-20,Pending
+36,60,2025-12-02,Conviction Recommended
+37,64,2024-03-10,Submitted
+38,65,2025-11-26,Pending
+39,67,2024-05-03,Conviction Recommended
+40,69,2025-05-22,Conviction Recommended
+41,71,2026-01-27,Conviction Recommended
+42,73,2023-09-22,Pending
+43,74,2025-04-30,Submitted
+44,75,2026-02-12,Submitted
+45,76,2025-08-09,Conviction Recommended
+46,77,2024-08-15,Submitted
+47,78,2024-11-15,Conviction Recommended
+48,79,2026-10-23,Submitted
+49,80,2025-10-09,Conviction Recommended
+50,81,2025-02-14,Conviction Recommended
+51,83,2024-08-03,Submitted
+52,89,2024-08-09,Pending
+53,91,2024-07-09,Submitted
+54,92,2026-07-27,Submitted
+55,95,2025-10-08,Submitted
+56,97,2026-08-22,Submitted
+57,99,2025-09-02,Pending
+58,100,2026-01-16,Pending
+59,102,2024-04-26,Submitted
+60,103,2026-09-28,Pending
+61,104,2024-08-27,Conviction Recommended
+62,106,2024-11-23,Submitted
+63,107,2026-02-12,Conviction Recommended
+64,108,2024-12-05,Submitted
+65,109,2026-11-26,Conviction Recommended
+66,110,2025-05-29,Submitted
+67,111,2025-05-12,Pending
+68,113,2024-04-17,Pending
+69,114,2024-09-05,Pending
+70,115,2023-11-11,Pending
+71,116,2025-10-13,Submitted
+72,117,2024-07-11,Pending
+73,118,2024-08-17,Pending
+74,120,2026-09-18,Pending
+75,123,2026-08-02,Conviction Recommended
+76,126,2025-03-16,Pending
+77,131,2026-04-09,Pending
+78,132,2023-12-03,Submitted
+79,134,2026-05-15,Submitted
+80,141,2024-03-29,Submitted
+81,142,2023-09-10,Conviction Recommended
+82,144,2025-05-09,Conviction Recommended
+83,146,2023-11-21,Submitted
+84,148,2025-04-19,Conviction Recommended
+85,149,2024-02-23,Pending
+86,151,2023-09-26,Conviction Recommended
+87,155,2024-08-03,Conviction Recommended
+88,156,2026-02-27,Submitted
+89,157,2024-04-23,Pending
+90,158,2025-05-10,Submitted
+91,160,2024-07-26,Submitted
+92,162,2025-03-22,Conviction Recommended
+93,163,2023-11-15,Conviction Recommended
+94,165,2024-04-18,Pending
+95,168,2025-05-02,Submitted
+96,170,2025-12-24,Pending
+97,171,2025-02-26,Pending
+98,172,2025-03-17,Submitted
+99,173,2024-09-29,Conviction Recommended
+100,174,2026-07-28,Pending
+101,175,2024-01-18,Submitted
+102,179,2026-10-10,Pending
+103,182,2024-07-15,Pending
+104,183,2026-02-10,Pending
+105,184,2026-05-29,Conviction Recommended
+106,191,2026-10-03,Conviction Recommended
+107,194,2023-11-15,Submitted
+108,195,2024-08-24,Pending
+109,196,2025-06-23,Conviction Recommended
+110,197,2025-09-11,Pending
+111,199,2025-06-04,Submitted
+112,201,2025-06-12,Pending
+113,207,2025-10-12,Conviction Recommended
+114,210,2024-06-09,Conviction Recommended
+115,211,2024-05-29,Pending
+116,212,2026-06-27,Pending
+117,213,2026-06-05,Conviction Recommended
+118,214,2024-04-27,Submitted
+119,215,2024-05-09,Submitted
+120,216,2024-05-14,Pending
+121,219,2025-10-11,Conviction Recommended
+122,221,2025-05-17,Pending
+123,222,2026-10-03,Pending
+124,223,2025-10-03,Conviction Recommended
+125,224,2026-10-24,Submitted
+126,226,2025-04-15,Conviction Recommended
+127,230,2024-03-18,Conviction Recommended
+128,233,2025-11-13,Submitted
+129,234,2025-08-10,Conviction Recommended
+130,237,2026-02-08,Pending
+131,239,2024-09-24,Pending
+132,240,2025-02-18,Conviction Recommended
+133,241,2026-04-04,Submitted
+134,242,2024-06-29,Conviction Recommended
+135,243,2023-12-01,Pending
+136,244,2024-01-05,Pending
+137,245,2023-11-21,Pending
+138,247,2024-04-25,Submitted
+139,251,2025-11-09,Conviction Recommended
+140,252,2024-09-22,Submitted
+141,255,2025-12-05,Pending
+142,256,2025-04-06,Conviction Recommended
+143,258,2025-07-07,Conviction Recommended
+144,262,2024-08-05,Pending
+145,266,2024-07-24,Pending
+146,267,2024-03-18,Conviction Recommended
+147,270,2024-09-23,Submitted
+148,271,2026-11-23,Pending
+149,272,2024-04-06,Pending
+150,273,2025-11-22,Conviction Recommended
+151,276,2023-11-13,Conviction Recommended
+152,277,2026-10-12,Conviction Recommended
+153,278,2023-10-13,Submitted
+154,279,2025-09-01,Submitted
+155,283,2025-02-08,Conviction Recommended
+156,287,2025-10-20,Pending
+157,288,2025-08-12,Pending
+158,289,2025-06-19,Conviction Recommended
+159,291,2025-03-28,Submitted
+160,295,2025-10-26,Submitted
+161,300,2026-02-27,Pending
+162,305,2026-07-29,Conviction Recommended
+163,307,2025-01-03,Pending
+164,308,2024-12-01,Submitted
+165,309,2023-11-04,Submitted
+166,310,2023-11-25,Conviction Recommended
+167,312,2026-10-03,Conviction Recommended
+168,313,2025-04-08,Pending
+169,315,2024-01-09,Pending
+170,316,2025-10-26,Submitted
+171,319,2024-04-11,Conviction Recommended
+172,320,2025-03-12,Submitted
+173,322,2024-08-05,Pending
+174,323,2024-10-10,Conviction Recommended
+175,326,2025-07-19,Pending
+176,327,2023-12-01,Submitted
+177,328,2023-12-02,Submitted
+178,331,2023-12-29,Submitted
+179,336,2026-03-01,Submitted
+180,338,2025-03-31,Pending
+181,340,2024-02-06,Submitted
+182,341,2023-12-20,Submitted
+183,342,2025-10-11,Pending
+184,345,2026-05-26,Pending
+185,346,2026-02-25,Conviction Recommended
+186,350,2024-02-29,Conviction Recommended
+187,352,2025-05-08,Pending
+188,353,2026-04-30,Conviction Recommended
+189,355,2025-08-27,Submitted
+190,357,2026-05-27,Submitted
+191,358,2024-05-07,Conviction Recommended
+192,361,2025-11-20,Conviction Recommended
+193,364,2025-06-05,Submitted
+194,366,2026-06-13,Conviction Recommended
+195,368,2023-11-27,Submitted
+196,369,2024-08-09,Pending
+197,370,2024-10-28,Conviction Recommended
+198,371,2025-06-25,Submitted
+199,373,2024-08-03,Submitted
+200,375,2025-12-17,Conviction Recommended
+201,376,2025-05-19,Submitted
+202,377,2025-09-20,Submitted
+203,378,2025-12-09,Conviction Recommended
+204,379,2024-11-29,Submitted
+205,381,2025-10-13,Pending
+206,382,2026-10-18,Submitted
+207,383,2026-04-05,Submitted
+208,384,2025-02-10,Conviction Recommended
+209,386,2024-01-18,Conviction Recommended
+210,387,2025-12-25,Submitted
+211,388,2024-09-03,Submitted
+212,390,2024-09-09,Pending
+213,391,2026-08-01,Pending
+214,393,2025-03-20,Submitted
+215,396,2025-11-03,Conviction Recommended
+216,397,2025-01-05,Conviction Recommended
+217,398,2025-01-18,Conviction Recommended
+218,400,2025-07-16,Pending
+219,403,2024-01-30,Submitted
+220,405,2025-08-29,Pending
+221,406,2024-10-18,Submitted
+222,407,2025-05-30,Submitted
+223,408,2024-02-20,Conviction Recommended
+224,409,2024-07-09,Pending
+225,410,2026-02-08,Submitted
+226,411,2025-04-26,Submitted
+227,414,2026-03-24,Submitted
+228,416,2026-04-26,Pending
+229,417,2026-09-24,Pending
+230,418,2025-01-09,Submitted
+231,421,2024-12-24,Conviction Recommended
+232,423,2024-07-28,Pending
+233,424,2023-10-25,Submitted
+234,425,2025-10-07,Pending
+235,426,2023-12-23,Pending
+236,427,2025-12-01,Pending
+237,428,2026-05-16,Conviction Recommended
+238,431,2025-06-09,Pending
+239,432,2025-05-11,Pending
+240,433,2024-12-21,Pending
+241,435,2026-01-05,Submitted
+242,438,2025-06-29,Pending
+243,443,2024-07-23,Submitted
+244,444,2024-06-22,Conviction Recommended
+245,446,2025-01-28,Pending
+246,449,2026-01-12,Submitted
+247,450,2026-02-08,Conviction Recommended
+248,453,2025-02-16,Submitted
+249,454,2026-05-08,Conviction Recommended
+250,456,2024-10-14,Conviction Recommended
+251,460,2024-11-19,Conviction Recommended
+252,462,2023-11-12,Submitted
+253,463,2025-03-08,Submitted
+254,464,2026-09-25,Conviction Recommended
+255,465,2026-04-22,Submitted
+256,466,2024-09-26,Conviction Recommended
+257,467,2025-07-21,Pending
+258,471,2024-03-09,Conviction Recommended
+259,472,2025-02-17,Submitted
+260,473,2026-05-03,Submitted
+261,475,2023-10-01,Pending
+262,476,2025-02-17,Pending
+263,477,2026-04-11,Submitted
+264,478,2025-02-18,Pending
+265,480,2025-04-08,Submitted
+266,481,2025-04-18,Submitted
+267,482,2026-03-02,Conviction Recommended
+268,485,2024-08-27,Conviction Recommended
+269,486,2025-06-06,Submitted
+270,491,2024-02-03,Conviction Recommended
+271,492,2024-01-03,Submitted
+272,495,2024-10-18,Conviction Recommended
+273,497,2026-04-14,Submitted
+274,498,2026-03-01,Submitted
+275,499,2026-11-22,Conviction Recommended
+276,500,2026-04-05,Pending
+277,503,2024-01-09,Submitted
+278,504,2025-02-03,Conviction Recommended
+279,505,2024-10-06,Submitted
+280,507,2024-12-26,Conviction Recommended
+281,508,2026-07-12,Submitted
+282,509,2026-08-08,Conviction Recommended
+283,510,2025-04-19,Conviction Recommended
+284,512,2026-02-02,Conviction Recommended
+285,514,2026-02-20,Conviction Recommended
+286,515,2026-03-26,Pending
+287,517,2024-04-29,Pending
+288,518,2025-11-18,Conviction Recommended
+289,519,2024-01-05,Conviction Recommended
+290,520,2025-11-10,Conviction Recommended
+291,521,2025-08-17,Submitted
+292,522,2024-12-22,Pending
+293,523,2026-08-18,Pending
+294,524,2025-07-11,Conviction Recommended
+295,529,2026-01-29,Submitted
+296,530,2023-12-28,Conviction Recommended
+297,531,2024-01-11,Submitted
+298,532,2024-05-10,Conviction Recommended
+299,533,2024-05-25,Pending
+300,534,2025-07-27,Conviction Recommended
+301,535,2024-11-05,Conviction Recommended
+302,537,2025-02-08,Conviction Recommended
+303,539,2025-03-06,Pending
+304,540,2026-09-12,Pending
+305,545,2024-09-05,Submitted
+306,546,2026-03-12,Pending
+307,547,2024-02-02,Submitted
+308,548,2024-10-22,Conviction Recommended
+309,549,2024-09-07,Conviction Recommended
+310,550,2024-10-28,Submitted
+311,552,2024-06-28,Pending
+312,553,2024-12-24,Submitted
+313,555,2024-03-12,Submitted
+314,557,2024-05-24,Pending
+315,558,2025-09-27,Conviction Recommended
+316,559,2026-05-28,Pending
+317,560,2025-01-11,Submitted
+318,561,2026-03-18,Submitted
+319,564,2026-06-18,Submitted
+320,565,2025-03-09,Pending
+321,566,2024-04-22,Conviction Recommended
+322,567,2023-12-29,Conviction Recommended
+323,569,2026-03-08,Submitted
+324,570,2023-12-12,Submitted
+325,571,2023-12-10,Pending
+326,572,2026-09-08,Pending
+327,573,2024-06-10,Conviction Recommended
+328,575,2025-06-01,Conviction Recommended
+329,576,2024-03-05,Pending
+330,577,2025-11-03,Pending
+331,578,2025-04-17,Conviction Recommended
+332,581,2026-02-11,Pending
+333,583,2023-11-04,Pending
+334,586,2024-09-10,Submitted
+335,587,2024-08-11,Pending
+336,588,2025-04-08,Conviction Recommended
+337,589,2024-11-20,Submitted
+338,591,2024-03-01,Conviction Recommended
+339,596,2024-03-14,Conviction Recommended
+340,597,2024-01-07,Conviction Recommended
+341,598,2025-03-09,Submitted
+342,599,2024-07-31,Submitted
+343,604,2025-03-19,Conviction Recommended
+344,605,2026-04-08,Conviction Recommended
+345,606,2025-01-24,Conviction Recommended
+346,607,2026-08-18,Conviction Recommended
+347,608,2025-04-12,Submitted
+348,609,2026-04-22,Conviction Recommended
+349,612,2024-08-20,Conviction Recommended
+350,613,2026-03-26,Pending
+351,616,2024-07-16,Pending
+352,617,2024-05-09,Submitted
+353,619,2024-11-17,Pending
+354,629,2024-10-28,Pending
+355,630,2024-01-12,Submitted
+356,631,2024-03-17,Pending
+357,632,2023-08-28,Pending
+358,635,2025-03-20,Pending
+359,636,2023-10-09,Conviction Recommended
+360,638,2026-04-22,Conviction Recommended
+361,639,2025-07-21,Submitted
+362,640,2023-12-17,Submitted
+363,642,2025-06-25,Pending
+364,643,2025-03-03,Pending
+365,644,2024-03-21,Submitted
+366,649,2023-11-14,Conviction Recommended
+367,651,2025-09-23,Conviction Recommended
+368,652,2026-07-03,Pending
+369,653,2024-06-04,Submitted
+370,657,2024-01-14,Pending
+371,658,2024-01-07,Submitted
+372,661,2025-01-18,Submitted
+373,663,2026-01-16,Submitted
+374,665,2024-01-11,Conviction Recommended
+375,666,2026-03-06,Pending
+376,667,2023-12-22,Submitted
+377,668,2026-09-04,Submitted
+378,670,2024-02-15,Pending
+379,671,2026-04-13,Conviction Recommended
+380,673,2026-01-07,Submitted
+381,674,2025-11-10,Pending
+382,676,2026-06-09,Pending
+383,677,2024-06-29,Submitted
+384,680,2025-12-28,Conviction Recommended
+385,683,2025-02-07,Pending
+386,684,2025-05-21,Pending
+387,685,2026-08-03,Conviction Recommended
+388,688,2025-12-30,Conviction Recommended
+389,689,2025-01-13,Pending
+390,691,2024-04-25,Submitted
+391,692,2024-07-06,Conviction Recommended
+392,694,2026-03-27,Conviction Recommended
+393,699,2024-11-19,Conviction Recommended
+394,700,2025-07-07,Conviction Recommended
+395,702,2026-01-22,Pending
+396,705,2024-03-21,Pending
+397,706,2025-01-20,Conviction Recommended
+398,707,2026-03-19,Submitted
+399,708,2026-05-04,Submitted
+400,709,2024-03-02,Submitted
+401,711,2026-02-07,Pending
+402,712,2026-07-11,Submitted
+403,714,2026-01-27,Submitted
+404,717,2024-07-04,Pending
+405,718,2025-06-27,Submitted
+406,721,2023-11-05,Submitted
+407,722,2024-10-18,Conviction Recommended
+408,723,2023-10-14,Pending
+409,724,2024-03-28,Pending
+410,725,2025-08-24,Submitted
+411,726,2026-06-20,Pending
+412,727,2025-01-20,Pending
+413,730,2026-03-23,Submitted
+414,734,2026-05-11,Submitted
+415,735,2025-05-23,Submitted
+416,736,2026-07-26,Submitted
+417,738,2025-08-01,Submitted
+418,740,2025-01-21,Submitted
+419,741,2025-05-16,Submitted
+420,743,2025-02-22,Pending
+421,744,2023-10-30,Pending
+422,745,2026-06-24,Conviction Recommended
+423,746,2026-06-23,Conviction Recommended
+424,747,2025-07-25,Pending
+425,750,2026-01-31,Pending
+426,751,2024-03-08,Pending
+427,752,2026-08-21,Submitted
+428,753,2025-12-09,Conviction Recommended
+429,754,2025-02-04,Pending
+430,755,2025-06-04,Pending
+431,756,2023-12-25,Submitted
+432,757,2026-05-31,Conviction Recommended
+433,759,2025-10-05,Submitted
+434,760,2025-03-20,Pending
+435,763,2024-09-10,Pending
+436,764,2025-02-10,Conviction Recommended
+437,765,2024-11-11,Pending
+438,767,2024-12-02,Submitted
+439,768,2025-04-19,Conviction Recommended
+440,769,2026-11-10,Pending
+441,772,2026-11-07,Conviction Recommended
+442,776,2025-06-05,Pending
+443,777,2026-06-23,Submitted
+444,778,2025-12-20,Submitted
+445,779,2024-07-06,Submitted
+446,780,2025-07-01,Pending
+447,781,2025-04-20,Submitted
+448,783,2026-01-16,Conviction Recommended
+449,784,2024-01-28,Conviction Recommended
+450,786,2026-04-11,Conviction Recommended
+451,787,2024-03-26,Conviction Recommended
+452,788,2025-03-29,Pending
+453,789,2023-10-11,Submitted
+454,791,2026-03-21,Submitted
+455,794,2026-01-14,Submitted
+456,795,2025-04-14,Pending
+457,796,2025-07-18,Submitted
+458,798,2026-05-24,Pending
+459,803,2026-08-28,Conviction Recommended
+460,804,2024-12-12,Conviction Recommended
+461,805,2025-08-09,Submitted
+462,809,2024-06-30,Pending
+463,810,2025-01-29,Conviction Recommended
+464,811,2025-10-26,Submitted
+465,813,2024-01-02,Pending
+466,814,2026-05-12,Conviction Recommended
+467,817,2024-04-29,Conviction Recommended
+468,818,2023-11-01,Pending
+469,819,2024-04-28,Submitted
+470,820,2024-02-22,Submitted
+471,824,2025-03-22,Submitted
+472,829,2026-04-26,Submitted
+473,830,2024-03-29,Conviction Recommended
+474,831,2025-03-07,Conviction Recommended
+475,833,2025-12-08,Conviction Recommended
+476,834,2026-03-25,Pending
+477,835,2024-09-25,Conviction Recommended
+478,836,2025-01-11,Conviction Recommended
+479,837,2024-01-15,Pending
+480,842,2025-12-26,Pending
+481,845,2025-02-06,Submitted
+482,852,2024-03-30,Conviction Recommended
+483,853,2026-06-21,Conviction Recommended
+484,854,2026-06-14,Pending
+485,856,2024-10-06,Submitted
+486,857,2025-04-23,Conviction Recommended
+487,858,2026-04-30,Conviction Recommended
+488,860,2026-06-06,Submitted
+489,861,2026-01-24,Pending
+490,862,2025-12-10,Pending
+491,863,2024-08-01,Pending
+492,864,2024-12-29,Pending
+493,865,2025-09-26,Conviction Recommended
+494,867,2025-01-11,Submitted
+495,868,2025-12-06,Submitted
+496,869,2026-08-26,Pending
+497,870,2025-01-08,Conviction Recommended
+498,872,2025-09-01,Conviction Recommended
+499,874,2025-10-10,Submitted
+500,875,2025-10-05,Submitted
+501,877,2024-04-23,Submitted
+502,879,2025-11-19,Conviction Recommended
+503,880,2024-10-02,Submitted
+504,881,2024-05-15,Conviction Recommended
+505,884,2025-08-22,Submitted
+506,885,2023-11-08,Pending
+507,886,2025-08-13,Conviction Recommended
+508,888,2026-01-30,Conviction Recommended
+509,889,2025-08-10,Conviction Recommended
+510,891,2025-05-01,Submitted
+511,892,2025-07-09,Submitted
+512,893,2024-06-14,Submitted
+513,894,2025-08-18,Conviction Recommended
+514,899,2026-06-13,Conviction Recommended
+515,900,2025-04-24,Conviction Recommended
+516,905,2025-04-14,Conviction Recommended
+517,907,2023-10-27,Conviction Recommended
+518,908,2025-06-19,Conviction Recommended
+519,909,2026-08-16,Conviction Recommended
+520,911,2025-04-02,Pending
+521,913,2023-10-19,Submitted
+522,914,2025-07-07,Pending
+523,916,2024-02-10,Pending
+524,917,2024-11-18,Submitted
+525,919,2026-02-28,Conviction Recommended
+526,920,2024-04-16,Submitted
+527,921,2024-04-20,Submitted
+528,922,2025-07-15,Pending
+529,928,2024-09-14,Submitted
+530,930,2026-05-20,Submitted
+531,931,2024-04-29,Conviction Recommended
+532,932,2025-11-07,Pending
+533,934,2025-08-13,Submitted
+534,935,2025-11-23,Submitted
+535,937,2026-06-11,Conviction Recommended
+536,938,2026-10-08,Conviction Recommended
+537,939,2023-11-03,Conviction Recommended
+538,940,2026-06-23,Pending
+539,941,2026-10-30,Pending
+540,942,2024-12-01,Pending
+541,946,2026-04-12,Submitted
+542,948,2024-03-25,Submitted
+543,949,2025-02-26,Conviction Recommended
+544,950,2026-10-24,Submitted
+545,952,2026-06-26,Conviction Recommended
+546,953,2025-06-10,Conviction Recommended
+547,954,2026-06-21,Submitted
+548,956,2026-10-24,Submitted
+549,957,2024-06-24,Conviction Recommended
+550,958,2025-05-19,Pending
+551,959,2025-02-04,Pending
+552,962,2025-02-18,Submitted
+553,963,2025-06-11,Submitted
+554,965,2023-12-22,Submitted
+555,966,2026-04-27,Submitted
+556,967,2025-05-19,Submitted
+557,969,2025-03-11,Pending
+558,970,2023-12-14,Submitted
+559,971,2026-07-07,Submitted
+560,972,2024-02-26,Pending
+561,973,2025-08-26,Conviction Recommended
+562,974,2025-02-05,Conviction Recommended
+563,975,2024-08-04,Pending
+564,976,2023-12-06,Pending
+565,977,2025-03-02,Pending
+566,982,2024-10-10,Pending
+567,983,2025-04-27,Conviction Recommended
+568,986,2025-02-27,Submitted
+569,987,2025-08-26,Submitted
+570,988,2025-08-14,Conviction Recommended
+571,989,2026-06-17,Submitted
+572,991,2026-07-26,Pending
+573,993,2025-10-29,Conviction Recommended
+574,994,2026-07-15,Pending
+575,995,2025-09-17,Pending
+576,997,2025-10-16,Pending
+577,1003,2026-01-22,Submitted
+578,1004,2025-02-02,Conviction Recommended
+579,1006,2025-10-02,Submitted
+580,1007,2024-08-05,Pending
+581,1009,2026-01-22,Submitted
+582,1010,2026-05-01,Pending
+583,1011,2026-01-07,Pending
+584,1015,2024-10-17,Submitted
+585,1016,2025-09-17,Submitted
+586,1017,2025-04-19,Pending
+587,1022,2026-08-22,Conviction Recommended
+588,1023,2024-08-11,Pending
+589,1024,2026-06-10,Conviction Recommended
+590,1027,2025-10-19,Submitted
+591,1032,2023-12-10,Submitted
+592,1035,2025-01-29,Pending
+593,1036,2026-08-16,Pending
+594,1037,2023-12-14,Pending
+595,1038,2026-09-03,Conviction Recommended
+596,1039,2024-06-11,Conviction Recommended
+597,1040,2025-05-17,Submitted
+598,1042,2024-11-25,Conviction Recommended
+599,1044,2024-04-25,Submitted
+600,1045,2026-08-11,Pending
+601,1046,2025-05-13,Pending
+602,1051,2025-09-13,Conviction Recommended
+603,1054,2025-02-26,Submitted
+604,1055,2026-10-14,Conviction Recommended
+605,1056,2026-02-03,Conviction Recommended
+606,1060,2025-07-19,Submitted
+607,1061,2025-12-15,Submitted
+608,1062,2024-10-17,Submitted
+609,1065,2026-02-24,Submitted
+610,1067,2024-02-27,Conviction Recommended
+611,1070,2025-02-03,Pending
+612,1073,2024-09-04,Submitted
+613,1074,2024-12-17,Submitted
+614,1077,2026-05-30,Pending
+615,1079,2024-11-25,Conviction Recommended
+616,1080,2025-10-13,Submitted
+617,1081,2023-11-17,Conviction Recommended
+618,1082,2026-01-18,Submitted
+619,1083,2024-09-22,Submitted
+620,1086,2025-02-27,Pending
+621,1090,2024-09-06,Pending
+622,1094,2024-02-07,Pending
+623,1095,2025-10-08,Submitted
+624,1097,2025-10-10,Pending
+625,1098,2024-01-26,Pending
+626,1099,2025-04-13,Pending
+627,1102,2024-08-14,Pending
+628,1104,2026-04-29,Submitted
+629,1105,2023-12-23,Pending
+630,1106,2024-11-01,Submitted
+631,1109,2025-06-21,Pending
+632,1111,2026-02-16,Submitted
+633,1112,2024-07-11,Pending
+634,1113,2026-04-29,Conviction Recommended
+635,1116,2025-06-08,Conviction Recommended
+636,1117,2026-08-19,Submitted
+637,1118,2025-06-06,Pending
+638,1119,2026-03-10,Conviction Recommended
+639,1120,2025-02-23,Conviction Recommended
+640,1121,2025-06-08,Submitted
+641,1122,2026-09-12,Conviction Recommended
+642,1123,2025-06-07,Submitted
+643,1125,2023-12-23,Conviction Recommended
+644,1126,2024-11-26,Submitted
+645,1127,2026-02-16,Pending
+646,1129,2026-04-03,Submitted
+647,1134,2025-02-10,Conviction Recommended
+648,1135,2025-06-30,Submitted
+649,1136,2024-06-06,Pending
+650,1137,2024-08-24,Conviction Recommended
+651,1143,2025-05-12,Conviction Recommended
+652,1144,2024-11-23,Conviction Recommended
+653,1146,2024-04-05,Conviction Recommended
+654,1147,2025-12-17,Conviction Recommended
+655,1148,2026-01-27,Submitted
+656,1149,2024-08-25,Conviction Recommended
+657,1154,2025-06-02,Conviction Recommended
+658,1157,2023-08-23,Conviction Recommended
+659,1158,2024-12-12,Conviction Recommended
+660,1160,2024-11-09,Conviction Recommended
+661,1161,2025-09-15,Conviction Recommended
+662,1165,2025-06-08,Conviction Recommended
+663,1169,2026-04-10,Pending
+664,1170,2025-06-25,Submitted
+665,1174,2026-02-09,Conviction Recommended
+666,1175,2025-08-04,Submitted
+667,1176,2024-12-17,Submitted
+668,1177,2026-03-18,Submitted
+669,1178,2025-11-21,Conviction Recommended
+670,1181,2025-06-04,Conviction Recommended
+671,1184,2026-03-21,Pending
+672,1186,2026-06-11,Pending
+673,1188,2024-07-28,Pending
+674,1193,2026-05-28,Submitted
+675,1194,2025-10-30,Submitted
+676,1195,2024-10-25,Pending
+677,1199,2026-01-06,Conviction Recommended
+678,1201,2023-11-06,Conviction Recommended
+679,1204,2024-04-08,Pending
+680,1205,2024-08-26,Submitted
+681,1206,2026-02-08,Submitted
+682,1207,2025-02-03,Submitted
+683,1208,2025-11-14,Conviction Recommended
+684,1209,2026-02-27,Submitted
+685,1210,2024-05-25,Pending
+686,1211,2023-11-14,Submitted
+687,1213,2023-10-19,Conviction Recommended
+688,1215,2025-03-24,Submitted
+689,1216,2026-07-26,Submitted
+690,1218,2023-11-18,Conviction Recommended
+691,1221,2025-04-23,Submitted
+692,1224,2025-10-26,Conviction Recommended
+693,1230,2023-12-14,Pending
+694,1231,2024-09-29,Pending
+695,1233,2024-04-27,Pending
+696,1234,2026-06-10,Conviction Recommended
+697,1236,2026-07-24,Submitted
+698,1238,2026-09-19,Pending
+699,1239,2024-10-04,Pending
+700,1241,2025-04-21,Pending
+701,1243,2026-05-26,Pending
+702,1244,2024-08-22,Submitted
+703,1245,2026-02-26,Submitted
+704,1247,2026-07-11,Pending
+705,1249,2024-08-02,Submitted
+706,1251,2026-08-19,Pending
+707,1252,2024-01-20,Pending
+708,1253,2023-11-16,Pending
+709,1254,2025-08-03,Pending
+710,1255,2025-08-13,Submitted
+711,1256,2025-08-14,Pending
+712,1260,2024-01-02,Submitted
+713,1261,2025-11-20,Pending
+714,1263,2026-06-03,Conviction Recommended
+715,1264,2026-10-02,Submitted
+716,1265,2023-12-02,Submitted
+717,1266,2024-07-26,Pending
+718,1267,2024-06-22,Submitted
+719,1272,2026-04-28,Conviction Recommended
+720,1273,2026-10-30,Pending
+721,1278,2025-09-12,Submitted
+722,1279,2025-04-24,Pending
+723,1280,2025-11-07,Pending
+724,1281,2024-12-07,Conviction Recommended
+725,1282,2023-11-27,Submitted
+726,1287,2023-09-10,Pending
+727,1290,2024-04-07,Pending
+728,1292,2026-07-19,Pending
+729,1293,2025-03-21,Conviction Recommended
+730,1294,2025-07-17,Submitted
+731,1295,2024-10-15,Submitted
+732,1297,2025-04-06,Conviction Recommended
+733,1298,2024-05-23,Pending
+734,1299,2025-09-28,Conviction Recommended
+735,1302,2024-10-26,Pending
+736,1305,2026-08-04,Conviction Recommended
+737,1307,2024-01-08,Pending
+738,1308,2025-10-12,Conviction Recommended
+739,1310,2023-12-24,Conviction Recommended
+740,1311,2026-04-01,Conviction Recommended
+741,1313,2025-10-29,Pending
+742,1315,2026-08-05,Submitted
+743,1321,2024-07-21,Conviction Recommended
+744,1323,2026-07-13,Conviction Recommended
+745,1324,2024-05-12,Submitted
+746,1325,2025-09-02,Conviction Recommended
+747,1326,2023-11-07,Pending
+748,1332,2025-11-20,Pending
+749,1333,2026-04-27,Pending
+750,1335,2025-07-11,Submitted
+751,1337,2026-07-03,Pending
+752,1338,2025-08-18,Conviction Recommended
+753,1340,2026-07-17,Submitted
+754,1342,2024-10-18,Submitted
+755,1343,2025-10-22,Conviction Recommended
+756,1346,2026-09-11,Submitted
+757,1349,2025-09-24,Pending
+758,1350,2026-04-14,Pending
+759,1352,2025-04-26,Submitted
+760,1357,2024-03-28,Conviction Recommended
+761,1359,2024-05-27,Pending
+762,1360,2024-01-08,Pending
+763,1363,2025-12-08,Conviction Recommended
+764,1364,2024-02-14,Pending
+765,1365,2026-04-18,Conviction Recommended
+766,1367,2026-08-02,Submitted
+767,1368,2024-09-19,Submitted
+768,1369,2024-07-02,Pending
+769,1370,2025-06-14,Submitted
+770,1371,2026-05-18,Conviction Recommended
+771,1372,2026-09-30,Submitted
+772,1373,2024-11-21,Submitted
+773,1374,2025-10-17,Submitted
+774,1375,2023-12-17,Submitted
+775,1376,2026-08-02,Pending
+776,1380,2024-07-14,Pending
+777,1381,2025-11-25,Submitted
+778,1383,2026-06-29,Conviction Recommended
+779,1384,2026-05-26,Conviction Recommended
+780,1385,2024-12-30,Pending
+781,1386,2023-12-20,Pending
+782,1388,2023-11-17,Conviction Recommended
+783,1390,2025-12-03,Conviction Recommended
+784,1391,2024-06-02,Conviction Recommended
+785,1395,2025-08-29,Submitted
+786,1397,2026-10-14,Pending
+787,1401,2024-05-02,Submitted
+788,1402,2026-05-24,Submitted
+789,1405,2024-07-07,Submitted
+790,1409,2025-12-19,Submitted
+791,1410,2024-10-20,Submitted
+792,1411,2024-01-27,Submitted
+793,1414,2025-08-07,Conviction Recommended
+794,1416,2026-12-15,Submitted
+795,1417,2025-06-30,Conviction Recommended
+796,1421,2026-07-14,Submitted
+797,1423,2025-01-09,Submitted
+798,1424,2026-09-18,Submitted
+799,1425,2024-02-29,Conviction Recommended
+800,1427,2026-07-08,Pending
+801,1430,2023-11-23,Submitted
+802,1431,2025-09-05,Conviction Recommended
+803,1432,2026-10-22,Pending
+804,1433,2025-04-22,Submitted
+805,1434,2025-12-22,Submitted
+806,1435,2024-04-13,Pending
+807,1436,2025-11-09,Pending
+808,1438,2025-01-30,Submitted
+809,1441,2024-09-03,Conviction Recommended
+810,1446,2026-04-05,Pending
+811,1447,2025-06-28,Pending
+812,1452,2026-07-23,Conviction Recommended
+813,1453,2025-11-16,Submitted
+814,1454,2025-12-26,Submitted
+815,1458,2024-01-18,Pending
+816,1459,2024-10-28,Pending
+817,1460,2024-06-14,Conviction Recommended
+818,1462,2026-01-09,Conviction Recommended
+819,1463,2024-11-26,Conviction Recommended
+820,1464,2026-05-07,Conviction Recommended
+821,1466,2024-07-05,Pending
+822,1468,2025-01-27,Submitted
+823,1470,2025-02-28,Pending
+824,1471,2025-12-13,Pending
+825,1472,2024-06-13,Pending
+826,1478,2024-07-10,Pending
+827,1479,2025-04-19,Pending
+828,1480,2025-09-11,Pending
+829,1482,2025-01-29,Submitted
+830,1483,2025-05-14,Conviction Recommended
+831,1484,2025-12-25,Pending
+832,1485,2026-06-25,Submitted
+833,1486,2024-06-28,Submitted
+834,1487,2026-01-07,Submitted
+835,1489,2025-04-28,Conviction Recommended
+836,1490,2024-08-26,Pending
+837,1491,2024-09-18,Conviction Recommended
+838,1492,2026-06-08,Conviction Recommended
+839,1493,2025-01-30,Pending
+840,1495,2025-11-14,Conviction Recommended
+841,1496,2026-06-21,Pending
+842,1497,2024-12-02,Conviction Recommended
+843,1498,2024-06-04,Conviction Recommended
+844,1499,2025-11-02,Pending
+845,1501,2026-12-02,Pending
+846,1503,2025-04-04,Pending
+847,1504,2025-06-29,Submitted
+848,1505,2025-10-06,Submitted
+849,1506,2025-12-23,Conviction Recommended
+850,1508,2025-01-11,Pending
+851,1509,2023-10-20,Pending
+852,1511,2026-06-20,Submitted
+853,1513,2025-09-24,Submitted
+854,1514,2025-07-06,Conviction Recommended
+855,1521,2024-11-15,Pending
+856,1523,2026-08-04,Submitted
+857,1526,2024-11-13,Conviction Recommended
+858,1527,2025-09-02,Conviction Recommended
+859,1528,2025-09-25,Submitted
+860,1529,2026-02-20,Pending
+861,1532,2026-02-05,Conviction Recommended
+862,1533,2024-05-03,Conviction Recommended
+863,1534,2024-04-18,Conviction Recommended
+864,1535,2024-04-26,Pending
+865,1536,2024-02-11,Submitted
+866,1537,2023-09-29,Pending
+867,1538,2026-04-24,Pending
+868,1542,2024-10-14,Pending
+869,1544,2025-01-21,Pending
+870,1548,2026-03-04,Pending
+871,1549,2026-07-20,Submitted
+872,1551,2025-08-01,Conviction Recommended
+873,1553,2026-08-28,Submitted
+874,1555,2023-11-24,Pending
+875,1557,2024-04-21,Submitted
+876,1560,2024-11-02,Conviction Recommended
+877,1563,2026-01-28,Submitted
+878,1564,2024-05-18,Pending
+879,1565,2025-08-18,Pending
+880,1566,2024-06-06,Pending
+881,1567,2023-12-29,Conviction Recommended
+882,1570,2024-01-12,Pending
+883,1571,2026-07-06,Pending
+884,1573,2025-07-10,Conviction Recommended
+885,1574,2024-10-04,Pending
+886,1577,2025-01-17,Pending
+887,1579,2026-02-21,Pending
+888,1580,2024-12-26,Conviction Recommended
+889,1584,2024-03-18,Pending
+890,1587,2025-06-07,Pending
+891,1591,2024-11-18,Submitted
+892,1592,2026-04-02,Submitted
+893,1594,2026-01-28,Submitted
+894,1595,2026-08-09,Pending
+895,1597,2026-10-27,Conviction Recommended
+896,1599,2024-08-23,Conviction Recommended
+897,1604,2026-01-22,Submitted
+898,1606,2025-03-07,Submitted
+899,1610,2025-03-15,Conviction Recommended
+900,1612,2024-12-08,Pending
+901,1613,2025-12-16,Submitted
+902,1614,2025-12-05,Pending
+903,1615,2025-03-06,Conviction Recommended
+904,1617,2025-01-31,Submitted
+905,1618,2026-05-20,Submitted
+906,1619,2026-05-22,Pending
+907,1620,2023-12-21,Submitted
+908,1621,2024-06-25,Pending
+909,1622,2025-03-05,Conviction Recommended
+910,1624,2025-08-23,Pending
+911,1625,2024-01-16,Pending
+912,1629,2025-06-07,Conviction Recommended
+913,1630,2023-11-22,Conviction Recommended
+914,1635,2024-08-13,Pending
+915,1638,2025-08-19,Pending
+916,1639,2024-07-23,Submitted
+917,1643,2024-07-21,Conviction Recommended
+918,1644,2025-01-16,Conviction Recommended
+919,1646,2025-05-09,Submitted
+920,1648,2025-02-14,Conviction Recommended
+921,1651,2025-03-30,Conviction Recommended
+922,1652,2024-04-03,Conviction Recommended
+923,1653,2025-06-30,Conviction Recommended
+924,1658,2025-04-11,Submitted
+925,1661,2024-12-30,Submitted
+926,1662,2026-02-08,Submitted
+927,1663,2026-02-07,Conviction Recommended
+928,1666,2024-04-09,Submitted
+929,1668,2025-01-09,Submitted
+930,1670,2026-03-18,Conviction Recommended
+931,1671,2025-11-08,Submitted
+932,1672,2026-07-06,Conviction Recommended
+933,1674,2024-03-15,Submitted
+934,1677,2024-05-28,Pending
+935,1678,2025-08-27,Submitted
+936,1681,2024-09-28,Pending
+937,1683,2024-10-02,Pending
+938,1684,2024-08-13,Pending
+939,1690,2026-01-09,Pending
+940,1691,2024-11-04,Conviction Recommended
+941,1693,2024-07-28,Pending
+942,1695,2024-07-09,Pending
+943,1698,2026-04-06,Submitted
+944,1699,2025-09-16,Submitted
+945,1702,2024-09-15,Submitted
+946,1705,2024-12-14,Pending
+947,1707,2026-04-24,Submitted
+948,1708,2024-07-13,Pending
+949,1710,2025-02-18,Submitted
+950,1711,2024-05-25,Pending
+951,1714,2024-03-23,Pending
+952,1715,2026-07-18,Submitted
+953,1716,2024-05-22,Pending
+954,1717,2024-12-25,Conviction Recommended
+955,1720,2026-02-18,Conviction Recommended
+956,1726,2024-05-30,Conviction Recommended
+957,1727,2026-09-19,Submitted
+958,1729,2024-05-24,Conviction Recommended
+959,1730,2024-02-11,Submitted
+960,1733,2026-11-21,Submitted
+961,1735,2024-06-20,Conviction Recommended
+962,1736,2024-12-29,Pending
+963,1737,2024-12-15,Pending
+964,1738,2025-05-02,Pending
+965,1740,2025-03-30,Submitted
+966,1741,2023-12-16,Conviction Recommended
+967,1742,2026-01-14,Submitted
+968,1744,2025-10-10,Pending
+969,1746,2024-10-18,Conviction Recommended
+970,1747,2024-03-09,Pending
+971,1748,2024-06-19,Pending
+972,1749,2024-04-18,Submitted
+973,1754,2023-08-28,Submitted
+974,1755,2025-09-01,Conviction Recommended
+975,1756,2024-09-17,Submitted
+976,1757,2025-06-22,Pending
+977,1758,2025-04-06,Submitted
+978,1761,2024-08-05,Conviction Recommended
+979,1762,2025-11-21,Conviction Recommended
+980,1763,2026-06-09,Pending
+981,1764,2025-03-10,Conviction Recommended
+982,1766,2025-05-11,Pending
+983,1768,2025-04-16,Pending
+984,1775,2025-11-14,Conviction Recommended
+985,1779,2026-06-22,Pending
+986,1781,2024-01-17,Pending
+987,1782,2026-08-22,Pending
+988,1783,2026-05-02,Conviction Recommended
+989,1785,2024-12-16,Submitted
+990,1786,2026-08-30,Submitted
+991,1787,2024-06-29,Conviction Recommended
+992,1790,2026-06-08,Submitted
+993,1791,2026-07-06,Submitted
+994,1792,2023-12-28,Pending
+995,1793,2026-02-03,Pending
+996,1794,2025-01-12,Conviction Recommended
+997,1795,2024-12-18,Submitted
+998,1796,2025-04-01,Submitted
+999,1798,2025-05-30,Conviction Recommended
+1000,1800,2025-03-05,Conviction Recommended
+1001,1801,2024-05-24,Submitted
+1002,1802,2024-10-24,Submitted
+1003,1804,2025-11-17,Pending
+1004,1806,2024-05-12,Submitted
+1005,1807,2026-08-06,Submitted
+1006,1808,2025-07-21,Submitted
+1007,1813,2024-05-05,Pending
+1008,1814,2023-10-27,Pending
+1009,1816,2024-10-20,Submitted
+1010,1818,2024-12-21,Submitted
+1011,1819,2025-08-25,Conviction Recommended
+1012,1821,2026-06-12,Pending
+1013,1826,2026-06-18,Pending
+1014,1827,2026-05-13,Pending
+1015,1829,2026-02-03,Conviction Recommended
+1016,1831,2024-11-22,Submitted
+1017,1833,2023-11-05,Conviction Recommended
+1018,1835,2025-01-06,Pending
+1019,1836,2025-07-24,Pending
+1020,1840,2024-09-30,Conviction Recommended
+1021,1842,2026-02-22,Submitted
+1022,1843,2024-06-22,Pending
+1023,1844,2025-11-30,Pending
+1024,1848,2025-03-19,Conviction Recommended
+1025,1850,2024-08-06,Conviction Recommended
+1026,1854,2023-11-10,Pending
+1027,1856,2025-10-12,Submitted
+1028,1859,2026-06-13,Submitted
+1029,1860,2024-06-24,Conviction Recommended
+1030,1864,2025-05-11,Pending
+1031,1865,2026-08-21,Conviction Recommended
+1032,1866,2026-06-16,Conviction Recommended
+1033,1867,2025-04-29,Pending
+1034,1870,2025-11-15,Conviction Recommended
+1035,1871,2026-07-25,Submitted
+1036,1872,2024-05-27,Pending
+1037,1873,2026-06-29,Submitted
+1038,1877,2026-06-02,Conviction Recommended
+1039,1878,2024-09-04,Conviction Recommended
+1040,1879,2026-01-10,Conviction Recommended
+1041,1881,2024-07-31,Submitted
+1042,1883,2026-01-24,Submitted
+1043,1885,2023-11-08,Pending
+1044,1887,2025-11-23,Pending
+1045,1889,2024-01-05,Pending
+1046,1890,2026-02-09,Submitted
+1047,1891,2025-10-23,Pending
+1048,1893,2026-04-19,Pending
+1049,1894,2025-07-15,Conviction Recommended
+1050,1895,2025-05-20,Submitted
+1051,1898,2026-01-16,Conviction Recommended
+1052,1900,2025-04-26,Pending
+1053,1901,2026-03-30,Submitted
+1054,1903,2025-04-20,Pending
+1055,1904,2025-04-05,Submitted
+1056,1908,2024-06-14,Conviction Recommended
+1057,1910,2026-11-19,Pending
+1058,1911,2023-10-04,Conviction Recommended
+1059,1915,2024-12-24,Pending
+1060,1916,2026-08-22,Pending
+1061,1918,2025-03-09,Conviction Recommended
+1062,1919,2023-12-22,Submitted
+1063,1921,2024-03-16,Pending
+1064,1922,2026-04-10,Submitted
+1065,1923,2025-03-07,Pending
+1066,1924,2023-11-16,Pending
+1067,1925,2024-08-27,Conviction Recommended
+1068,1926,2026-10-16,Submitted
+1069,1929,2024-05-02,Submitted
+1070,1930,2026-04-28,Conviction Recommended
+1071,1931,2026-02-04,Submitted
+1072,1932,2026-09-17,Conviction Recommended
+1073,1934,2024-02-04,Conviction Recommended
+1074,1935,2024-09-28,Submitted
+1075,1936,2024-02-15,Pending
+1076,1937,2024-08-08,Submitted
+1077,1941,2024-08-23,Pending
+1078,1943,2025-09-14,Conviction Recommended
+1079,1944,2025-06-03,Submitted
+1080,1946,2025-07-18,Conviction Recommended
+1081,1947,2025-09-03,Submitted
+1082,1949,2025-09-09,Submitted
+1083,1950,2025-03-12,Conviction Recommended
+1084,1952,2025-07-31,Pending
+1085,1954,2024-02-29,Pending
+1086,1956,2026-01-20,Pending
+1087,1963,2024-05-15,Submitted
+1088,1964,2024-06-30,Conviction Recommended
+1089,1967,2026-01-07,Pending
+1090,1968,2024-02-13,Submitted
+1091,1969,2024-04-22,Submitted
+1092,1970,2026-02-05,Submitted
+1093,1971,2024-09-04,Conviction Recommended
+1094,1972,2026-01-08,Conviction Recommended
+1095,1974,2023-10-07,Submitted
+1096,1975,2026-07-07,Conviction Recommended
+1097,1979,2025-03-16,Pending
+1098,1981,2024-12-19,Pending
+1099,1982,2024-06-07,Pending
+1100,1983,2025-06-20,Pending
+1101,1986,2026-07-31,Conviction Recommended
+1102,1987,2024-05-24,Pending
+1103,1989,2026-09-03,Submitted
+1104,1990,2024-03-30,Submitted
+1105,1991,2024-04-17,Pending
+1106,1992,2024-01-30,Submitted
+1107,1993,2026-09-03,Submitted
+1108,1995,2024-05-11,Submitted
+1109,1996,2026-08-29,Conviction Recommended
+1110,1999,2023-12-10,Pending
+1111,2000,2025-10-14,Conviction Recommended
+1112,2002,2026-07-02,Pending
+1113,2003,2024-04-11,Conviction Recommended
+1114,2004,2026-05-15,Submitted
+1115,2006,2024-10-19,Submitted
+1116,2007,2026-07-19,Submitted
+1117,2008,2025-10-20,Submitted
+1118,2009,2024-03-27,Pending
+1119,2010,2024-02-03,Conviction Recommended
+1120,2012,2026-06-20,Conviction Recommended
+1121,2014,2024-08-12,Pending
+1122,2017,2026-02-19,Pending
+1123,2019,2024-12-15,Submitted
+1124,2020,2025-08-26,Submitted
+1125,2022,2023-12-05,Submitted
+1126,2024,2024-02-25,Pending
+1127,2025,2025-04-07,Submitted
+1128,2027,2025-09-04,Submitted
+1129,2029,2026-06-23,Submitted
+1130,2030,2025-08-27,Submitted
+1131,2031,2026-04-14,Conviction Recommended
+1132,2032,2025-07-31,Submitted
+1133,2033,2024-01-23,Conviction Recommended
+1134,2034,2025-12-24,Submitted
+1135,2035,2026-08-08,Submitted
+1136,2036,2025-10-15,Pending
+1137,2037,2025-09-03,Submitted
+1138,2038,2024-08-19,Submitted
+1139,2039,2024-11-20,Submitted
+1140,2041,2025-10-29,Submitted
+1141,2043,2024-09-20,Pending
+1142,2045,2024-10-13,Pending
+1143,2047,2024-10-17,Pending
+1144,2048,2025-10-08,Pending
+1145,2049,2025-12-18,Conviction Recommended
+1146,2050,2024-07-29,Pending
+1147,2051,2026-09-21,Conviction Recommended
+1148,2052,2026-02-05,Conviction Recommended
+1149,2056,2026-10-19,Pending
+1150,2057,2024-11-08,Submitted
+1151,2058,2025-06-25,Submitted
+1152,2060,2026-06-05,Pending
+1153,2062,2024-09-24,Pending
+1154,2066,2025-11-24,Pending
+1155,2067,2026-05-04,Conviction Recommended
+1156,2069,2025-07-30,Pending
+1157,2074,2025-08-24,Pending
+1158,2076,2025-11-21,Submitted
+1159,2077,2025-05-30,Submitted
+1160,2080,2026-05-18,Conviction Recommended
+1161,2082,2024-11-15,Conviction Recommended
+1162,2083,2026-06-22,Pending
+1163,2085,2026-10-13,Pending
+1164,2086,2026-02-19,Conviction Recommended
+1165,2089,2026-08-05,Conviction Recommended
+1166,2090,2025-04-03,Submitted
+1167,2091,2024-10-27,Conviction Recommended
+1168,2093,2026-10-17,Conviction Recommended
+1169,2096,2025-07-29,Conviction Recommended
+1170,2097,2026-03-24,Pending
+1171,2100,2024-09-04,Conviction Recommended
+1172,2103,2026-01-17,Conviction Recommended
+1173,2105,2023-10-18,Submitted
+1174,2106,2024-11-04,Pending
+1175,2107,2026-01-29,Pending
+1176,2110,2025-04-19,Pending
+1177,2113,2025-08-31,Submitted
+1178,2114,2025-12-05,Pending
+1179,2116,2025-04-13,Submitted
+1180,2117,2025-03-12,Submitted
+1181,2118,2025-12-22,Submitted
+1182,2119,2025-11-21,Conviction Recommended
+1183,2122,2026-04-22,Submitted
+1184,2123,2024-10-03,Conviction Recommended
+1185,2124,2025-10-24,Submitted
+1186,2126,2024-03-28,Submitted
+1187,2128,2026-01-05,Submitted
+1188,2129,2025-08-06,Submitted
+1189,2130,2024-05-22,Conviction Recommended
+1190,2131,2025-05-15,Pending
+1191,2132,2025-12-11,Submitted
+1192,2133,2026-09-05,Submitted
+1193,2135,2024-07-13,Pending
+1194,2136,2025-06-03,Submitted
+1195,2139,2026-01-22,Submitted
+1196,2141,2025-02-20,Conviction Recommended
+1197,2142,2024-07-11,Pending
+1198,2145,2024-11-25,Submitted
+1199,2147,2026-08-01,Pending
+1200,2148,2025-12-17,Pending
+1201,2149,2025-09-02,Conviction Recommended
+1202,2150,2025-11-13,Submitted
+1203,2153,2025-07-03,Pending
+1204,2154,2023-08-22,Pending
+1205,2155,2025-01-30,Conviction Recommended
+1206,2156,2023-10-19,Conviction Recommended
+1207,2157,2026-09-26,Conviction Recommended
+1208,2160,2026-05-23,Submitted
+1209,2161,2025-12-19,Conviction Recommended
+1210,2163,2026-01-03,Pending
+1211,2164,2025-10-16,Pending
+1212,2166,2025-02-26,Pending
+1213,2167,2024-03-04,Conviction Recommended
+1214,2168,2026-08-27,Pending
+1215,2169,2024-10-01,Conviction Recommended
+1216,2170,2026-05-13,Conviction Recommended
+1217,2172,2026-09-06,Pending
+1218,2174,2026-08-25,Conviction Recommended
+1219,2175,2023-09-15,Pending
+1220,2178,2026-09-30,Conviction Recommended
+1221,2182,2026-09-10,Submitted
+1222,2184,2024-08-21,Conviction Recommended
+1223,2185,2025-10-28,Pending
+1224,2187,2026-09-30,Conviction Recommended
+1225,2188,2026-07-12,Pending
+1226,2189,2026-06-14,Conviction Recommended
+1227,2190,2025-10-09,Conviction Recommended
+1228,2192,2026-09-08,Pending
+1229,2194,2025-07-02,Conviction Recommended
+1230,2196,2025-03-16,Pending
+1231,2198,2024-03-18,Conviction Recommended
+1232,2201,2024-02-20,Submitted
+1233,2202,2024-05-06,Conviction Recommended
+1234,2204,2025-10-08,Pending
+1235,2205,2024-08-06,Pending
+1236,2208,2026-04-07,Conviction Recommended
+1237,2209,2025-10-24,Pending
+1238,2211,2026-03-30,Conviction Recommended
+1239,2212,2024-10-02,Conviction Recommended
+1240,2214,2026-05-31,Pending
+1241,2215,2025-07-14,Submitted
+1242,2218,2026-06-06,Pending
+1243,2220,2024-12-07,Submitted
+1244,2223,2023-12-06,Submitted
+1245,2225,2024-10-02,Submitted
+1246,2227,2026-08-23,Submitted
+1247,2228,2025-12-31,Conviction Recommended
+1248,2230,2026-04-05,Pending
+1249,2232,2024-08-27,Submitted
+1250,2233,2025-01-06,Conviction Recommended
+1251,2234,2025-03-16,Conviction Recommended
+1252,2236,2024-07-25,Pending
+1253,2244,2026-03-28,Pending
+1254,2247,2026-05-21,Pending
+1255,2253,2025-10-25,Conviction Recommended
+1256,2254,2025-05-27,Conviction Recommended
+1257,2257,2025-04-26,Pending
+1258,2258,2025-04-25,Submitted
+1259,2261,2025-10-18,Conviction Recommended
+1260,2262,2024-10-22,Conviction Recommended
+1261,2266,2025-08-24,Submitted
+1262,2271,2024-02-08,Conviction Recommended
+1263,2273,2026-07-22,Submitted
+1264,2274,2024-09-16,Conviction Recommended
+1265,2275,2026-05-26,Submitted
+1266,2277,2023-12-26,Conviction Recommended
+1267,2280,2025-05-26,Pending
+1268,2282,2025-02-24,Conviction Recommended
+1269,2284,2025-07-05,Pending
+1270,2285,2024-03-31,Conviction Recommended
+1271,2287,2024-02-05,Conviction Recommended
+1272,2288,2025-06-16,Conviction Recommended
+1273,2289,2025-01-23,Pending
+1274,2291,2026-10-06,Pending
+1275,2293,2026-08-12,Pending
+1276,2294,2026-08-27,Conviction Recommended
+1277,2298,2025-11-11,Submitted
+1278,2301,2026-11-26,Pending
+1279,2303,2025-11-18,Conviction Recommended
+1280,2305,2025-08-23,Pending
+1281,2306,2025-01-31,Conviction Recommended
+1282,2308,2024-10-09,Submitted
+1283,2309,2023-12-30,Submitted
+1284,2312,2026-05-23,Conviction Recommended
+1285,2316,2026-11-22,Conviction Recommended
+1286,2317,2024-09-03,Pending
+1287,2318,2024-12-24,Conviction Recommended
+1288,2323,2025-01-18,Submitted
+1289,2325,2026-02-09,Pending
+1290,2326,2025-04-28,Conviction Recommended
+1291,2327,2024-10-26,Pending
+1292,2329,2024-09-04,Conviction Recommended
+1293,2333,2024-02-11,Conviction Recommended
+1294,2335,2026-03-02,Pending
+1295,2336,2025-05-11,Pending
+1296,2337,2026-06-26,Conviction Recommended
+1297,2340,2024-04-10,Pending
+1298,2341,2024-01-12,Pending
+1299,2342,2024-01-06,Conviction Recommended
+1300,2343,2025-06-09,Pending
+1301,2344,2024-07-31,Conviction Recommended
+1302,2345,2025-04-21,Conviction Recommended
+1303,2346,2024-09-03,Submitted
+1304,2347,2024-10-11,Pending
+1305,2348,2025-08-01,Conviction Recommended
+1306,2350,2026-05-13,Pending
+1307,2351,2025-10-24,Conviction Recommended
+1308,2353,2025-11-29,Submitted
+1309,2354,2025-03-20,Submitted
+1310,2357,2025-04-10,Pending
+1311,2361,2025-10-14,Pending
+1312,2366,2026-05-21,Conviction Recommended
+1313,2371,2024-02-01,Pending
+1314,2372,2026-09-01,Pending
+1315,2377,2025-03-22,Conviction Recommended
+1316,2380,2025-07-22,Pending
+1317,2388,2024-05-01,Submitted
+1318,2389,2024-07-11,Pending
+1319,2391,2024-10-09,Submitted
+1320,2392,2025-05-16,Submitted
+1321,2393,2026-10-16,Pending
+1322,2395,2025-09-20,Conviction Recommended
+1323,2396,2025-01-27,Pending
+1324,2399,2024-04-02,Submitted
+1325,2402,2026-07-25,Submitted
+1326,2404,2025-11-06,Pending
+1327,2405,2025-02-19,Submitted
+1328,2406,2025-05-10,Submitted
+1329,2407,2024-11-20,Submitted
+1330,2408,2026-02-26,Submitted
+1331,2411,2026-03-25,Conviction Recommended
+1332,2412,2025-07-25,Submitted
+1333,2413,2026-07-27,Submitted
+1334,2415,2025-06-16,Submitted
+1335,2416,2023-12-17,Conviction Recommended
+1336,2418,2023-10-02,Pending
+1337,2420,2026-07-02,Submitted
+1338,2423,2024-06-25,Submitted
+1339,2425,2024-02-28,Pending
+1340,2428,2026-07-17,Conviction Recommended
+1341,2430,2025-01-18,Submitted
+1342,2434,2026-04-25,Conviction Recommended
+1343,2439,2026-05-19,Conviction Recommended
+1344,2440,2023-09-04,Conviction Recommended
+1345,2441,2026-09-22,Submitted
+1346,2443,2025-12-03,Pending
+1347,2444,2025-12-26,Conviction Recommended
+1348,2445,2024-02-22,Conviction Recommended
+1349,2446,2026-11-01,Submitted
+1350,2447,2026-04-11,Pending
+1351,2451,2026-03-14,Submitted
+1352,2452,2026-06-22,Pending
+1353,2454,2025-08-19,Pending
+1354,2457,2026-01-08,Conviction Recommended
+1355,2459,2025-07-19,Pending
+1356,2461,2026-06-21,Conviction Recommended
+1357,2462,2026-03-26,Submitted
+1358,2464,2026-02-07,Submitted
+1359,2465,2025-10-28,Submitted
+1360,2466,2026-01-14,Conviction Recommended
+1361,2469,2026-07-12,Conviction Recommended
+1362,2470,2024-08-11,Conviction Recommended
+1363,2471,2026-01-08,Submitted
+1364,2475,2025-07-15,Pending
+1365,2476,2026-07-08,Pending
+1366,2477,2025-09-23,Pending
+1367,2479,2025-05-23,Submitted
+1368,2483,2026-03-05,Pending
+1369,2487,2024-05-13,Submitted
+1370,2488,2026-07-06,Submitted
+1371,2489,2025-01-25,Submitted
+1372,2490,2025-03-20,Conviction Recommended
+1373,2491,2025-10-17,Pending
+1374,2492,2025-04-27,Submitted
+1375,2493,2026-09-11,Submitted
+1376,2494,2025-01-12,Conviction Recommended
+1377,2495,2026-08-09,Pending
+1378,2496,2024-07-27,Pending
+1379,2500,2026-12-21,Conviction Recommended
+1380,2501,2024-12-11,Pending
+1381,2502,2025-10-09,Submitted
+1382,2506,2025-08-16,Conviction Recommended
+1383,2507,2026-12-19,Pending
+1384,2508,2024-11-19,Conviction Recommended
+1385,2510,2024-04-16,Pending
+1386,2513,2024-12-27,Pending
+1387,2516,2026-05-08,Conviction Recommended
+1388,2517,2026-05-31,Pending
+1389,2518,2024-06-08,Pending
+1390,2519,2024-12-28,Submitted
+1391,2520,2024-06-02,Conviction Recommended
+1392,2522,2026-09-25,Submitted
+1393,2524,2023-09-12,Pending
+1394,2525,2025-11-14,Pending
+1395,2529,2024-08-27,Conviction Recommended
+1396,2530,2024-05-21,Conviction Recommended
+1397,2533,2024-08-13,Pending
+1398,2535,2026-06-27,Submitted
+1399,2538,2026-05-25,Submitted
+1400,2541,2024-03-12,Submitted
+1401,2542,2025-09-11,Submitted
+1402,2543,2024-12-06,Submitted
+1403,2546,2024-04-03,Submitted
+1404,2548,2026-11-02,Submitted
+1405,2550,2024-04-03,Conviction Recommended
+1406,2555,2024-05-28,Submitted
+1407,2557,2024-04-09,Submitted
+1408,2558,2024-11-08,Conviction Recommended
+1409,2559,2026-08-22,Conviction Recommended
+1410,2561,2024-10-06,Submitted
+1411,2562,2025-12-18,Conviction Recommended
+1412,2563,2026-02-05,Conviction Recommended
+1413,2565,2026-09-01,Conviction Recommended
+1414,2566,2025-07-09,Conviction Recommended
+1415,2567,2026-06-28,Submitted
+1416,2570,2025-09-08,Conviction Recommended
+1417,2571,2024-01-29,Conviction Recommended
+1418,2573,2026-04-28,Submitted
+1419,2574,2024-01-06,Submitted
+1420,2575,2025-01-14,Submitted
+1421,2576,2025-10-19,Submitted
+1422,2577,2025-07-29,Conviction Recommended
+1423,2578,2026-05-12,Pending
+1424,2579,2025-09-13,Submitted
+1425,2581,2025-01-28,Pending
+1426,2583,2025-11-17,Conviction Recommended
+1427,2586,2025-05-10,Submitted
+1428,2588,2024-09-28,Pending
+1429,2590,2025-05-13,Submitted
+1430,2592,2024-12-11,Submitted
+1431,2593,2024-02-11,Conviction Recommended
+1432,2596,2025-07-13,Submitted
+1433,2597,2024-12-08,Submitted
+1434,2598,2025-11-26,Pending
+1435,2600,2024-04-26,Conviction Recommended
+1436,2601,2025-10-19,Conviction Recommended
+1437,2602,2024-12-31,Submitted
+1438,2603,2026-03-25,Submitted
+1439,2604,2024-03-30,Submitted
+1440,2606,2025-11-21,Conviction Recommended
+1441,2608,2024-04-07,Pending
+1442,2609,2026-03-02,Conviction Recommended
+1443,2610,2026-10-08,Pending
+1444,2612,2024-04-07,Submitted
+1445,2613,2025-02-17,Conviction Recommended
+1446,2616,2025-03-09,Pending
+1447,2617,2024-09-06,Pending
+1448,2618,2025-05-13,Conviction Recommended
+1449,2619,2026-01-19,Submitted
+1450,2624,2024-04-20,Conviction Recommended
+1451,2626,2024-10-30,Pending
+1452,2628,2025-06-12,Pending
+1453,2632,2025-08-04,Submitted
+1454,2633,2026-03-08,Submitted
+1455,2634,2024-12-09,Conviction Recommended
+1456,2636,2025-10-19,Pending
+1457,2637,2026-07-30,Submitted
+1458,2638,2026-10-25,Pending
+1459,2639,2023-11-27,Submitted
+1460,2641,2025-05-03,Submitted
+1461,2642,2025-12-23,Conviction Recommended
+1462,2643,2025-05-13,Submitted
+1463,2644,2024-09-24,Conviction Recommended
+1464,2646,2024-01-14,Submitted
+1465,2648,2024-08-19,Submitted
+1466,2649,2025-04-29,Pending
+1467,2654,2025-01-17,Pending
+1468,2657,2026-05-25,Pending
+1469,2658,2024-12-30,Submitted
+1470,2659,2026-05-19,Pending
+1471,2662,2024-07-04,Pending
+1472,2663,2023-10-20,Submitted
+1473,2664,2026-04-08,Conviction Recommended
+1474,2665,2024-10-27,Pending
+1475,2668,2025-12-17,Conviction Recommended
+1476,2671,2023-12-26,Submitted
+1477,2672,2025-08-15,Submitted
+1478,2673,2026-03-23,Pending
+1479,2675,2025-01-17,Submitted
+1480,2678,2023-12-19,Pending
+1481,2679,2026-07-15,Pending
+1482,2680,2025-09-30,Submitted
+1483,2681,2023-11-06,Conviction Recommended
+1484,2682,2026-10-12,Conviction Recommended
+1485,2683,2026-03-29,Submitted
+1486,2684,2026-09-01,Submitted
+1487,2686,2025-11-08,Pending
+1488,2687,2025-03-03,Submitted
+1489,2689,2026-08-31,Submitted
+1490,2690,2023-09-18,Conviction Recommended
+1491,2693,2025-05-06,Conviction Recommended
+1492,2694,2026-08-08,Pending
+1493,2696,2024-02-08,Pending
+1494,2697,2025-02-08,Submitted
+1495,2698,2023-11-17,Pending
+1496,2699,2023-12-26,Submitted
+1497,2701,2023-11-22,Submitted
+1498,2703,2025-01-13,Conviction Recommended
+1499,2706,2025-02-06,Pending
+1500,2709,2024-10-21,Submitted
+1501,2713,2024-02-29,Submitted
+1502,2714,2024-04-07,Submitted
+1503,2717,2024-10-11,Conviction Recommended
+1504,2718,2024-01-29,Pending
+1505,2721,2024-02-20,Conviction Recommended
+1506,2722,2024-11-06,Pending
+1507,2723,2026-07-28,Conviction Recommended
+1508,2728,2025-06-12,Pending
+1509,2729,2024-04-14,Submitted
+1510,2730,2025-02-17,Submitted
+1511,2732,2024-01-08,Conviction Recommended
+1512,2733,2025-03-07,Submitted
+1513,2734,2024-11-11,Submitted
+1514,2736,2024-04-30,Submitted
+1515,2739,2025-05-05,Conviction Recommended
+1516,2742,2024-02-01,Conviction Recommended
+1517,2746,2026-07-31,Conviction Recommended
+1518,2748,2024-11-19,Pending
+1519,2750,2025-02-02,Pending
+1520,2751,2026-10-04,Conviction Recommended
+1521,2754,2025-03-23,Conviction Recommended
+1522,2757,2023-11-06,Submitted
+1523,2758,2026-05-15,Conviction Recommended
+1524,2760,2024-04-22,Conviction Recommended
+1525,2763,2025-06-20,Submitted
+1526,2764,2026-04-01,Submitted
+1527,2765,2026-02-02,Conviction Recommended
+1528,2766,2024-06-18,Conviction Recommended
+1529,2767,2025-08-21,Conviction Recommended
+1530,2768,2024-03-25,Conviction Recommended
+1531,2769,2026-08-03,Pending
+1532,2771,2024-04-20,Conviction Recommended
+1533,2772,2024-01-20,Submitted
+1534,2774,2024-11-03,Pending
+1535,2776,2025-10-27,Submitted
+1536,2777,2025-10-30,Pending
+1537,2779,2025-02-10,Conviction Recommended
+1538,2783,2024-07-17,Conviction Recommended
+1539,2785,2025-05-04,Conviction Recommended
+1540,2786,2025-02-18,Conviction Recommended
+1541,2787,2023-12-21,Submitted
+1542,2789,2025-01-18,Pending
+1543,2790,2025-07-22,Pending
+1544,2791,2024-02-10,Pending
+1545,2792,2026-10-25,Submitted
+1546,2793,2024-01-19,Submitted
+1547,2794,2025-10-01,Pending
+1548,2795,2026-07-13,Conviction Recommended
+1549,2796,2025-08-11,Conviction Recommended
+1550,2797,2025-05-15,Conviction Recommended
+1551,2798,2025-04-29,Conviction Recommended
+1552,2799,2024-07-31,Conviction Recommended
+1553,2800,2025-05-27,Submitted
+1554,2801,2023-10-20,Pending
+1555,2802,2026-01-22,Pending
+1556,2804,2026-11-04,Submitted
+1557,2805,2026-07-28,Pending
+1558,2808,2025-04-13,Conviction Recommended
+1559,2809,2023-12-05,Pending
+1560,2810,2024-08-25,Conviction Recommended
+1561,2811,2024-02-10,Pending
+1562,2812,2025-08-25,Submitted
+1563,2813,2024-08-11,Submitted
+1564,2814,2025-12-18,Submitted
+1565,2815,2026-01-27,Pending
+1566,2816,2026-01-10,Conviction Recommended
+1567,2819,2024-12-08,Pending
+1568,2821,2024-04-06,Pending
+1569,2822,2026-01-17,Submitted
+1570,2826,2024-07-12,Pending
+1571,2827,2025-06-20,Submitted
+1572,2828,2024-08-05,Conviction Recommended
+1573,2842,2024-04-03,Conviction Recommended
+1574,2846,2024-12-19,Pending
+1575,2847,2025-09-19,Conviction Recommended
+1576,2848,2024-08-15,Submitted
+1577,2850,2025-12-22,Conviction Recommended
+1578,2852,2026-08-15,Conviction Recommended
+1579,2856,2024-11-15,Submitted
+1580,2857,2025-03-14,Submitted
+1581,2858,2024-09-10,Conviction Recommended
+1582,2859,2024-03-18,Pending
+1583,2862,2025-10-05,Pending
+1584,2863,2024-06-01,Submitted
+1585,2864,2024-06-01,Pending
+1586,2867,2024-05-29,Conviction Recommended
+1587,2868,2026-03-27,Submitted
+1588,2870,2026-07-14,Pending
+1589,2872,2025-06-12,Pending
+1590,2873,2024-07-28,Conviction Recommended
+1591,2874,2025-09-02,Conviction Recommended
+1592,2876,2024-04-05,Submitted
+1593,2877,2026-02-26,Pending
+1594,2878,2025-12-04,Submitted
+1595,2879,2026-06-18,Conviction Recommended
+1596,2882,2025-04-16,Pending
+1597,2883,2026-02-15,Pending
+1598,2884,2026-02-06,Conviction Recommended
+1599,2887,2026-08-19,Submitted
+1600,2891,2025-04-05,Submitted
+1601,2892,2024-01-28,Submitted
+1602,2893,2026-08-14,Submitted
+1603,2895,2026-01-20,Conviction Recommended
+1604,2899,2024-03-25,Conviction Recommended
+1605,2901,2026-02-11,Submitted
+1606,2902,2024-09-21,Pending
+1607,2904,2024-05-02,Pending
+1608,2905,2025-09-23,Conviction Recommended
+1609,2907,2025-08-27,Submitted
+1610,2908,2025-04-11,Pending
+1611,2910,2024-10-28,Conviction Recommended
+1612,2912,2025-09-08,Submitted
+1613,2913,2026-10-08,Pending
+1614,2914,2025-10-10,Pending
+1615,2917,2025-09-05,Conviction Recommended
+1616,2919,2026-04-18,Conviction Recommended
+1617,2920,2024-04-19,Submitted
+1618,2921,2025-12-02,Pending
+1619,2923,2024-06-25,Conviction Recommended
+1620,2924,2026-08-07,Conviction Recommended
+1621,2925,2023-12-01,Submitted
+1622,2926,2024-11-22,Submitted
+1623,2928,2026-05-23,Submitted
+1624,2929,2023-12-04,Submitted
+1625,2930,2025-10-22,Pending
+1626,2932,2023-11-25,Pending
+1627,2933,2024-04-13,Pending
+1628,2934,2025-10-04,Conviction Recommended
+1629,2935,2025-09-12,Conviction Recommended
+1630,2936,2023-10-09,Conviction Recommended
+1631,2937,2025-11-03,Submitted
+1632,2940,2025-10-07,Submitted
+1633,2941,2026-07-17,Pending
+1634,2942,2026-05-21,Pending
+1635,2943,2024-07-04,Submitted
+1636,2947,2024-05-11,Conviction Recommended
+1637,2949,2024-02-23,Pending
+1638,2952,2025-07-09,Submitted
+1639,2958,2026-08-01,Submitted
+1640,2959,2026-07-08,Pending
+1641,2960,2026-04-17,Conviction Recommended
+1642,2962,2024-11-17,Conviction Recommended
+1643,2965,2025-07-31,Pending
+1644,2966,2025-06-29,Submitted
+1645,2968,2025-05-03,Submitted
+1646,2969,2024-07-16,Conviction Recommended
+1647,2970,2026-04-17,Submitted
+1648,2972,2025-02-07,Pending
+1649,2973,2026-01-26,Pending
+1650,2974,2026-08-02,Submitted
+1651,2976,2026-10-18,Pending
+1652,2979,2026-01-01,Submitted
+1653,2980,2026-03-11,Pending
+1654,2983,2024-05-24,Submitted
+1655,2986,2025-08-30,Pending
+1656,2987,2025-01-18,Submitted
+1657,2988,2026-08-22,Submitted
+1658,2989,2024-04-17,Pending
+1659,2991,2024-05-23,Pending
+1660,2992,2026-01-03,Pending
+1661,2994,2026-06-27,Conviction Recommended
+1662,2995,2025-04-26,Pending
+1663,2998,2025-03-05,Pending
+1664,2999,2023-10-14,Conviction Recommended
+1665,3002,2024-03-03,Pending
+1666,3003,2024-05-04,Conviction Recommended
+1667,3005,2025-07-05,Pending
+1668,3006,2024-09-03,Pending
+1669,3008,2026-05-23,Conviction Recommended
+1670,3011,2024-01-30,Submitted
+1671,3012,2026-05-07,Submitted
+1672,3014,2025-02-21,Submitted
+1673,3015,2025-04-04,Pending
+1674,3020,2024-01-07,Submitted
+1675,3021,2024-09-29,Pending
+1676,3022,2025-03-13,Submitted
+1677,3023,2024-05-07,Submitted
+1678,3027,2025-09-16,Conviction Recommended
+1679,3028,2025-03-14,Pending
+1680,3033,2025-12-30,Pending
+1681,3034,2025-05-09,Submitted
+1682,3036,2024-09-08,Submitted
+1683,3037,2025-05-03,Submitted
+1684,3038,2026-02-26,Submitted
+1685,3042,2026-03-27,Conviction Recommended
+1686,3044,2024-08-26,Submitted
+1687,3048,2026-02-14,Pending
+1688,3049,2025-12-30,Pending
+1689,3051,2024-09-06,Submitted
+1690,3052,2024-02-25,Submitted
+1691,3053,2025-12-29,Pending
+1692,3054,2026-08-01,Pending
+1693,3055,2026-07-05,Conviction Recommended
+1694,3057,2024-09-21,Pending
+1695,3058,2023-12-29,Submitted
+1696,3059,2025-11-16,Pending
+1697,3061,2026-03-22,Pending
+1698,3063,2025-04-30,Submitted
+1699,3066,2025-08-21,Pending
+1700,3068,2024-02-21,Pending
+1701,3070,2023-12-27,Submitted
+1702,3071,2024-05-01,Conviction Recommended
+1703,3072,2025-11-03,Pending
+1704,3073,2023-12-25,Submitted
+1705,3075,2024-03-25,Submitted
+1706,3076,2023-12-05,Pending
+1707,3078,2026-09-11,Pending
+1708,3079,2025-10-11,Submitted
+1709,3080,2026-04-28,Pending
+1710,3081,2024-01-27,Conviction Recommended
+1711,3082,2026-01-21,Conviction Recommended
+1712,3085,2024-01-19,Conviction Recommended
+1713,3086,2025-08-23,Submitted
+1714,3088,2026-02-23,Pending
+1715,3089,2024-10-26,Pending
+1716,3091,2024-02-10,Pending
+1717,3092,2023-12-12,Submitted
+1718,3093,2026-07-04,Submitted
+1719,3096,2024-05-04,Pending
+1720,3097,2026-06-16,Pending
+1721,3099,2025-05-18,Submitted
+1722,3100,2023-12-23,Submitted
+1723,3102,2024-05-26,Conviction Recommended
+1724,3103,2025-01-20,Submitted
+1725,3104,2025-10-05,Submitted
+1726,3108,2024-08-14,Conviction Recommended
+1727,3109,2025-04-30,Conviction Recommended
+1728,3112,2024-09-21,Conviction Recommended
+1729,3113,2024-07-08,Submitted
+1730,3114,2026-02-17,Pending
+1731,3115,2024-09-18,Conviction Recommended
+1732,3121,2024-04-04,Pending
+1733,3124,2026-06-17,Pending
+1734,3125,2024-08-05,Conviction Recommended
+1735,3126,2024-04-02,Conviction Recommended
+1736,3127,2026-07-03,Pending
+1737,3129,2025-04-06,Conviction Recommended
+1738,3130,2024-05-09,Submitted
+1739,3131,2025-03-22,Submitted
+1740,3132,2026-07-10,Pending
+1741,3133,2025-03-15,Conviction Recommended
+1742,3136,2023-11-23,Conviction Recommended
+1743,3140,2024-11-01,Conviction Recommended
+1744,3141,2025-06-08,Submitted
+1745,3144,2025-09-07,Conviction Recommended
+1746,3146,2024-03-22,Conviction Recommended
+1747,3147,2026-03-03,Submitted
+1748,3149,2026-02-10,Conviction Recommended
+1749,3152,2026-07-30,Submitted
+1750,3156,2026-01-17,Conviction Recommended
+1751,3159,2026-08-31,Pending
+1752,3164,2025-04-12,Submitted
+1753,3165,2025-02-18,Pending
+1754,3167,2024-12-29,Pending
+1755,3169,2025-12-26,Conviction Recommended
+1756,3173,2026-06-19,Pending
+1757,3174,2023-10-02,Pending
+1758,3180,2026-07-04,Conviction Recommended
+1759,3181,2024-09-06,Pending
+1760,3182,2025-10-02,Conviction Recommended
+1761,3183,2024-07-13,Submitted
+1762,3184,2024-04-15,Pending
+1763,3185,2025-07-05,Conviction Recommended
+1764,3186,2025-07-14,Submitted
+1765,3187,2026-10-15,Pending
+1766,3189,2025-09-05,Conviction Recommended
+1767,3190,2024-08-20,Conviction Recommended
+1768,3191,2026-07-19,Pending
+1769,3192,2025-06-06,Submitted
+1770,3193,2024-02-06,Pending
+1771,3194,2026-07-01,Submitted
+1772,3195,2025-12-23,Pending
+1773,3196,2026-03-08,Submitted
+1774,3200,2026-09-20,Submitted
+1775,3201,2025-07-16,Submitted
+1776,3203,2026-08-26,Pending
+1777,3205,2024-11-27,Submitted
+1778,3208,2024-11-14,Conviction Recommended
+1779,3209,2026-05-02,Conviction Recommended
+1780,3210,2025-03-31,Submitted
+1781,3212,2023-11-19,Conviction Recommended
+1782,3213,2024-08-15,Pending
+1783,3215,2026-01-13,Submitted
+1784,3216,2026-08-25,Submitted
+1785,3217,2024-02-10,Submitted
+1786,3218,2024-02-02,Submitted
+1787,3219,2025-06-01,Submitted
+1788,3221,2025-01-07,Conviction Recommended
+1789,3222,2026-08-14,Conviction Recommended
+1790,3224,2023-12-19,Submitted
+1791,3225,2024-02-22,Pending
+1792,3226,2024-08-25,Submitted
+1793,3227,2023-11-03,Pending
+1794,3228,2026-11-16,Submitted
+1795,3230,2026-09-20,Conviction Recommended
+1796,3231,2026-10-06,Submitted
+1797,3235,2025-11-18,Submitted
+1798,3237,2024-09-08,Pending
+1799,3238,2025-07-17,Pending
+1800,3240,2026-08-15,Pending
+1801,3241,2024-03-01,Conviction Recommended
+1802,3242,2024-03-29,Conviction Recommended
+1803,3244,2026-09-11,Conviction Recommended
+1804,3246,2024-12-27,Submitted
+1805,3247,2023-10-15,Conviction Recommended
+1806,3248,2025-08-14,Pending
+1807,3250,2025-10-01,Conviction Recommended
+1808,3253,2026-05-05,Submitted
+1809,3254,2025-07-12,Pending
+1810,3255,2025-09-26,Conviction Recommended
+1811,3256,2026-08-08,Conviction Recommended
+1812,3257,2025-01-12,Submitted
+1813,3258,2025-11-28,Pending
+1814,3260,2025-04-27,Conviction Recommended
+1815,3261,2024-06-17,Submitted
+1816,3262,2024-04-08,Conviction Recommended
+1817,3263,2026-04-07,Pending
+1818,3266,2026-01-19,Pending
+1819,3268,2026-07-21,Submitted
+1820,3269,2025-10-28,Submitted
+1821,3273,2026-05-02,Conviction Recommended
+1822,3277,2024-11-29,Submitted
+1823,3281,2025-01-18,Submitted
+1824,3282,2025-01-01,Conviction Recommended
+1825,3284,2023-10-18,Submitted
+1826,3285,2024-12-08,Pending
+1827,3286,2026-08-01,Pending
+1828,3288,2025-03-25,Conviction Recommended
+1829,3289,2025-08-15,Pending
+1830,3291,2023-09-20,Conviction Recommended
+1831,3292,2026-03-23,Conviction Recommended
+1832,3294,2024-11-25,Pending
+1833,3295,2025-07-12,Pending
+1834,3296,2024-08-25,Submitted
+1835,3297,2024-06-17,Submitted
+1836,3298,2024-12-13,Pending
+1837,3299,2026-03-10,Pending
+1838,3303,2025-06-04,Conviction Recommended
+1839,3305,2026-03-27,Pending
+1840,3306,2025-01-07,Pending
+1841,3307,2024-11-05,Submitted
+1842,3309,2025-12-14,Conviction Recommended
+1843,3310,2026-07-31,Submitted
+1844,3311,2025-07-12,Submitted
+1845,3312,2026-11-08,Submitted
+1846,3313,2026-07-01,Pending
+1847,3314,2023-08-18,Conviction Recommended
+1848,3316,2026-03-04,Pending
+1849,3318,2026-03-21,Pending
+1850,3324,2026-07-19,Submitted
+1851,3325,2025-06-10,Pending
+1852,3328,2023-09-16,Conviction Recommended
+1853,3329,2023-11-01,Pending
+1854,3330,2024-10-29,Conviction Recommended
+1855,3331,2026-06-20,Pending
+1856,3333,2025-03-02,Submitted
+1857,3335,2024-01-12,Submitted
+1858,3338,2024-10-06,Conviction Recommended
+1859,3339,2025-07-12,Conviction Recommended
+1860,3342,2024-03-20,Pending
+1861,3343,2024-02-22,Submitted
+1862,3344,2026-06-03,Pending
+1863,3346,2023-10-25,Submitted
+1864,3347,2025-04-09,Submitted
+1865,3349,2025-10-04,Pending
+1866,3350,2026-06-11,Conviction Recommended
+1867,3351,2025-04-30,Submitted
+1868,3352,2025-11-13,Pending
+1869,3354,2023-12-11,Conviction Recommended
+1870,3355,2026-05-04,Conviction Recommended
+1871,3356,2026-08-09,Submitted
+1872,3360,2025-05-28,Conviction Recommended
+1873,3363,2024-09-21,Conviction Recommended
+1874,3364,2025-10-29,Submitted
+1875,3365,2024-04-09,Conviction Recommended
+1876,3366,2026-07-13,Pending
+1877,3367,2023-12-30,Pending
+1878,3370,2025-12-04,Conviction Recommended
+1879,3372,2025-05-21,Pending
+1880,3374,2024-03-19,Pending
+1881,3376,2024-07-01,Submitted
+1882,3379,2025-11-18,Pending
+1883,3380,2025-06-15,Pending
+1884,3382,2024-07-16,Submitted
+1885,3383,2024-03-09,Conviction Recommended
+1886,3385,2026-05-03,Conviction Recommended
+1887,3386,2026-07-03,Submitted
+1888,3387,2024-09-27,Submitted
+1889,3388,2023-12-09,Pending
+1890,3390,2025-01-02,Submitted
+1891,3391,2023-08-25,Pending
+1892,3395,2024-12-11,Pending
+1893,3396,2024-10-13,Submitted
+1894,3398,2023-11-15,Submitted
+1895,3399,2026-02-12,Pending
+1896,3400,2025-06-17,Conviction Recommended
+1897,3401,2024-09-20,Submitted
+1898,3403,2025-05-23,Submitted
+1899,3404,2023-12-18,Pending
+1900,3405,2025-03-05,Submitted
+1901,3406,2025-09-18,Pending
+1902,3407,2026-08-14,Conviction Recommended
+1903,3408,2025-11-08,Conviction Recommended
+1904,3409,2025-08-06,Pending
+1905,3410,2026-02-01,Conviction Recommended
+1906,3412,2025-12-08,Pending
+1907,3413,2026-06-17,Submitted
+1908,3414,2024-07-01,Conviction Recommended
+1909,3416,2024-09-20,Submitted
+1910,3417,2026-03-11,Pending
+1911,3418,2025-04-12,Pending
+1912,3419,2025-02-28,Pending
+1913,3423,2025-10-23,Pending
+1914,3425,2024-08-07,Pending
+1915,3426,2026-04-13,Conviction Recommended
+1916,3427,2024-09-18,Submitted
+1917,3433,2026-02-08,Conviction Recommended
+1918,3437,2025-06-27,Submitted
+1919,3438,2026-06-26,Submitted
+1920,3439,2023-11-16,Conviction Recommended
+1921,3441,2024-01-11,Pending
+1922,3442,2026-08-08,Pending
+1923,3444,2023-12-18,Pending
+1924,3445,2023-11-12,Pending
+1925,3446,2024-05-17,Submitted
+1926,3447,2024-08-07,Submitted
+1927,3448,2025-11-16,Conviction Recommended
+1928,3450,2025-10-20,Conviction Recommended
+1929,3451,2024-07-21,Submitted
+1930,3452,2024-04-20,Pending
+1931,3453,2024-07-07,Conviction Recommended
+1932,3454,2023-12-12,Conviction Recommended
+1933,3456,2025-06-07,Conviction Recommended
+1934,3461,2026-07-02,Conviction Recommended
+1935,3462,2023-12-10,Pending
+1936,3463,2025-04-22,Pending
+1937,3466,2024-01-03,Submitted
+1938,3467,2025-02-28,Submitted
+1939,3468,2026-06-30,Conviction Recommended
+1940,3469,2023-12-12,Submitted
+1941,3473,2025-07-31,Conviction Recommended
+1942,3474,2025-11-20,Pending
+1943,3475,2024-09-12,Submitted
+1944,3476,2026-10-28,Conviction Recommended
+1945,3480,2025-06-30,Submitted
+1946,3481,2025-06-03,Conviction Recommended
+1947,3484,2025-02-01,Submitted
+1948,3487,2025-03-11,Submitted
+1949,3488,2023-11-13,Conviction Recommended
+1950,3492,2024-10-10,Pending
+1951,3493,2024-01-15,Submitted
+1952,3496,2025-04-04,Conviction Recommended
+1953,3499,2026-02-03,Pending
+1954,3500,2025-07-13,Conviction Recommended
+1955,3503,2025-09-12,Pending
+1956,3504,2024-09-27,Submitted
+1957,3506,2023-09-16,Submitted
+1958,3507,2026-01-13,Submitted
+1959,3510,2026-02-27,Submitted
+1960,3511,2026-02-04,Pending
+1961,3512,2025-01-21,Submitted
+1962,3513,2026-11-15,Pending
+1963,3514,2024-02-26,Pending
+1964,3515,2025-12-31,Conviction Recommended
+1965,3516,2025-02-10,Conviction Recommended
+1966,3520,2026-10-27,Conviction Recommended
+1967,3527,2025-09-25,Conviction Recommended
+1968,3528,2024-10-14,Pending
+1969,3529,2025-06-18,Conviction Recommended
+1970,3531,2024-04-13,Submitted
+1971,3532,2026-05-26,Submitted
+1972,3533,2023-11-09,Submitted
+1973,3534,2024-04-04,Submitted
+1974,3535,2024-12-08,Submitted
+1975,3537,2026-03-09,Submitted
+1976,3540,2026-03-07,Submitted
+1977,3544,2024-08-02,Pending
+1978,3545,2026-01-12,Conviction Recommended
+1979,3547,2023-11-08,Submitted
+1980,3549,2023-12-24,Conviction Recommended
+1981,3550,2024-05-10,Conviction Recommended
+1982,3551,2025-09-28,Submitted
+1983,3553,2026-06-15,Conviction Recommended
+1984,3554,2024-10-17,Conviction Recommended
+1985,3555,2024-10-07,Conviction Recommended
+1986,3556,2025-01-08,Conviction Recommended
+1987,3558,2024-02-28,Submitted
+1988,3562,2025-09-27,Pending
+1989,3565,2023-12-05,Pending
+1990,3566,2026-02-06,Conviction Recommended
+1991,3567,2023-12-11,Conviction Recommended
+1992,3568,2025-04-27,Submitted
+1993,3571,2024-05-12,Pending
+1994,3572,2026-04-03,Pending
+1995,3573,2025-11-28,Conviction Recommended
+1996,3575,2024-02-26,Pending
+1997,3576,2024-01-18,Pending
+1998,3577,2026-02-11,Conviction Recommended
+1999,3578,2024-11-03,Submitted
+2000,3580,2026-04-02,Conviction Recommended
+2001,3585,2026-06-18,Conviction Recommended
+2002,3586,2024-12-01,Submitted
+2003,3588,2025-04-08,Pending
+2004,3591,2024-02-26,Submitted
+2005,3592,2025-05-12,Conviction Recommended
+2006,3593,2024-04-14,Submitted
+2007,3594,2025-08-04,Submitted
+2008,3595,2025-02-03,Pending
+2009,3596,2025-12-22,Submitted
+2010,3597,2024-10-31,Submitted
+2011,3598,2025-08-19,Conviction Recommended
+2012,3599,2025-02-17,Submitted
+2013,3600,2026-03-16,Conviction Recommended
+2014,3602,2024-06-27,Pending
+2015,3604,2025-04-25,Submitted
+2016,3605,2025-02-13,Conviction Recommended
+2017,3606,2024-08-08,Conviction Recommended
+2018,3608,2023-10-29,Submitted
+2019,3614,2024-04-17,Conviction Recommended
+2020,3616,2025-11-09,Pending
+2021,3617,2026-11-03,Pending
+2022,3620,2025-02-01,Submitted
+2023,3622,2023-12-18,Pending
+2024,3626,2025-05-10,Pending
+2025,3629,2026-06-27,Conviction Recommended
+2026,3630,2025-02-14,Submitted
+2027,3632,2026-08-16,Pending
+2028,3635,2025-01-08,Pending
+2029,3636,2024-12-26,Conviction Recommended
+2030,3638,2026-04-14,Conviction Recommended
+2031,3643,2023-12-02,Pending
+2032,3645,2026-12-26,Conviction Recommended
+2033,3647,2024-04-01,Pending
+2034,3651,2025-02-08,Conviction Recommended
+2035,3654,2025-06-26,Pending
+2036,3655,2024-11-17,Conviction Recommended
+2037,3657,2025-12-06,Conviction Recommended
+2038,3658,2024-12-27,Submitted
+2039,3660,2023-11-10,Submitted
+2040,3661,2025-06-30,Pending
+2041,3662,2024-01-19,Conviction Recommended
+2042,3665,2023-12-05,Conviction Recommended
+2043,3666,2024-07-12,Pending
+2044,3669,2026-04-14,Conviction Recommended
+2045,3670,2024-05-11,Conviction Recommended
+2046,3672,2025-07-09,Conviction Recommended
+2047,3673,2023-12-12,Conviction Recommended
+2048,3676,2025-04-16,Submitted
+2049,3677,2024-11-18,Pending
+2050,3678,2023-09-25,Conviction Recommended
+2051,3679,2024-09-27,Conviction Recommended
+2052,3680,2025-10-19,Pending
+2053,3681,2025-12-02,Submitted
+2054,3682,2026-01-31,Pending
+2055,3686,2025-07-19,Conviction Recommended
+2056,3687,2024-07-09,Pending
+2057,3689,2026-05-28,Pending
+2058,3690,2025-07-03,Conviction Recommended
+2059,3691,2025-08-16,Conviction Recommended
+2060,3693,2025-12-14,Conviction Recommended
+2061,3696,2024-04-01,Submitted
+2062,3697,2024-10-22,Conviction Recommended
+2063,3698,2025-06-27,Pending
+2064,3700,2025-08-11,Conviction Recommended
+2065,3701,2025-05-26,Submitted
+2066,3702,2024-11-08,Submitted
+2067,3703,2024-08-09,Submitted
+2068,3707,2023-11-09,Conviction Recommended
+2069,3708,2026-09-11,Pending
+2070,3711,2026-05-05,Conviction Recommended
+2071,3713,2025-01-03,Submitted
+2072,3714,2025-12-09,Submitted
+2073,3715,2026-04-18,Pending
+2074,3716,2026-07-05,Conviction Recommended
+2075,3717,2026-10-10,Submitted
+2076,3718,2026-01-20,Conviction Recommended
+2077,3721,2025-09-05,Conviction Recommended
+2078,3722,2025-12-24,Submitted
+2079,3723,2026-05-29,Submitted
+2080,3726,2024-10-31,Pending
+2081,3727,2025-02-08,Submitted
+2082,3728,2026-04-27,Conviction Recommended
+2083,3729,2025-09-23,Submitted
+2084,3730,2025-07-30,Submitted
+2085,3731,2024-05-20,Pending
+2086,3732,2025-11-25,Conviction Recommended
+2087,3734,2024-08-04,Pending
+2088,3736,2024-03-10,Conviction Recommended
+2089,3740,2026-03-01,Conviction Recommended
+2090,3741,2023-11-11,Pending
+2091,3742,2025-06-30,Pending
+2092,3745,2024-11-07,Submitted
+2093,3746,2024-11-05,Pending
+2094,3750,2024-10-21,Submitted
+2095,3751,2025-06-14,Pending
+2096,3752,2024-02-29,Conviction Recommended
+2097,3754,2026-02-18,Submitted
+2098,3758,2026-05-09,Conviction Recommended
+2099,3759,2025-06-10,Pending
+2100,3760,2026-09-05,Conviction Recommended
+2101,3762,2024-08-24,Submitted
+2102,3764,2026-12-02,Conviction Recommended
+2103,3765,2025-06-09,Submitted
+2104,3769,2026-08-03,Submitted
+2105,3770,2024-01-27,Submitted
+2106,3773,2024-12-18,Pending
+2107,3776,2023-12-24,Pending
+2108,3777,2026-10-18,Pending
+2109,3778,2024-04-03,Submitted
+2110,3779,2026-07-22,Pending
+2111,3780,2025-09-23,Pending
+2112,3781,2024-06-23,Pending
+2113,3783,2026-07-17,Conviction Recommended
+2114,3784,2024-03-31,Conviction Recommended
+2115,3787,2026-03-24,Submitted
+2116,3788,2025-07-13,Conviction Recommended
+2117,3791,2025-07-04,Conviction Recommended
+2118,3799,2025-11-11,Conviction Recommended
+2119,3801,2025-12-24,Pending
+2120,3802,2024-10-31,Conviction Recommended
+2121,3805,2025-01-09,Submitted
+2122,3809,2025-05-14,Pending
+2123,3811,2026-07-12,Submitted
+2124,3812,2025-06-19,Conviction Recommended
+2125,3813,2025-07-10,Conviction Recommended
+2126,3814,2024-05-11,Conviction Recommended
+2127,3818,2024-03-13,Submitted
+2128,3819,2025-12-19,Conviction Recommended
+2129,3820,2026-09-24,Submitted
+2130,3823,2025-03-25,Conviction Recommended
+2131,3825,2026-07-05,Pending
+2132,3826,2026-06-28,Pending
+2133,3827,2024-08-23,Conviction Recommended
+2134,3828,2026-09-07,Submitted
+2135,3830,2026-06-20,Conviction Recommended
+2136,3833,2026-11-01,Submitted
+2137,3838,2023-11-12,Submitted
+2138,3841,2023-11-29,Pending
+2139,3842,2026-06-16,Submitted
+2140,3843,2024-05-01,Pending
+2141,3844,2024-07-14,Pending
+2142,3846,2024-09-20,Submitted
+2143,3847,2024-07-15,Submitted
+2144,3848,2024-08-14,Submitted
+2145,3849,2026-03-11,Submitted
+2146,3850,2024-12-28,Conviction Recommended
+2147,3852,2024-02-25,Conviction Recommended
+2148,3856,2024-12-10,Conviction Recommended
+2149,3857,2024-02-19,Conviction Recommended
+2150,3858,2026-07-19,Pending
+2151,3859,2024-06-19,Pending
+2152,3861,2024-10-26,Conviction Recommended
+2153,3862,2025-02-02,Pending
+2154,3864,2026-06-27,Conviction Recommended
+2155,3865,2024-08-07,Submitted
+2156,3866,2026-03-19,Conviction Recommended
+2157,3868,2024-02-14,Pending
+2158,3869,2025-12-05,Submitted
+2159,3870,2026-01-11,Pending
+2160,3871,2024-12-22,Pending
+2161,3872,2023-08-29,Pending
+2162,3875,2025-01-30,Conviction Recommended
+2163,3878,2025-03-22,Submitted
+2164,3879,2026-04-22,Conviction Recommended
+2165,3880,2024-09-06,Pending
+2166,3881,2025-03-06,Conviction Recommended
+2167,3884,2025-07-10,Conviction Recommended
+2168,3885,2025-04-06,Submitted
+2169,3886,2026-05-22,Submitted
+2170,3889,2024-10-22,Conviction Recommended
+2171,3890,2026-09-12,Submitted
+2172,3891,2026-04-09,Submitted
+2173,3892,2026-07-26,Pending
+2174,3893,2026-07-29,Pending
+2175,3895,2025-11-28,Submitted
+2176,3897,2024-12-02,Pending
+2177,3899,2024-10-21,Pending
+2178,3900,2026-04-17,Submitted
+2179,3903,2025-04-26,Pending
+2180,3904,2025-10-18,Submitted
+2181,3905,2024-09-07,Conviction Recommended
+2182,3908,2024-11-06,Conviction Recommended
+2183,3915,2025-02-02,Submitted
+2184,3916,2024-03-08,Pending
+2185,3917,2026-03-17,Submitted
+2186,3919,2024-07-11,Pending
+2187,3920,2024-03-05,Submitted
+2188,3921,2025-02-02,Conviction Recommended
+2189,3922,2024-07-25,Conviction Recommended
+2190,3923,2026-08-10,Pending
+2191,3924,2025-09-20,Submitted
+2192,3927,2025-09-14,Submitted
+2193,3928,2026-03-23,Submitted
+2194,3930,2024-04-18,Pending
+2195,3931,2024-03-09,Submitted
+2196,3934,2025-06-25,Submitted
+2197,3935,2023-11-09,Pending
+2198,3937,2025-07-23,Conviction Recommended
+2199,3938,2024-12-26,Conviction Recommended
+2200,3939,2024-04-19,Submitted
+2201,3940,2024-06-02,Submitted
+2202,3942,2024-06-30,Submitted
+2203,3943,2025-01-09,Pending
+2204,3944,2026-07-07,Submitted
+2205,3948,2025-01-30,Submitted
+2206,3950,2026-05-06,Conviction Recommended
+2207,3951,2024-11-05,Submitted
+2208,3953,2026-03-17,Conviction Recommended
+2209,3954,2025-06-28,Conviction Recommended
+2210,3956,2024-07-16,Submitted
+2211,3958,2026-07-25,Conviction Recommended
+2212,3960,2024-06-23,Conviction Recommended
+2213,3963,2024-05-12,Conviction Recommended
+2214,3965,2026-02-19,Conviction Recommended
+2215,3967,2024-04-12,Submitted
+2216,3969,2025-11-20,Submitted
+2217,3971,2024-06-15,Conviction Recommended
+2218,3975,2026-06-27,Submitted
+2219,3976,2023-12-21,Pending
+2220,3978,2023-10-28,Conviction Recommended
+2221,3979,2023-10-29,Pending
+2222,3982,2024-06-27,Conviction Recommended
+2223,3986,2024-04-06,Submitted
+2224,3988,2025-07-06,Conviction Recommended
+2225,3990,2025-10-16,Conviction Recommended
+2226,3995,2025-01-21,Submitted
+2227,3999,2025-03-28,Conviction Recommended
+2228,4001,2024-10-08,Conviction Recommended
+2229,4002,2024-01-07,Submitted
+2230,4003,2025-07-10,Submitted
+2231,4004,2026-01-04,Submitted
+2232,4006,2023-12-31,Pending
+2233,4008,2026-06-24,Pending
+2234,4014,2026-08-06,Pending
+2235,4015,2024-04-22,Conviction Recommended
+2236,4016,2025-07-12,Submitted
+2237,4018,2024-01-03,Conviction Recommended
+2238,4019,2025-07-15,Submitted
+2239,4023,2025-09-01,Submitted
+2240,4024,2024-01-31,Submitted
+2241,4026,2024-06-24,Submitted
+2242,4027,2025-01-04,Pending
+2243,4031,2024-01-27,Submitted
+2244,4032,2025-09-07,Pending
+2245,4033,2025-01-02,Conviction Recommended
+2246,4034,2025-03-24,Conviction Recommended
+2247,4036,2023-11-09,Conviction Recommended
+2248,4037,2025-11-09,Submitted
+2249,4038,2025-03-10,Pending
+2250,4039,2026-02-08,Submitted
+2251,4040,2025-03-18,Submitted
+2252,4042,2025-08-29,Submitted
+2253,4043,2024-08-13,Pending
+2254,4044,2026-08-30,Pending
+2255,4045,2025-03-29,Conviction Recommended
+2256,4049,2025-06-19,Conviction Recommended
+2257,4055,2025-01-17,Pending
+2258,4059,2026-01-13,Conviction Recommended
+2259,4060,2026-01-31,Submitted
+2260,4062,2026-06-10,Conviction Recommended
+2261,4066,2025-03-31,Submitted
+2262,4067,2026-05-19,Submitted
+2263,4068,2026-02-27,Pending
+2264,4070,2024-03-01,Pending
+2265,4071,2026-04-29,Pending
+2266,4072,2025-12-03,Conviction Recommended
+2267,4073,2025-04-22,Submitted
+2268,4075,2024-10-16,Conviction Recommended
+2269,4078,2024-02-01,Pending
+2270,4082,2025-12-24,Submitted
+2271,4083,2025-08-03,Submitted
+2272,4085,2024-06-25,Pending
+2273,4086,2025-01-12,Conviction Recommended
+2274,4089,2025-01-17,Conviction Recommended
+2275,4091,2023-10-05,Pending
+2276,4096,2025-03-27,Pending
+2277,4097,2024-10-12,Submitted
+2278,4098,2025-03-31,Submitted
+2279,4101,2026-01-08,Pending
+2280,4102,2025-05-20,Pending
+2281,4103,2026-02-16,Conviction Recommended
+2282,4106,2024-02-05,Submitted
+2283,4107,2025-08-24,Pending
+2284,4108,2024-05-20,Pending
+2285,4109,2024-08-11,Conviction Recommended
+2286,4111,2024-01-22,Pending
+2287,4112,2024-03-29,Pending
+2288,4113,2025-07-17,Pending
+2289,4115,2026-12-02,Conviction Recommended
+2290,4116,2023-10-06,Conviction Recommended
+2291,4120,2024-10-29,Submitted
+2292,4121,2025-06-06,Pending
+2293,4125,2025-09-07,Conviction Recommended
+2294,4129,2024-09-22,Conviction Recommended
+2295,4130,2026-07-02,Conviction Recommended
+2296,4134,2024-03-31,Submitted
+2297,4136,2024-02-29,Pending
+2298,4139,2025-04-21,Conviction Recommended
+2299,4143,2026-01-23,Conviction Recommended
+2300,4144,2024-05-27,Conviction Recommended
+2301,4145,2025-05-08,Pending
+2302,4146,2024-10-21,Conviction Recommended
+2303,4150,2024-10-26,Submitted
+2304,4151,2024-01-08,Submitted
+2305,4152,2024-09-07,Pending
+2306,4153,2025-10-03,Pending
+2307,4155,2024-09-17,Submitted
+2308,4156,2024-07-29,Conviction Recommended
+2309,4157,2024-02-15,Submitted
+2310,4158,2025-11-19,Submitted
+2311,4159,2026-04-25,Conviction Recommended
+2312,4161,2026-05-02,Submitted
+2313,4162,2025-03-11,Pending
+2314,4163,2024-01-17,Conviction Recommended
+2315,4165,2026-07-27,Pending
+2316,4167,2026-09-02,Conviction Recommended
+2317,4169,2025-09-17,Submitted
+2318,4170,2023-09-01,Pending
+2319,4171,2024-12-12,Submitted
+2320,4175,2024-02-08,Submitted
+2321,4177,2023-12-25,Pending
+2322,4179,2025-10-28,Submitted
+2323,4180,2024-01-14,Submitted
+2324,4181,2024-10-03,Submitted
+2325,4182,2025-02-26,Pending
+2326,4183,2026-01-17,Submitted
+2327,4184,2025-06-08,Conviction Recommended
+2328,4186,2026-01-17,Submitted
+2329,4189,2025-04-16,Submitted
+2330,4190,2025-06-27,Submitted
+2331,4191,2025-11-10,Conviction Recommended
+2332,4192,2025-01-04,Submitted
+2333,4196,2024-03-28,Pending
+2334,4197,2023-12-20,Submitted
+2335,4200,2026-05-03,Conviction Recommended
+2336,4201,2025-05-08,Submitted
+2337,4203,2025-09-26,Pending
+2338,4204,2026-06-10,Submitted
+2339,4205,2025-01-03,Pending
+2340,4207,2024-10-05,Conviction Recommended
+2341,4208,2026-10-07,Pending
+2342,4211,2025-12-21,Conviction Recommended
+2343,4212,2024-09-30,Pending
+2344,4213,2026-08-15,Conviction Recommended
+2345,4215,2024-11-21,Submitted
+2346,4216,2026-10-30,Pending
+2347,4217,2024-12-24,Conviction Recommended
+2348,4220,2024-04-02,Pending
+2349,4223,2025-10-07,Submitted
+2350,4224,2025-11-28,Conviction Recommended
+2351,4225,2026-07-02,Submitted
+2352,4226,2025-02-25,Submitted
+2353,4227,2026-11-17,Submitted
+2354,4228,2026-10-10,Pending
+2355,4229,2026-07-25,Conviction Recommended
+2356,4230,2025-03-30,Submitted
+2357,4231,2026-06-16,Conviction Recommended
+2358,4232,2026-07-03,Pending
+2359,4237,2024-06-01,Conviction Recommended
+2360,4238,2023-10-05,Conviction Recommended
+2361,4240,2026-03-06,Pending
+2362,4241,2026-03-29,Submitted
+2363,4242,2024-08-12,Submitted
+2364,4245,2024-04-04,Submitted
+2365,4250,2025-04-05,Pending
+2366,4252,2024-01-07,Pending
+2367,4253,2024-10-06,Conviction Recommended
+2368,4255,2024-10-10,Conviction Recommended
+2369,4257,2026-07-14,Conviction Recommended
+2370,4259,2026-04-10,Pending
+2371,4263,2026-07-14,Conviction Recommended
+2372,4264,2026-01-22,Conviction Recommended
+2373,4266,2025-12-18,Conviction Recommended
+2374,4269,2026-04-27,Pending
+2375,4270,2024-12-18,Pending
+2376,4271,2026-02-25,Submitted
+2377,4272,2025-09-03,Conviction Recommended
+2378,4275,2026-05-17,Pending
+2379,4277,2025-10-23,Submitted
+2380,4279,2025-11-19,Conviction Recommended
+2381,4280,2024-05-20,Submitted
+2382,4282,2025-04-06,Submitted
+2383,4283,2026-07-03,Submitted
+2384,4284,2024-01-14,Pending
+2385,4285,2023-11-18,Submitted
+2386,4287,2026-05-01,Submitted
+2387,4289,2024-11-04,Conviction Recommended
+2388,4290,2026-03-21,Submitted
+2389,4291,2025-12-09,Conviction Recommended
+2390,4294,2026-08-26,Submitted
+2391,4295,2024-01-28,Pending
+2392,4296,2023-12-26,Submitted
+2393,4297,2025-11-06,Conviction Recommended
+2394,4298,2024-04-05,Conviction Recommended
+2395,4303,2024-10-17,Submitted
+2396,4304,2025-07-12,Conviction Recommended
+2397,4305,2026-09-03,Pending
+2398,4306,2025-03-03,Conviction Recommended
+2399,4307,2024-06-13,Pending
+2400,4309,2026-02-14,Pending
+2401,4312,2024-02-23,Pending
+2402,4314,2024-05-31,Submitted
+2403,4319,2025-04-04,Pending
+2404,4323,2024-12-25,Conviction Recommended
+2405,4326,2025-06-26,Submitted
+2406,4328,2025-10-04,Pending
+2407,4330,2025-04-25,Pending
+2408,4333,2024-01-13,Conviction Recommended
+2409,4334,2026-03-06,Pending
+2410,4335,2024-12-11,Pending
+2411,4336,2025-03-17,Pending
+2412,4337,2025-08-19,Conviction Recommended
+2413,4338,2023-10-03,Conviction Recommended
+2414,4341,2025-12-28,Conviction Recommended
+2415,4342,2025-05-25,Conviction Recommended
+2416,4344,2024-11-10,Submitted
+2417,4347,2025-07-03,Pending
+2418,4348,2023-12-22,Conviction Recommended
+2419,4351,2023-10-28,Pending
+2420,4354,2024-05-13,Pending
+2421,4355,2025-09-03,Conviction Recommended
+2422,4356,2025-05-03,Submitted
+2423,4358,2026-09-24,Conviction Recommended
+2424,4360,2026-02-20,Submitted
+2425,4361,2026-07-28,Submitted
+2426,4362,2025-10-22,Submitted
+2427,4363,2024-02-10,Conviction Recommended
+2428,4364,2024-01-21,Submitted
+2429,4367,2023-10-28,Submitted
+2430,4368,2025-06-01,Submitted
+2431,4369,2025-06-06,Conviction Recommended
+2432,4371,2024-04-16,Pending
+2433,4373,2026-07-03,Pending
+2434,4374,2026-09-19,Conviction Recommended
+2435,4375,2026-03-02,Pending
+2436,4377,2025-11-24,Conviction Recommended
+2437,4382,2025-02-28,Submitted
+2438,4384,2025-04-19,Submitted
+2439,4386,2025-07-19,Pending
+2440,4387,2023-11-04,Pending
+2441,4389,2024-08-01,Conviction Recommended
+2442,4390,2025-07-12,Submitted
+2443,4393,2026-05-07,Conviction Recommended
+2444,4394,2026-05-23,Pending
+2445,4395,2025-11-16,Submitted
+2446,4397,2024-10-24,Submitted
+2447,4400,2025-04-30,Pending
+2448,4401,2025-09-23,Submitted
+2449,4402,2023-10-15,Conviction Recommended
+2450,4403,2025-01-19,Conviction Recommended
+2451,4405,2024-10-07,Pending
+2452,4407,2024-09-17,Submitted
+2453,4409,2026-07-03,Submitted
+2454,4410,2025-08-06,Pending
+2455,4411,2024-10-11,Conviction Recommended
+2456,4413,2026-06-26,Pending
+2457,4418,2026-06-26,Pending
+2458,4421,2025-04-14,Pending
+2459,4422,2023-12-12,Pending
+2460,4426,2026-07-23,Submitted
+2461,4427,2024-06-05,Submitted
+2462,4428,2025-01-20,Submitted
+2463,4432,2026-05-01,Pending
+2464,4433,2026-08-24,Pending
+2465,4438,2026-04-21,Pending
+2466,4439,2024-08-26,Pending
+2467,4440,2024-01-14,Submitted
+2468,4441,2024-04-24,Conviction Recommended
+2469,4445,2025-11-09,Conviction Recommended
+2470,4446,2026-06-22,Submitted
+2471,4448,2025-05-12,Submitted
+2472,4449,2025-04-05,Pending
+2473,4450,2024-11-12,Submitted
+2474,4451,2024-09-19,Conviction Recommended
+2475,4452,2025-08-09,Submitted
+2476,4454,2024-02-24,Pending
+2477,4457,2026-05-07,Conviction Recommended
+2478,4460,2023-12-01,Pending
+2479,4462,2026-10-01,Conviction Recommended
+2480,4470,2025-12-19,Submitted
+2481,4471,2024-12-29,Conviction Recommended
+2482,4473,2025-10-18,Conviction Recommended
+2483,4474,2025-07-24,Pending
+2484,4476,2023-11-19,Pending
+2485,4477,2025-05-03,Pending
+2486,4481,2024-10-20,Conviction Recommended
+2487,4482,2026-04-18,Submitted
+2488,4484,2024-04-05,Pending
+2489,4485,2024-08-27,Submitted
+2490,4487,2025-06-04,Conviction Recommended
+2491,4488,2023-11-04,Conviction Recommended
+2492,4489,2025-08-11,Submitted
+2493,4492,2024-10-24,Submitted
+2494,4493,2025-04-18,Pending
+2495,4494,2026-03-14,Submitted
+2496,4495,2024-01-27,Submitted
+2497,4496,2025-12-18,Submitted
+2498,4500,2024-05-16,Pending
+2499,4501,2025-06-20,Pending
+2500,4502,2024-06-13,Conviction Recommended
+2501,4503,2024-03-23,Submitted
+2502,4504,2025-10-31,Conviction Recommended
+2503,4508,2025-07-20,Pending
+2504,4509,2026-04-26,Conviction Recommended
+2505,4511,2026-10-28,Pending
+2506,4512,2025-08-02,Conviction Recommended
+2507,4514,2024-07-30,Pending
+2508,4517,2024-10-09,Pending
+2509,4518,2024-09-25,Pending
+2510,4520,2026-09-23,Pending
+2511,4521,2025-02-01,Submitted
+2512,4523,2025-03-08,Pending
+2513,4525,2023-12-07,Pending
+2514,4527,2026-04-18,Conviction Recommended
+2515,4529,2025-06-05,Pending
+2516,4533,2025-10-03,Pending
+2517,4534,2025-04-16,Submitted
+2518,4535,2024-12-22,Conviction Recommended
+2519,4536,2026-02-15,Conviction Recommended
+2520,4537,2025-03-09,Submitted
+2521,4538,2026-05-14,Submitted
+2522,4539,2025-03-31,Conviction Recommended
+2523,4540,2024-02-21,Pending
+2524,4541,2025-02-15,Pending
+2525,4546,2025-05-21,Conviction Recommended
+2526,4547,2026-09-12,Submitted
+2527,4548,2026-05-12,Submitted
+2528,4552,2026-05-05,Pending
+2529,4553,2024-01-29,Pending
+2530,4555,2024-11-20,Conviction Recommended
+2531,4556,2026-11-10,Pending
+2532,4558,2025-03-09,Conviction Recommended
+2533,4559,2026-02-21,Submitted
+2534,4561,2026-06-29,Conviction Recommended
+2535,4563,2026-07-02,Submitted
+2536,4567,2024-11-29,Conviction Recommended
+2537,4569,2024-05-03,Submitted
+2538,4575,2024-06-18,Pending
+2539,4576,2024-01-25,Pending
+2540,4577,2024-11-28,Submitted
+2541,4578,2026-10-29,Pending
+2542,4579,2025-01-13,Submitted
+2543,4580,2026-05-25,Pending
+2544,4581,2025-11-14,Pending
+2545,4584,2024-02-12,Submitted
+2546,4585,2025-02-01,Conviction Recommended
+2547,4588,2025-10-04,Conviction Recommended
+2548,4590,2024-12-29,Conviction Recommended
+2549,4591,2025-03-01,Conviction Recommended
+2550,4594,2025-09-03,Pending
+2551,4595,2024-09-25,Submitted
+2552,4596,2026-06-14,Conviction Recommended
+2553,4597,2025-01-21,Conviction Recommended
+2554,4599,2026-05-24,Conviction Recommended
+2555,4600,2026-02-16,Submitted
+2556,4603,2024-02-22,Submitted
+2557,4605,2025-10-02,Pending
+2558,4606,2026-08-30,Submitted
+2559,4608,2026-08-18,Submitted
+2560,4609,2025-07-12,Pending
+2561,4610,2026-01-21,Conviction Recommended
+2562,4613,2023-10-04,Submitted
+2563,4614,2025-10-10,Conviction Recommended
+2564,4615,2024-10-10,Submitted
+2565,4616,2025-10-07,Submitted
+2566,4620,2025-06-28,Pending
+2567,4626,2026-11-24,Submitted
+2568,4628,2026-01-17,Pending
+2569,4629,2025-03-24,Submitted
+2570,4630,2026-01-17,Pending
+2571,4632,2024-11-10,Submitted
+2572,4634,2025-10-15,Submitted
+2573,4635,2025-03-21,Submitted
+2574,4641,2026-08-17,Submitted
+2575,4642,2026-06-29,Pending
+2576,4646,2025-11-23,Conviction Recommended
+2577,4647,2024-10-24,Submitted
+2578,4650,2025-08-19,Pending
+2579,4651,2026-07-11,Pending
+2580,4652,2026-01-28,Submitted
+2581,4655,2025-10-21,Submitted
+2582,4656,2025-02-28,Conviction Recommended
+2583,4658,2026-05-09,Submitted
+2584,4659,2025-08-01,Conviction Recommended
+2585,4661,2026-01-25,Conviction Recommended
+2586,4668,2025-12-15,Conviction Recommended
+2587,4669,2026-02-07,Submitted
+2588,4670,2024-04-25,Submitted
+2589,4672,2024-07-25,Submitted
+2590,4673,2026-06-25,Submitted
+2591,4674,2025-10-27,Submitted
+2592,4677,2024-04-18,Pending
+2593,4678,2026-05-11,Submitted
+2594,4679,2026-12-01,Pending
+2595,4680,2024-01-15,Pending
+2596,4681,2025-12-02,Conviction Recommended
+2597,4682,2025-01-31,Conviction Recommended
+2598,4683,2025-03-29,Pending
+2599,4691,2024-05-07,Pending
+2600,4694,2023-10-31,Conviction Recommended
+2601,4698,2026-09-03,Submitted
+2602,4699,2026-07-22,Pending
+2603,4700,2024-07-26,Pending
+2604,4704,2024-05-31,Pending
+2605,4705,2026-09-18,Conviction Recommended
+2606,4706,2024-05-01,Conviction Recommended
+2607,4707,2024-07-21,Conviction Recommended
+2608,4708,2025-01-15,Pending
+2609,4710,2025-11-23,Conviction Recommended
+2610,4711,2024-02-27,Pending
+2611,4713,2024-04-13,Submitted
+2612,4715,2025-05-15,Conviction Recommended
+2613,4717,2024-09-03,Pending
+2614,4718,2026-07-16,Conviction Recommended
+2615,4719,2024-01-08,Conviction Recommended
+2616,4725,2024-11-18,Submitted
+2617,4726,2023-10-24,Conviction Recommended
+2618,4727,2024-11-30,Submitted
+2619,4729,2025-08-03,Submitted
+2620,4732,2025-07-21,Pending
+2621,4733,2024-12-09,Pending
+2622,4735,2023-12-20,Pending
+2623,4737,2025-11-13,Pending
+2624,4738,2024-08-09,Submitted
+2625,4739,2025-04-24,Pending
+2626,4742,2026-04-03,Pending
+2627,4743,2026-01-24,Submitted
+2628,4747,2024-10-26,Submitted
+2629,4748,2024-08-28,Conviction Recommended
+2630,4750,2025-08-28,Conviction Recommended
+2631,4751,2026-05-31,Pending
+2632,4753,2024-02-03,Conviction Recommended
+2633,4755,2024-08-11,Conviction Recommended
+2634,4757,2026-03-10,Conviction Recommended
+2635,4758,2023-12-25,Submitted
+2636,4760,2024-08-01,Conviction Recommended
+2637,4764,2025-06-24,Conviction Recommended
+2638,4765,2026-07-30,Submitted
+2639,4766,2026-06-28,Submitted
+2640,4767,2024-12-08,Conviction Recommended
+2641,4768,2024-02-20,Conviction Recommended
+2642,4771,2024-03-06,Submitted
+2643,4773,2024-09-27,Conviction Recommended
+2644,4774,2025-07-12,Submitted
+2645,4775,2024-11-18,Pending
+2646,4776,2024-09-09,Conviction Recommended
+2647,4777,2025-11-21,Pending
+2648,4779,2024-06-09,Conviction Recommended
+2649,4780,2024-04-19,Conviction Recommended
+2650,4782,2026-09-24,Conviction Recommended
+2651,4783,2026-05-08,Pending
+2652,4788,2025-11-19,Pending
+2653,4789,2026-10-01,Pending
+2654,4791,2023-12-29,Submitted
+2655,4792,2024-05-11,Conviction Recommended
+2656,4796,2025-11-05,Pending
+2657,4797,2024-07-04,Pending
+2658,4798,2026-01-24,Conviction Recommended
+2659,4799,2025-04-29,Pending
+2660,4800,2025-09-13,Submitted
+2661,4804,2026-11-05,Submitted
+2662,4805,2026-06-25,Conviction Recommended
+2663,4806,2025-03-17,Pending
+2664,4807,2024-10-10,Submitted
+2665,4808,2024-12-10,Conviction Recommended
+2666,4811,2025-12-25,Submitted
+2667,4813,2024-06-08,Pending
+2668,4815,2023-12-10,Pending
+2669,4817,2025-01-05,Submitted
+2670,4818,2023-12-04,Pending
+2671,4821,2026-02-14,Pending
+2672,4823,2024-02-11,Submitted
+2673,4825,2025-11-05,Submitted
+2674,4826,2024-06-01,Pending
+2675,4827,2026-10-05,Submitted
+2676,4828,2026-02-12,Pending
+2677,4829,2024-09-23,Submitted
+2678,4832,2023-11-25,Submitted
+2679,4835,2024-11-29,Pending
+2680,4836,2024-10-02,Submitted
+2681,4837,2024-05-13,Conviction Recommended
+2682,4838,2023-11-16,Pending
+2683,4840,2024-04-04,Conviction Recommended
+2684,4841,2026-02-26,Conviction Recommended
+2685,4844,2025-03-22,Conviction Recommended
+2686,4846,2026-09-24,Pending
+2687,4848,2026-03-28,Conviction Recommended
+2688,4849,2026-08-02,Conviction Recommended
+2689,4850,2026-07-16,Submitted
+2690,4851,2026-06-22,Conviction Recommended
+2691,4852,2026-01-08,Submitted
+2692,4854,2025-09-17,Conviction Recommended
+2693,4857,2025-05-15,Pending
+2694,4858,2025-05-02,Pending
+2695,4859,2024-01-12,Submitted
+2696,4860,2025-01-17,Submitted
+2697,4861,2025-08-12,Conviction Recommended
+2698,4862,2024-08-21,Submitted
+2699,4863,2024-01-09,Pending
+2700,4864,2024-08-29,Pending
+2701,4867,2026-09-20,Conviction Recommended
+2702,4871,2024-06-15,Conviction Recommended
+2703,4872,2023-12-18,Pending
+2704,4874,2024-12-27,Conviction Recommended
+2705,4875,2025-03-11,Submitted
+2706,4876,2024-08-28,Submitted
+2707,4877,2025-02-23,Pending
+2708,4878,2023-08-04,Submitted
+2709,4879,2024-03-20,Conviction Recommended
+2710,4881,2024-01-20,Submitted
+2711,4883,2024-10-11,Pending
+2712,4884,2025-09-21,Submitted
+2713,4885,2026-05-11,Conviction Recommended
+2714,4887,2025-12-14,Pending
+2715,4888,2025-10-08,Submitted
+2716,4890,2024-06-27,Submitted
+2717,4891,2025-12-19,Submitted
+2718,4892,2025-08-07,Conviction Recommended
+2719,4893,2023-12-15,Submitted
+2720,4894,2024-07-23,Submitted
+2721,4897,2023-12-03,Submitted
+2722,4900,2025-06-27,Conviction Recommended
+2723,4901,2025-12-25,Conviction Recommended
+2724,4902,2026-03-15,Pending
+2725,4903,2025-07-07,Pending
+2726,4904,2025-02-22,Pending
+2727,4906,2024-03-11,Conviction Recommended
+2728,4908,2025-12-30,Pending
+2729,4911,2026-10-03,Pending
+2730,4912,2024-07-01,Pending
+2731,4914,2026-10-15,Pending
+2732,4915,2026-04-23,Conviction Recommended
+2733,4916,2025-03-29,Pending
+2734,4918,2025-08-17,Pending
+2735,4919,2026-01-20,Submitted
+2736,4920,2025-01-23,Submitted
+2737,4921,2024-04-02,Pending
+2738,4923,2026-09-07,Submitted
+2739,4924,2024-03-20,Pending
+2740,4926,2026-01-07,Conviction Recommended
+2741,4930,2026-03-30,Conviction Recommended
+2742,4931,2025-12-14,Conviction Recommended
+2743,4934,2024-03-19,Pending
+2744,4935,2026-08-03,Conviction Recommended
+2745,4937,2026-03-09,Pending
+2746,4938,2024-03-17,Submitted
+2747,4940,2026-04-27,Pending
+2748,4941,2025-06-01,Pending
+2749,4942,2024-01-04,Conviction Recommended
+2750,4944,2026-01-25,Submitted
+2751,4945,2024-09-12,Conviction Recommended
+2752,4946,2026-09-21,Submitted
+2753,4949,2024-11-02,Pending
+2754,4950,2024-05-30,Submitted
+2755,4953,2024-10-26,Submitted
+2756,4954,2026-06-03,Conviction Recommended
+2757,4955,2025-07-28,Pending
+2758,4956,2025-05-10,Pending
+2759,4959,2024-11-11,Conviction Recommended
+2760,4960,2026-05-19,Conviction Recommended
+2761,4961,2023-10-21,Conviction Recommended
+2762,4962,2025-09-18,Conviction Recommended
+2763,4966,2024-05-08,Pending
+2764,4968,2026-08-21,Submitted
+2765,4969,2024-11-17,Pending
+2766,4971,2024-11-25,Conviction Recommended
+2767,4973,2025-01-08,Pending
+2768,4974,2025-10-09,Pending
+2769,4976,2026-02-27,Conviction Recommended
+2770,4977,2024-07-28,Submitted
+2771,4978,2025-03-09,Submitted
+2772,4980,2026-03-17,Pending
+2773,4981,2024-10-11,Conviction Recommended
+2774,4983,2026-06-30,Submitted
+2775,4985,2023-11-26,Conviction Recommended
+2776,4987,2024-09-30,Pending
+2777,4988,2025-04-27,Submitted
+2778,4989,2025-12-14,Conviction Recommended
+2779,4991,2024-06-13,Pending
+2780,4992,2026-02-15,Submitted
+2781,4993,2026-06-25,Conviction Recommended
+2782,4994,2025-04-10,Pending
+2783,4995,2025-04-14,Conviction Recommended
+2784,4996,2025-12-23,Submitted
+2785,4997,2025-01-06,Pending
+2786,4999,2026-01-18,Pending
+2787,5000,2024-10-18,Submitted
+2788,5001,2026-03-25,Submitted
+2789,5007,2024-10-02,Conviction Recommended
+2790,5009,2024-01-03,Pending
+2791,5010,2023-12-31,Submitted
+2792,5011,2025-04-03,Submitted
+2793,5013,2024-09-27,Conviction Recommended
+2794,5015,2024-11-06,Conviction Recommended
+2795,5019,2024-07-09,Conviction Recommended
+2796,5020,2024-02-06,Conviction Recommended
+2797,5023,2024-04-21,Conviction Recommended
+2798,5025,2024-07-15,Pending
+2799,5026,2025-02-07,Pending
+2800,5027,2024-08-18,Conviction Recommended
+2801,5029,2024-01-02,Pending
+2802,5030,2025-11-22,Submitted
+2803,5031,2024-06-09,Submitted
+2804,5032,2025-08-08,Submitted
+2805,5034,2026-08-04,Submitted
+2806,5039,2025-01-02,Submitted
+2807,5040,2023-12-21,Pending
+2808,5043,2024-12-20,Pending
+2809,5044,2025-07-30,Conviction Recommended
+2810,5049,2023-09-08,Conviction Recommended
+2811,5050,2026-07-13,Conviction Recommended
+2812,5054,2026-03-05,Pending
+2813,5058,2026-01-29,Pending
+2814,5059,2025-08-28,Conviction Recommended
+2815,5060,2024-10-11,Conviction Recommended
+2816,5062,2024-02-08,Conviction Recommended
+2817,5063,2026-04-17,Conviction Recommended
+2818,5064,2026-09-25,Submitted
+2819,5065,2025-04-19,Submitted
+2820,5069,2024-08-29,Submitted
+2821,5070,2026-08-09,Conviction Recommended
+2822,5072,2025-01-16,Submitted
+2823,5073,2023-10-06,Submitted
+2824,5074,2025-05-10,Pending
+2825,5076,2025-09-06,Conviction Recommended
+2826,5078,2026-07-19,Submitted
+2827,5080,2026-09-30,Submitted
+2828,5081,2024-11-06,Submitted
+2829,5083,2023-12-28,Submitted
+2830,5085,2025-01-20,Submitted
+2831,5086,2024-07-23,Conviction Recommended
+2832,5088,2025-06-20,Conviction Recommended
+2833,5090,2025-04-24,Conviction Recommended
+2834,5091,2024-07-07,Pending
+2835,5093,2025-09-11,Submitted
+2836,5096,2025-07-12,Submitted
+2837,5097,2024-06-21,Submitted
+2838,5098,2026-01-29,Pending
+2839,5099,2025-02-01,Conviction Recommended
+2840,5100,2024-07-19,Conviction Recommended
+2841,5101,2025-05-02,Submitted
+2842,5102,2024-05-22,Pending
+2843,5104,2025-01-07,Conviction Recommended
+2844,5105,2026-07-06,Submitted
+2845,5106,2024-05-23,Conviction Recommended
+2846,5109,2024-02-11,Pending
+2847,5115,2026-11-15,Submitted
+2848,5116,2025-05-20,Pending
+2849,5117,2026-11-11,Submitted
+2850,5119,2024-04-14,Conviction Recommended
+2851,5120,2024-03-16,Submitted
+2852,5121,2025-05-04,Pending
+2853,5123,2025-12-02,Submitted
+2854,5127,2026-05-06,Submitted
+2855,5128,2025-03-06,Submitted
+2856,5129,2024-05-29,Conviction Recommended
+2857,5130,2025-10-09,Submitted
+2858,5131,2024-12-29,Conviction Recommended
+2859,5132,2024-12-15,Conviction Recommended
+2860,5134,2024-03-05,Submitted
+2861,5135,2025-02-04,Conviction Recommended
+2862,5139,2023-10-25,Pending
+2863,5141,2025-06-26,Submitted
+2864,5142,2026-04-01,Pending
+2865,5143,2024-11-22,Submitted
+2866,5144,2026-09-19,Conviction Recommended
+2867,5147,2023-10-15,Submitted
+2868,5150,2024-10-18,Conviction Recommended
+2869,5151,2026-02-01,Conviction Recommended
+2870,5157,2026-04-22,Pending
+2871,5160,2024-05-01,Submitted
+2872,5163,2024-05-04,Pending
+2873,5164,2024-09-08,Conviction Recommended
+2874,5166,2026-03-03,Pending
+2875,5170,2024-11-08,Submitted
+2876,5173,2025-01-07,Submitted
+2877,5174,2026-01-26,Conviction Recommended
+2878,5175,2025-10-20,Pending
+2879,5177,2023-09-09,Conviction Recommended
+2880,5178,2026-08-11,Pending
+2881,5179,2023-10-13,Conviction Recommended
+2882,5180,2024-02-03,Submitted
+2883,5183,2025-10-18,Pending
+2884,5184,2024-11-26,Submitted
+2885,5187,2025-04-17,Conviction Recommended
+2886,5190,2026-03-06,Pending
+2887,5191,2024-07-05,Pending
+2888,5194,2026-10-07,Conviction Recommended
+2889,5197,2024-04-13,Submitted
+2890,5198,2025-07-10,Submitted
+2891,5201,2024-02-26,Conviction Recommended
+2892,5202,2025-05-21,Submitted
+2893,5203,2023-10-28,Pending
+2894,5205,2024-03-18,Conviction Recommended
+2895,5206,2026-02-09,Submitted
+2896,5207,2023-12-17,Conviction Recommended
+2897,5210,2026-10-07,Submitted
+2898,5211,2024-11-14,Pending
+2899,5215,2026-07-13,Submitted
+2900,5217,2025-07-09,Conviction Recommended
+2901,5218,2024-10-31,Conviction Recommended
+2902,5219,2024-08-29,Submitted
+2903,5221,2026-05-12,Pending
+2904,5223,2025-10-26,Conviction Recommended
+2905,5224,2024-04-19,Conviction Recommended
+2906,5225,2025-10-23,Submitted
+2907,5226,2024-10-06,Pending
+2908,5228,2025-04-22,Pending
+2909,5233,2026-06-16,Conviction Recommended
+2910,5236,2023-12-10,Pending
+2911,5238,2026-06-09,Submitted
+2912,5240,2026-01-13,Pending
+2913,5241,2024-09-16,Submitted
+2914,5242,2025-06-30,Pending
+2915,5246,2025-04-02,Submitted
+2916,5248,2025-02-21,Submitted
+2917,5249,2024-05-29,Pending
+2918,5252,2026-08-11,Pending
+2919,5253,2024-07-17,Conviction Recommended
+2920,5254,2025-08-08,Conviction Recommended
+2921,5255,2024-04-09,Pending
+2922,5256,2024-07-25,Submitted
+2923,5257,2025-03-17,Submitted
+2924,5258,2024-04-26,Submitted
+2925,5260,2024-12-14,Conviction Recommended
+2926,5261,2025-09-09,Submitted
+2927,5262,2026-08-02,Conviction Recommended
+2928,5263,2024-03-06,Submitted
+2929,5264,2025-12-28,Pending
+2930,5265,2026-07-31,Submitted
+2931,5267,2023-12-01,Submitted
+2932,5268,2025-02-22,Pending
+2933,5269,2025-04-14,Pending
+2934,5270,2024-05-05,Conviction Recommended
+2935,5271,2024-03-13,Conviction Recommended
+2936,5273,2024-11-08,Conviction Recommended
+2937,5275,2026-06-14,Submitted
+2938,5276,2024-12-24,Conviction Recommended
+2939,5277,2025-03-03,Pending
+2940,5278,2024-09-07,Submitted
+2941,5279,2025-01-20,Submitted
+2942,5280,2026-06-25,Submitted
+2943,5284,2025-11-26,Pending
+2944,5286,2026-01-23,Pending
+2945,5290,2026-07-25,Submitted
+2946,5292,2026-08-30,Pending
+2947,5293,2024-05-27,Pending
+2948,5294,2026-01-14,Conviction Recommended
+2949,5296,2023-12-13,Pending
+2950,5297,2025-12-07,Submitted
+2951,5298,2025-02-03,Pending
+2952,5299,2026-02-28,Conviction Recommended
+2953,5301,2026-08-23,Submitted
+2954,5302,2024-06-23,Pending
+2955,5303,2024-02-09,Submitted
+2956,5304,2025-05-05,Pending
+2957,5305,2025-08-19,Conviction Recommended
+2958,5307,2025-01-05,Pending
+2959,5308,2025-07-29,Pending
+2960,5309,2025-10-12,Pending
+2961,5311,2024-07-04,Conviction Recommended
+2962,5312,2024-05-13,Conviction Recommended
+2963,5313,2026-09-09,Conviction Recommended
+2964,5314,2026-06-21,Pending
+2965,5316,2025-03-09,Conviction Recommended
+2966,5317,2023-10-16,Pending
+2967,5319,2023-11-06,Conviction Recommended
+2968,5320,2026-06-17,Pending
+2969,5321,2026-10-07,Pending
+2970,5322,2024-02-18,Pending
+2971,5323,2025-03-07,Pending
+2972,5325,2026-04-08,Submitted
+2973,5326,2025-02-28,Pending
+2974,5327,2024-01-20,Conviction Recommended
+2975,5328,2024-09-12,Conviction Recommended
+2976,5330,2023-10-05,Pending
+2977,5331,2025-10-21,Submitted
+2978,5332,2026-04-18,Conviction Recommended
+2979,5335,2026-02-18,Conviction Recommended
+2980,5336,2024-08-22,Submitted
+2981,5338,2024-12-02,Submitted
+2982,5339,2026-03-11,Pending
+2983,5340,2025-01-26,Conviction Recommended
+2984,5343,2025-11-11,Pending
+2985,5344,2026-01-28,Submitted
+2986,5345,2024-02-15,Submitted
+2987,5348,2026-03-09,Submitted
+2988,5349,2024-10-01,Pending
+2989,5350,2025-04-18,Pending
+2990,5352,2023-12-20,Submitted
+2991,5353,2024-08-03,Submitted
+2992,5354,2026-06-17,Conviction Recommended
+2993,5356,2026-06-25,Pending
+2994,5357,2024-11-01,Submitted
+2995,5358,2024-10-31,Submitted
+2996,5367,2025-06-15,Pending
+2997,5368,2025-02-24,Pending
+2998,5369,2026-04-09,Pending
+2999,5370,2025-08-22,Conviction Recommended
+3000,5371,2024-11-12,Submitted
+3001,5372,2024-10-05,Submitted
+3002,5373,2024-05-04,Conviction Recommended
+3003,5374,2025-07-13,Conviction Recommended
+3004,5375,2024-01-07,Pending
+3005,5376,2024-08-06,Submitted
+3006,5378,2025-03-22,Conviction Recommended
+3007,5384,2025-08-12,Conviction Recommended
+3008,5387,2023-12-23,Pending
+3009,5389,2024-07-08,Pending
+3010,5390,2024-11-22,Conviction Recommended
+3011,5391,2024-06-03,Conviction Recommended
+3012,5392,2026-09-20,Conviction Recommended
+3013,5394,2025-04-05,Conviction Recommended
+3014,5395,2025-01-25,Conviction Recommended
+3015,5396,2024-03-08,Pending
+3016,5399,2025-04-30,Conviction Recommended
+3017,5400,2024-03-25,Conviction Recommended
+3018,5402,2025-07-11,Pending
+3019,5403,2025-12-15,Submitted
+3020,5405,2026-01-05,Pending
+3021,5406,2026-02-21,Conviction Recommended
+3022,5407,2024-03-22,Conviction Recommended
+3023,5408,2026-11-04,Pending
+3024,5409,2026-02-27,Pending
+3025,5413,2024-05-01,Conviction Recommended
+3026,5414,2026-07-19,Pending
+3027,5416,2023-11-15,Pending
+3028,5417,2025-01-19,Submitted
+3029,5418,2026-06-10,Conviction Recommended
+3030,5419,2026-10-17,Pending
+3031,5420,2026-10-23,Pending
+3032,5422,2025-05-08,Conviction Recommended
+3033,5423,2024-11-01,Submitted
+3034,5427,2024-03-02,Submitted
+3035,5429,2025-03-09,Conviction Recommended
+3036,5431,2026-04-06,Submitted
+3037,5436,2023-10-25,Submitted
+3038,5437,2025-08-26,Submitted
+3039,5439,2025-12-07,Conviction Recommended
+3040,5441,2024-02-14,Submitted
+3041,5442,2024-12-20,Conviction Recommended
+3042,5443,2025-02-09,Submitted
+3043,5444,2025-04-21,Pending
+3044,5447,2026-05-05,Conviction Recommended
+3045,5448,2024-07-10,Conviction Recommended
+3046,5451,2026-08-06,Submitted
+3047,5452,2026-09-12,Conviction Recommended
+3048,5454,2026-09-03,Submitted
+3049,5455,2026-07-31,Conviction Recommended
+3050,5458,2026-05-13,Pending
+3051,5459,2024-08-18,Pending
+3052,5460,2024-05-06,Pending
+3053,5461,2024-05-27,Conviction Recommended
+3054,5463,2024-08-10,Conviction Recommended
+3055,5464,2026-01-31,Submitted
+3056,5466,2024-09-01,Conviction Recommended
+3057,5467,2025-10-19,Submitted
+3058,5469,2026-03-12,Pending
+3059,5470,2024-08-20,Pending
+3060,5471,2024-01-10,Conviction Recommended
+3061,5473,2026-08-27,Submitted
+3062,5474,2023-12-21,Pending
+3063,5479,2025-08-03,Conviction Recommended
+3064,5481,2025-02-03,Pending
+3065,5482,2025-09-05,Pending
+3066,5483,2025-02-05,Submitted
+3067,5484,2025-04-06,Submitted
+3068,5485,2026-09-16,Conviction Recommended
+3069,5486,2025-01-11,Conviction Recommended
+3070,5487,2025-06-26,Conviction Recommended
+3071,5489,2024-01-31,Submitted
+3072,5490,2026-01-09,Conviction Recommended
+3073,5492,2025-08-19,Submitted
+3074,5494,2026-06-07,Conviction Recommended
+3075,5495,2025-03-04,Conviction Recommended
+3076,5496,2025-11-18,Submitted
+3077,5497,2025-09-16,Conviction Recommended
+3078,5500,2024-02-27,Pending
+3079,5501,2026-01-09,Submitted
+3080,5502,2025-10-27,Conviction Recommended
+3081,5503,2026-07-31,Submitted
+3082,5505,2026-03-27,Pending
+3083,5506,2024-01-15,Submitted
+3084,5508,2026-04-23,Conviction Recommended
+3085,5510,2024-10-27,Pending
+3086,5513,2025-02-13,Pending
+3087,5514,2023-10-09,Submitted
+3088,5517,2024-07-29,Submitted
+3089,5520,2026-01-10,Pending
+3090,5521,2023-12-12,Pending
+3091,5523,2025-04-23,Conviction Recommended
+3092,5524,2024-05-16,Conviction Recommended
+3093,5525,2026-03-13,Conviction Recommended
+3094,5529,2026-02-18,Pending
+3095,5530,2026-01-18,Conviction Recommended
+3096,5531,2024-06-15,Pending
+3097,5532,2024-04-16,Pending
+3098,5533,2025-02-13,Submitted
+3099,5534,2024-04-26,Submitted
+3100,5535,2024-11-02,Submitted
+3101,5537,2026-10-27,Submitted
+3102,5538,2023-08-23,Conviction Recommended
+3103,5539,2024-03-12,Pending
+3104,5540,2024-10-08,Submitted
+3105,5541,2025-06-08,Pending
+3106,5542,2024-06-14,Pending
+3107,5546,2024-08-06,Pending
+3108,5550,2025-12-21,Submitted
+3109,5555,2024-08-15,Pending
+3110,5556,2025-06-15,Submitted
+3111,5557,2024-07-18,Pending
+3112,5559,2025-07-15,Conviction Recommended
+3113,5560,2026-07-21,Conviction Recommended
+3114,5561,2024-02-16,Pending
+3115,5562,2024-03-01,Conviction Recommended
+3116,5563,2025-09-09,Conviction Recommended
+3117,5567,2025-08-04,Conviction Recommended
+3118,5568,2025-11-18,Pending
+3119,5569,2026-02-04,Pending
+3120,5573,2025-04-08,Submitted
+3121,5574,2026-02-01,Pending
+3122,5575,2025-02-24,Submitted
+3123,5577,2024-05-15,Pending
+3124,5579,2024-01-08,Conviction Recommended
+3125,5580,2025-03-05,Conviction Recommended
+3126,5582,2025-07-31,Pending
+3127,5583,2026-05-20,Submitted
+3128,5584,2026-04-10,Submitted
+3129,5586,2026-04-24,Submitted
+3130,5589,2026-02-26,Pending
+3131,5590,2024-05-03,Conviction Recommended
+3132,5600,2024-07-08,Submitted
+3133,5601,2024-11-26,Pending
+3134,5603,2024-07-29,Conviction Recommended
+3135,5604,2024-11-14,Submitted
+3136,5605,2026-06-29,Pending
+3137,5606,2025-06-26,Conviction Recommended
+3138,5607,2025-09-03,Pending
+3139,5609,2025-11-10,Pending
+3140,5610,2026-06-27,Pending
+3141,5612,2025-10-22,Conviction Recommended
+3142,5614,2025-12-23,Conviction Recommended
+3143,5616,2024-01-15,Submitted
+3144,5617,2024-09-15,Pending
+3145,5620,2024-04-03,Conviction Recommended
+3146,5621,2023-09-30,Conviction Recommended
+3147,5622,2026-02-14,Conviction Recommended
+3148,5623,2026-03-11,Conviction Recommended
+3149,5624,2026-03-05,Pending
+3150,5627,2026-04-03,Conviction Recommended
+3151,5629,2026-03-15,Pending
+3152,5630,2025-01-21,Pending
+3153,5634,2025-11-22,Conviction Recommended
+3154,5636,2024-02-23,Submitted
+3155,5637,2024-09-15,Pending
+3156,5640,2024-01-06,Submitted
+3157,5641,2023-08-11,Submitted
+3158,5642,2026-08-06,Submitted
+3159,5645,2023-12-26,Pending
+3160,5647,2025-11-16,Conviction Recommended
+3161,5648,2024-04-17,Conviction Recommended
+3162,5650,2025-03-19,Submitted
+3163,5652,2024-07-02,Submitted
+3164,5653,2026-08-27,Conviction Recommended
+3165,5655,2026-01-26,Pending
+3166,5656,2023-12-06,Submitted
+3167,5659,2026-07-24,Submitted
+3168,5660,2026-08-16,Submitted
+3169,5663,2023-12-26,Pending
+3170,5664,2025-03-04,Conviction Recommended
+3171,5665,2026-04-01,Submitted
+3172,5668,2026-08-10,Conviction Recommended
+3173,5669,2025-08-03,Submitted
+3174,5670,2024-11-03,Conviction Recommended
+3175,5672,2024-03-30,Submitted
+3176,5673,2025-05-06,Conviction Recommended
+3177,5675,2024-07-26,Pending
+3178,5676,2025-07-19,Submitted
+3179,5678,2024-10-06,Pending
+3180,5679,2026-09-06,Submitted
+3181,5681,2024-11-26,Submitted
+3182,5687,2024-08-28,Conviction Recommended
+3183,5688,2023-10-06,Conviction Recommended
+3184,5689,2024-07-06,Submitted
+3185,5690,2024-12-12,Submitted
+3186,5691,2025-01-07,Submitted
+3187,5695,2024-07-17,Pending
+3188,5696,2024-11-02,Pending
+3189,5697,2023-10-15,Submitted
+3190,5701,2024-02-23,Conviction Recommended
+3191,5704,2023-12-27,Submitted
+3192,5707,2024-12-29,Submitted
+3193,5708,2024-09-04,Pending
+3194,5709,2024-05-23,Pending
+3195,5713,2025-12-30,Submitted
+3196,5717,2026-05-24,Submitted
+3197,5718,2024-07-26,Conviction Recommended
+3198,5719,2025-09-15,Submitted
+3199,5721,2025-02-21,Conviction Recommended
+3200,5723,2024-07-06,Conviction Recommended
+3201,5724,2026-01-09,Submitted
+3202,5725,2025-06-15,Pending
+3203,5726,2025-05-21,Submitted
+3204,5729,2025-06-04,Pending
+3205,5731,2025-02-15,Pending
+3206,5732,2026-04-09,Submitted
+3207,5733,2026-08-24,Pending
+3208,5736,2026-01-08,Pending
+3209,5737,2024-10-26,Conviction Recommended
+3210,5740,2026-07-08,Submitted
+3211,5741,2025-02-19,Submitted
+3212,5742,2025-07-05,Conviction Recommended
+3213,5744,2026-05-20,Pending
+3214,5745,2023-11-25,Pending
+3215,5747,2025-08-28,Pending
+3216,5748,2025-04-10,Conviction Recommended
+3217,5750,2026-05-10,Conviction Recommended
+3218,5752,2026-05-30,Submitted
+3219,5754,2024-11-24,Submitted
+3220,5755,2025-03-27,Conviction Recommended
+3221,5757,2025-04-27,Conviction Recommended
+3222,5760,2024-09-14,Conviction Recommended
+3223,5762,2024-08-13,Submitted
+3224,5763,2025-02-20,Pending
+3225,5765,2026-06-22,Conviction Recommended
+3226,5766,2024-12-23,Conviction Recommended
+3227,5768,2024-01-29,Conviction Recommended
+3228,5769,2025-12-05,Conviction Recommended
+3229,5770,2024-09-24,Submitted
+3230,5771,2024-07-03,Pending
+3231,5772,2026-10-13,Submitted
+3232,5773,2025-03-10,Pending
+3233,5776,2025-07-16,Conviction Recommended
+3234,5777,2025-05-17,Pending
+3235,5778,2025-06-11,Pending
+3236,5779,2025-03-31,Pending
+3237,5781,2024-02-18,Submitted
+3238,5782,2024-11-11,Pending
+3239,5784,2026-09-10,Pending
+3240,5785,2026-06-11,Pending
+3241,5786,2025-08-29,Pending
+3242,5787,2026-01-31,Conviction Recommended
+3243,5789,2025-12-23,Conviction Recommended
+3244,5790,2023-12-27,Submitted
+3245,5793,2026-03-01,Conviction Recommended
+3246,5796,2025-09-08,Submitted
+3247,5798,2024-01-14,Pending
+3248,5799,2025-08-18,Conviction Recommended
+3249,5800,2026-01-27,Pending
+3250,5802,2026-04-10,Conviction Recommended
+3251,5805,2023-11-26,Conviction Recommended
+3252,5806,2025-04-09,Pending
+3253,5808,2024-03-20,Conviction Recommended
+3254,5810,2024-04-22,Conviction Recommended
+3255,5811,2025-01-18,Submitted
+3256,5812,2024-11-03,Conviction Recommended
+3257,5814,2026-02-10,Submitted
+3258,5815,2024-03-01,Submitted
+3259,5816,2024-02-21,Pending
+3260,5817,2024-11-11,Conviction Recommended
+3261,5819,2025-12-19,Conviction Recommended
+3262,5820,2026-09-14,Submitted
+3263,5821,2025-08-03,Conviction Recommended
+3264,5822,2024-09-11,Pending
+3265,5824,2026-10-12,Pending
+3266,5826,2024-10-06,Pending
+3267,5827,2024-11-11,Submitted
+3268,5828,2026-08-25,Submitted
+3269,5833,2025-07-16,Submitted
+3270,5834,2024-11-03,Conviction Recommended
+3271,5836,2024-10-18,Pending
+3272,5839,2026-08-23,Submitted
+3273,5840,2025-03-24,Pending
+3274,5842,2026-08-13,Submitted
+3275,5845,2025-10-28,Pending
+3276,5846,2025-04-17,Submitted
+3277,5847,2025-09-08,Submitted
+3278,5849,2026-04-25,Conviction Recommended
+3279,5852,2024-07-24,Submitted
+3280,5856,2025-02-21,Pending
+3281,5858,2025-06-24,Pending
+3282,5864,2025-11-15,Conviction Recommended
+3283,5866,2026-05-15,Conviction Recommended
+3284,5867,2024-02-24,Conviction Recommended
+3285,5868,2024-05-27,Conviction Recommended
+3286,5870,2024-04-26,Submitted
+3287,5874,2025-04-04,Submitted
+3288,5877,2026-10-06,Pending
+3289,5878,2024-10-23,Submitted
+3290,5879,2026-02-20,Pending
+3291,5881,2023-10-21,Submitted
+3292,5882,2025-07-02,Conviction Recommended
+3293,5884,2026-04-18,Submitted
+3294,5887,2023-10-25,Pending
+3295,5888,2024-08-15,Pending
+3296,5889,2025-07-07,Pending
+3297,5890,2024-07-10,Pending
+3298,5894,2026-08-26,Submitted
+3299,5895,2024-04-03,Submitted
+3300,5896,2025-01-31,Pending
+3301,5897,2026-03-14,Submitted
+3302,5898,2025-01-25,Submitted
+3303,5900,2025-01-31,Pending
+3304,5901,2025-07-11,Pending
+3305,5903,2025-02-12,Submitted
+3306,5904,2024-06-16,Conviction Recommended
+3307,5906,2025-09-15,Submitted
+3308,5907,2026-07-08,Pending
+3309,5910,2024-07-25,Pending
+3310,5912,2024-05-17,Conviction Recommended
+3311,5915,2025-02-08,Submitted
+3312,5916,2025-03-23,Pending
+3313,5918,2023-12-09,Pending
+3314,5920,2023-11-02,Pending
+3315,5921,2025-02-14,Submitted
+3316,5922,2026-02-01,Submitted
+3317,5923,2024-08-26,Conviction Recommended
+3318,5925,2026-05-05,Submitted
+3319,5928,2026-09-26,Pending
+3320,5929,2024-05-28,Submitted
+3321,5930,2024-04-04,Pending
+3322,5931,2026-07-27,Submitted
+3323,5932,2025-01-03,Conviction Recommended
+3324,5933,2024-01-17,Pending
+3325,5934,2026-03-01,Conviction Recommended
+3326,5935,2025-07-30,Pending
+3327,5936,2026-02-22,Submitted
+3328,5937,2024-11-03,Conviction Recommended
+3329,5940,2026-09-07,Pending
+3330,5942,2024-05-19,Pending
+3331,5945,2025-01-01,Submitted
+3332,5946,2024-08-21,Pending
+3333,5948,2025-09-28,Conviction Recommended
+3334,5950,2024-07-03,Conviction Recommended
+3335,5952,2024-05-14,Pending
+3336,5954,2026-03-15,Conviction Recommended
+3337,5955,2026-12-19,Pending
+3338,5956,2024-03-13,Pending
+3339,5961,2025-06-30,Submitted
+3340,5966,2024-08-06,Pending
+3341,5967,2024-11-25,Conviction Recommended
+3342,5968,2025-10-06,Conviction Recommended
+3343,5970,2024-02-14,Conviction Recommended
+3344,5972,2026-09-14,Conviction Recommended
+3345,5975,2026-07-08,Submitted
+3346,5976,2024-03-20,Conviction Recommended
+3347,5978,2025-12-26,Pending
+3348,5979,2024-08-16,Submitted
+3349,5981,2026-01-09,Pending
+3350,5982,2026-07-10,Submitted
+3351,5984,2024-02-07,Pending
+3352,5986,2024-10-16,Submitted
+3353,5990,2026-10-28,Conviction Recommended
+3354,5992,2025-09-26,Conviction Recommended
+3355,5993,2024-07-09,Conviction Recommended
+3356,5997,2026-05-14,Conviction Recommended
+3357,5999,2024-11-16,Pending
+3358,6000,2026-02-04,Submitted
+3359,6003,2023-12-11,Pending
+3360,6005,2025-07-12,Pending
+3361,6007,2025-02-18,Conviction Recommended
+3362,6008,2024-04-29,Conviction Recommended
+3363,6010,2026-10-06,Conviction Recommended
+3364,6012,2023-12-22,Conviction Recommended
+3365,6016,2024-07-29,Submitted
+3366,6017,2024-05-20,Pending
+3367,6021,2024-03-25,Pending
+3368,6023,2025-10-27,Pending
+3369,6026,2024-11-28,Submitted
+3370,6027,2024-03-07,Conviction Recommended
+3371,6028,2024-12-10,Pending
+3372,6031,2025-06-17,Conviction Recommended
+3373,6034,2024-02-23,Conviction Recommended
+3374,6036,2024-02-11,Pending
+3375,6038,2025-10-07,Pending
+3376,6042,2025-03-16,Pending
+3377,6044,2025-12-25,Pending
+3378,6046,2024-11-26,Conviction Recommended
+3379,6047,2026-08-10,Conviction Recommended
+3380,6048,2025-11-07,Conviction Recommended
+3381,6049,2023-11-19,Submitted
+3382,6050,2026-08-21,Pending
+3383,6051,2025-05-31,Submitted
+3384,6052,2024-02-22,Pending
+3385,6053,2025-06-18,Submitted
+3386,6054,2026-05-14,Submitted
+3387,6055,2026-01-20,Conviction Recommended
+3388,6056,2026-02-28,Conviction Recommended
+3389,6058,2026-02-21,Submitted
+3390,6059,2024-06-08,Submitted
+3391,6060,2026-08-16,Submitted
+3392,6069,2024-01-29,Pending
+3393,6070,2024-11-09,Submitted
+3394,6072,2024-01-31,Pending
+3395,6074,2023-11-22,Conviction Recommended
+3396,6075,2026-11-01,Submitted
+3397,6076,2026-08-16,Submitted
+3398,6077,2026-01-14,Conviction Recommended
+3399,6082,2025-10-12,Pending
+3400,6086,2025-12-29,Conviction Recommended
+3401,6087,2024-12-25,Submitted
+3402,6090,2025-05-06,Submitted
+3403,6092,2023-12-18,Submitted
+3404,6094,2024-05-12,Submitted
+3405,6095,2026-06-27,Conviction Recommended
+3406,6096,2025-12-22,Conviction Recommended
+3407,6098,2024-08-16,Pending
+3408,6102,2024-04-25,Submitted
+3409,6103,2025-11-10,Pending
+3410,6104,2025-10-26,Submitted
+3411,6106,2025-04-08,Conviction Recommended
+3412,6107,2025-08-03,Submitted
+3413,6108,2023-09-21,Conviction Recommended
+3414,6112,2025-02-16,Submitted
+3415,6113,2024-01-11,Conviction Recommended
+3416,6114,2025-08-07,Pending
+3417,6117,2025-01-30,Conviction Recommended
+3418,6118,2026-01-08,Conviction Recommended
+3419,6121,2023-09-30,Submitted
+3420,6122,2025-07-02,Conviction Recommended
+3421,6123,2025-06-22,Pending
+3422,6126,2023-12-12,Submitted
+3423,6127,2025-06-10,Submitted
+3424,6129,2025-09-09,Submitted
+3425,6133,2025-03-09,Conviction Recommended
+3426,6135,2023-10-16,Submitted
+3427,6137,2024-06-26,Conviction Recommended
+3428,6139,2025-01-15,Submitted
+3429,6140,2024-08-21,Submitted
+3430,6141,2024-12-22,Conviction Recommended
+3431,6143,2024-05-04,Pending
+3432,6144,2026-04-27,Conviction Recommended
+3433,6147,2024-05-12,Submitted
+3434,6148,2024-06-04,Conviction Recommended
+3435,6149,2026-05-04,Pending
+3436,6151,2026-02-05,Pending
+3437,6152,2024-09-03,Pending
+3438,6155,2024-02-28,Submitted
+3439,6157,2024-05-22,Pending
+3440,6158,2026-04-17,Conviction Recommended
+3441,6160,2026-06-07,Pending
+3442,6161,2023-11-15,Submitted
+3443,6162,2024-10-29,Pending
+3444,6163,2024-08-20,Pending
+3445,6165,2026-04-25,Pending
+3446,6167,2023-11-29,Conviction Recommended
+3447,6171,2025-11-29,Conviction Recommended
+3448,6172,2025-04-28,Pending
+3449,6173,2025-03-05,Submitted
+3450,6174,2024-11-19,Pending
+3451,6175,2023-12-31,Pending
+3452,6177,2025-10-26,Conviction Recommended
+3453,6178,2025-09-22,Pending
+3454,6182,2024-02-19,Submitted
+3455,6185,2024-10-03,Conviction Recommended
+3456,6187,2025-06-23,Conviction Recommended
+3457,6188,2025-08-06,Pending
+3458,6191,2025-09-17,Pending
+3459,6192,2024-10-09,Submitted
+3460,6194,2026-10-23,Conviction Recommended
+3461,6197,2024-05-26,Submitted
+3462,6198,2023-12-03,Pending
+3463,6199,2025-10-07,Submitted
+3464,6202,2026-08-15,Submitted
+3465,6203,2025-05-21,Conviction Recommended
+3466,6204,2024-01-07,Submitted
+3467,6205,2025-12-12,Conviction Recommended
+3468,6207,2025-09-25,Conviction Recommended
+3469,6209,2024-04-06,Pending
+3470,6210,2025-02-17,Submitted
+3471,6211,2024-04-04,Pending
+3472,6213,2025-11-19,Pending
+3473,6215,2024-07-18,Submitted
+3474,6218,2023-09-15,Pending
+3475,6220,2025-06-30,Conviction Recommended
+3476,6222,2025-08-15,Submitted
+3477,6223,2026-08-11,Conviction Recommended
+3478,6224,2026-02-20,Pending
+3479,6225,2026-06-11,Submitted
+3480,6227,2026-03-03,Submitted
+3481,6228,2024-12-01,Submitted
+3482,6229,2026-05-12,Conviction Recommended
+3483,6230,2023-11-19,Pending
+3484,6231,2026-02-17,Submitted
+3485,6233,2026-06-04,Submitted
+3486,6234,2024-04-13,Pending
+3487,6237,2024-12-22,Submitted
+3488,6238,2026-02-06,Submitted
+3489,6245,2025-11-22,Conviction Recommended
+3490,6248,2025-10-08,Submitted
+3491,6250,2024-12-06,Submitted
+3492,6252,2026-05-24,Conviction Recommended
+3493,6253,2025-05-13,Pending
+3494,6257,2025-12-31,Pending
+3495,6260,2024-11-05,Conviction Recommended
+3496,6261,2024-06-19,Submitted
+3497,6263,2023-09-21,Conviction Recommended
+3498,6267,2024-06-27,Submitted
+3499,6268,2025-01-31,Pending
+3500,6269,2026-08-26,Pending
+3501,6270,2024-10-23,Submitted
+3502,6272,2025-05-22,Conviction Recommended
+3503,6275,2024-10-07,Submitted
+3504,6276,2026-07-02,Pending
+3505,6277,2026-03-30,Submitted
+3506,6278,2025-04-28,Pending
+3507,6279,2026-04-24,Submitted
+3508,6281,2026-04-03,Conviction Recommended
+3509,6282,2025-12-24,Pending
+3510,6286,2023-11-04,Pending
+3511,6288,2025-07-07,Pending
+3512,6290,2026-03-02,Pending
+3513,6291,2025-11-06,Submitted
+3514,6292,2025-01-16,Submitted
+3515,6293,2024-01-29,Conviction Recommended
+3516,6294,2026-01-20,Submitted
+3517,6295,2026-04-26,Submitted
+3518,6296,2025-01-22,Conviction Recommended
+3519,6297,2024-10-29,Pending
+3520,6299,2025-10-18,Conviction Recommended
+3521,6300,2026-07-16,Pending
+3522,6301,2026-04-20,Submitted
+3523,6303,2026-05-21,Pending
+3524,6304,2025-04-20,Submitted
+3525,6305,2023-11-01,Submitted
+3526,6310,2025-10-30,Submitted
+3527,6313,2026-11-19,Conviction Recommended
+3528,6314,2025-03-19,Conviction Recommended
+3529,6315,2025-07-03,Submitted
+3530,6317,2025-02-01,Submitted
+3531,6318,2024-01-13,Submitted
+3532,6321,2025-11-17,Pending
+3533,6322,2026-06-21,Submitted
+3534,6324,2024-07-29,Submitted
+3535,6325,2024-08-24,Submitted
+3536,6329,2025-02-16,Conviction Recommended
+3537,6331,2023-10-29,Pending
+3538,6332,2025-04-20,Pending
+3539,6340,2025-08-19,Conviction Recommended
+3540,6343,2025-08-12,Submitted
+3541,6345,2024-05-26,Conviction Recommended
+3542,6346,2026-06-24,Pending
+3543,6347,2025-11-24,Conviction Recommended
+3544,6349,2024-05-02,Submitted
+3545,6351,2026-01-28,Pending
+3546,6352,2025-01-23,Pending
+3547,6355,2024-05-11,Conviction Recommended
+3548,6356,2024-06-12,Conviction Recommended
+3549,6359,2025-05-18,Submitted
+3550,6360,2024-12-04,Submitted
+3551,6365,2025-11-15,Submitted
+3552,6366,2025-04-26,Conviction Recommended
+3553,6367,2026-10-17,Pending
+3554,6369,2024-07-10,Pending
+3555,6370,2024-05-06,Submitted
+3556,6371,2024-01-25,Pending
+3557,6372,2024-02-05,Submitted
+3558,6373,2026-07-15,Submitted
+3559,6374,2025-02-15,Conviction Recommended
+3560,6375,2024-05-25,Conviction Recommended
+3561,6376,2026-03-02,Pending
+3562,6377,2024-04-22,Submitted
+3563,6378,2026-06-17,Submitted
+3564,6379,2025-12-03,Pending
+3565,6383,2024-09-01,Submitted
+3566,6385,2024-04-30,Submitted
+3567,6387,2023-10-15,Submitted
+3568,6388,2024-11-15,Conviction Recommended
+3569,6389,2026-05-03,Conviction Recommended
+3570,6390,2024-01-03,Conviction Recommended
+3571,6391,2024-03-16,Submitted
+3572,6393,2025-05-21,Conviction Recommended
+3573,6397,2026-09-14,Conviction Recommended
+3574,6400,2026-01-19,Submitted
+3575,6401,2026-05-31,Submitted
+3576,6403,2025-08-14,Submitted
+3577,6406,2024-06-26,Submitted
+3578,6407,2024-05-14,Conviction Recommended
+3579,6408,2025-11-13,Conviction Recommended
+3580,6410,2025-11-06,Pending
+3581,6413,2025-08-05,Conviction Recommended
+3582,6414,2026-03-15,Conviction Recommended
+3583,6415,2025-04-03,Submitted
+3584,6417,2026-03-23,Submitted
+3585,6422,2024-08-19,Submitted
+3586,6423,2025-08-22,Pending
+3587,6430,2025-11-23,Submitted
+3588,6431,2024-03-16,Conviction Recommended
+3589,6432,2026-10-09,Submitted
+3590,6433,2024-12-11,Conviction Recommended
+3591,6434,2025-10-16,Submitted
+3592,6435,2026-01-15,Pending
+3593,6439,2026-07-06,Pending
+3594,6440,2024-07-23,Submitted
+3595,6441,2025-03-29,Pending
+3596,6442,2026-04-21,Submitted
+3597,6444,2026-05-12,Conviction Recommended
+3598,6446,2024-05-08,Conviction Recommended
+3599,6451,2024-12-08,Conviction Recommended
+3600,6452,2025-12-23,Submitted
+3601,6453,2024-02-11,Submitted
+3602,6454,2024-08-02,Submitted
+3603,6455,2024-02-24,Submitted
+3604,6457,2025-06-07,Submitted
+3605,6464,2024-07-22,Submitted
+3606,6467,2025-04-11,Pending
+3607,6469,2026-06-24,Conviction Recommended
+3608,6475,2025-06-25,Pending
+3609,6476,2025-03-26,Submitted
+3610,6479,2026-01-12,Conviction Recommended
+3611,6481,2025-08-24,Submitted
+3612,6484,2026-08-14,Submitted
+3613,6488,2025-09-11,Conviction Recommended
+3614,6492,2026-07-05,Submitted
+3615,6494,2026-09-08,Submitted
+3616,6495,2025-02-13,Conviction Recommended
+3617,6497,2025-10-29,Submitted
+3618,6498,2026-07-28,Pending
+3619,6501,2025-05-19,Conviction Recommended
+3620,6502,2026-02-25,Pending
+3621,6503,2026-01-13,Pending
+3622,6504,2024-03-14,Pending
+3623,6505,2024-09-02,Pending
+3624,6506,2025-01-05,Pending
+3625,6507,2025-10-30,Pending
+3626,6508,2023-12-27,Pending
+3627,6510,2026-05-02,Submitted
+3628,6511,2024-12-11,Conviction Recommended
+3629,6512,2025-03-29,Conviction Recommended
+3630,6513,2025-04-30,Submitted
+3631,6515,2024-11-30,Pending
+3632,6516,2026-05-22,Pending
+3633,6518,2024-02-25,Conviction Recommended
+3634,6519,2025-07-30,Pending
+3635,6523,2026-02-23,Conviction Recommended
+3636,6524,2023-12-11,Pending
+3637,6525,2024-05-05,Pending
+3638,6526,2025-03-16,Pending
+3639,6527,2025-06-24,Pending
+3640,6528,2025-05-05,Submitted
+3641,6529,2026-03-25,Submitted
+3642,6530,2025-02-14,Submitted
+3643,6531,2024-08-07,Conviction Recommended
+3644,6532,2026-06-25,Submitted
+3645,6535,2024-02-01,Submitted
+3646,6537,2026-09-20,Pending
+3647,6538,2024-01-20,Conviction Recommended
+3648,6542,2024-04-04,Submitted
+3649,6543,2023-09-21,Conviction Recommended
+3650,6544,2025-05-18,Conviction Recommended
+3651,6545,2024-08-20,Submitted
+3652,6547,2025-11-07,Submitted
+3653,6550,2024-09-26,Pending
+3654,6556,2024-11-16,Conviction Recommended
+3655,6559,2024-10-19,Submitted
+3656,6561,2024-09-21,Conviction Recommended
+3657,6562,2024-12-01,Submitted
+3658,6565,2025-02-05,Pending
+3659,6567,2024-07-01,Pending
+3660,6568,2023-12-13,Submitted
+3661,6569,2024-02-29,Submitted
+3662,6574,2024-01-29,Pending
+3663,6575,2024-11-19,Pending
+3664,6578,2024-01-18,Pending
+3665,6579,2025-12-13,Conviction Recommended
+3666,6581,2024-03-02,Submitted
+3667,6585,2024-10-01,Conviction Recommended
+3668,6586,2024-10-27,Submitted
+3669,6587,2025-06-11,Pending
+3670,6588,2026-07-02,Submitted
+3671,6590,2024-05-20,Conviction Recommended
+3672,6591,2025-01-07,Conviction Recommended
+3673,6592,2025-03-19,Submitted
+3674,6593,2024-05-24,Conviction Recommended
+3675,6595,2025-01-21,Pending
+3676,6598,2026-06-24,Pending
+3677,6600,2024-08-06,Pending
+3678,6601,2023-12-22,Submitted
+3679,6602,2026-03-14,Submitted
+3680,6604,2026-07-08,Conviction Recommended
+3681,6607,2024-10-01,Pending
+3682,6611,2024-09-17,Conviction Recommended
+3683,6613,2026-07-14,Submitted
+3684,6614,2026-05-15,Pending
+3685,6615,2024-07-20,Submitted
+3686,6617,2024-06-27,Submitted
+3687,6619,2024-12-02,Pending
+3688,6620,2024-06-12,Conviction Recommended
+3689,6621,2024-08-27,Submitted
+3690,6622,2025-07-20,Submitted
+3691,6623,2024-01-07,Pending
+3692,6625,2024-09-12,Submitted
+3693,6626,2025-01-05,Submitted
+3694,6627,2024-08-11,Pending
+3695,6629,2026-07-25,Pending
+3696,6634,2023-10-25,Submitted
+3697,6635,2026-09-09,Submitted
+3698,6636,2026-07-19,Submitted
+3699,6637,2026-06-22,Submitted
+3700,6638,2023-11-12,Conviction Recommended
+3701,6640,2026-01-27,Submitted
+3702,6641,2023-09-25,Conviction Recommended
+3703,6643,2024-06-06,Pending
+3704,6646,2024-11-16,Pending
+3705,6647,2025-09-17,Conviction Recommended
+3706,6648,2024-08-31,Submitted
+3707,6649,2025-04-05,Submitted
+3708,6651,2024-01-23,Conviction Recommended
+3709,6652,2024-09-17,Conviction Recommended
+3710,6653,2025-11-15,Submitted
+3711,6654,2023-11-11,Conviction Recommended
+3712,6655,2024-04-14,Conviction Recommended
+3713,6656,2026-01-04,Conviction Recommended
+3714,6658,2026-12-04,Conviction Recommended
+3715,6659,2025-07-07,Submitted
+3716,6660,2025-06-05,Pending
+3717,6662,2026-09-07,Submitted
+3718,6667,2023-10-29,Conviction Recommended
+3719,6670,2024-06-05,Pending
+3720,6672,2026-10-12,Pending
+3721,6673,2025-03-25,Conviction Recommended
+3722,6674,2024-04-25,Submitted
+3723,6676,2026-01-28,Submitted
+3724,6677,2024-04-05,Pending
+3725,6681,2025-07-21,Pending
+3726,6683,2026-10-24,Pending
+3727,6684,2024-02-24,Conviction Recommended
+3728,6685,2024-07-07,Pending
+3729,6686,2026-02-23,Submitted
+3730,6687,2024-11-02,Pending
+3731,6688,2024-06-22,Submitted
+3732,6689,2026-04-23,Submitted
+3733,6690,2024-08-19,Conviction Recommended
+3734,6695,2024-01-02,Pending
+3735,6696,2023-11-27,Submitted
+3736,6697,2023-12-27,Submitted
+3737,6699,2026-10-14,Submitted
+3738,6700,2025-01-01,Pending
+3739,6701,2026-02-26,Conviction Recommended
+3740,6703,2024-06-12,Conviction Recommended
+3741,6711,2025-11-22,Conviction Recommended
+3742,6712,2024-05-29,Conviction Recommended
+3743,6713,2024-08-28,Pending
+3744,6714,2024-03-27,Conviction Recommended
+3745,6715,2024-12-07,Conviction Recommended
+3746,6716,2024-03-13,Pending
+3747,6717,2025-10-18,Pending
+3748,6721,2026-03-28,Submitted
+3749,6726,2025-02-10,Conviction Recommended
+3750,6728,2026-05-24,Conviction Recommended
+3751,6729,2024-06-01,Pending
+3752,6730,2026-07-05,Conviction Recommended
+3753,6731,2026-03-01,Conviction Recommended
+3754,6735,2025-04-10,Submitted
+3755,6736,2023-12-22,Pending
+3756,6737,2024-03-12,Pending
+3757,6738,2026-05-29,Conviction Recommended
+3758,6740,2024-06-17,Submitted
+3759,6741,2026-07-01,Submitted
+3760,6744,2025-10-12,Pending
+3761,6747,2024-11-03,Pending
+3762,6751,2025-12-07,Submitted
+3763,6752,2026-07-19,Conviction Recommended
+3764,6753,2024-06-01,Submitted
+3765,6754,2025-09-22,Conviction Recommended
+3766,6756,2024-01-27,Pending
+3767,6757,2026-03-04,Pending
+3768,6758,2026-07-12,Pending
+3769,6760,2024-03-04,Submitted
+3770,6761,2026-03-05,Submitted
+3771,6762,2025-10-30,Submitted
+3772,6763,2025-06-03,Pending
+3773,6764,2025-08-04,Pending
+3774,6765,2025-10-03,Pending
+3775,6767,2026-06-14,Submitted
+3776,6768,2025-06-26,Conviction Recommended
+3777,6769,2024-11-02,Pending
+3778,6772,2024-09-30,Conviction Recommended
+3779,6773,2024-04-09,Submitted
+3780,6774,2025-08-23,Submitted
+3781,6775,2026-03-18,Submitted
+3782,6776,2024-12-12,Pending
+3783,6779,2024-09-24,Conviction Recommended
+3784,6780,2024-03-03,Conviction Recommended
+3785,6782,2025-02-03,Pending
+3786,6785,2025-04-18,Pending
+3787,6787,2026-05-24,Conviction Recommended
+3788,6788,2023-12-31,Submitted
+3789,6791,2025-02-13,Pending
+3790,6792,2024-10-27,Pending
+3791,6794,2025-05-18,Submitted
+3792,6796,2024-11-02,Submitted
+3793,6798,2024-10-05,Pending
+3794,6801,2026-05-05,Conviction Recommended
+3795,6803,2026-08-12,Submitted
+3796,6804,2024-07-14,Pending
+3797,6805,2026-07-17,Pending
+3798,6807,2024-08-17,Pending
+3799,6808,2026-10-22,Submitted
+3800,6809,2026-11-27,Pending
+3801,6813,2025-01-02,Pending
+3802,6814,2026-04-03,Pending
+3803,6816,2025-11-08,Pending
+3804,6818,2024-05-12,Conviction Recommended
+3805,6820,2024-07-13,Pending
+3806,6821,2025-11-18,Conviction Recommended
+3807,6823,2025-06-29,Submitted
+3808,6824,2026-05-10,Submitted
+3809,6825,2026-07-19,Conviction Recommended
+3810,6826,2024-05-31,Pending
+3811,6830,2024-12-03,Conviction Recommended
+3812,6831,2024-04-14,Conviction Recommended
+3813,6834,2023-10-24,Pending
+3814,6835,2025-01-26,Submitted
+3815,6836,2025-01-24,Submitted
+3816,6838,2025-06-08,Pending
+3817,6839,2026-04-05,Pending
+3818,6843,2026-07-09,Submitted
+3819,6844,2024-03-25,Conviction Recommended
+3820,6845,2023-10-25,Submitted
+3821,6847,2025-12-28,Conviction Recommended
+3822,6849,2026-08-09,Pending
+3823,6850,2026-01-20,Conviction Recommended
+3824,6851,2024-03-12,Submitted
+3825,6853,2026-05-09,Conviction Recommended
+3826,6855,2026-05-04,Pending
+3827,6860,2024-08-17,Submitted
+3828,6862,2024-07-26,Submitted
+3829,6863,2024-07-26,Pending
+3830,6864,2024-11-01,Pending
+3831,6865,2025-04-07,Pending
+3832,6866,2025-05-23,Conviction Recommended
+3833,6867,2024-03-04,Submitted
+3834,6871,2023-09-29,Submitted
+3835,6872,2026-01-30,Conviction Recommended
+3836,6874,2025-09-16,Pending
+3837,6876,2024-05-19,Submitted
+3838,6879,2024-11-03,Submitted
+3839,6880,2024-06-22,Conviction Recommended
+3840,6881,2024-03-15,Pending
+3841,6882,2024-11-27,Submitted
+3842,6883,2023-11-07,Pending
+3843,6884,2024-07-07,Submitted
+3844,6885,2025-10-13,Pending
+3845,6886,2025-03-29,Conviction Recommended
+3846,6887,2026-01-25,Pending
+3847,6888,2024-01-06,Pending
+3848,6890,2024-10-28,Conviction Recommended
+3849,6891,2025-07-02,Conviction Recommended
+3850,6893,2026-06-11,Conviction Recommended
+3851,6895,2025-09-08,Submitted
+3852,6896,2025-05-09,Submitted
+3853,6898,2024-12-19,Conviction Recommended
+3854,6899,2024-04-11,Submitted
+3855,6900,2024-06-21,Submitted
+3856,6901,2025-07-11,Pending
+3857,6903,2025-03-13,Pending
+3858,6904,2026-02-07,Conviction Recommended
+3859,6905,2026-06-18,Conviction Recommended
+3860,6906,2025-12-07,Submitted
+3861,6909,2026-09-12,Submitted
+3862,6910,2025-05-14,Pending
+3863,6913,2024-09-10,Submitted
+3864,6914,2025-03-25,Submitted
+3865,6917,2024-02-23,Submitted
+3866,6918,2025-06-12,Pending
+3867,6919,2023-12-23,Submitted
+3868,6921,2026-08-24,Conviction Recommended
+3869,6923,2024-08-11,Pending
+3870,6924,2024-03-26,Pending
+3871,6925,2025-04-20,Submitted
+3872,6926,2025-12-02,Submitted
+3873,6927,2026-10-06,Submitted
+3874,6928,2024-09-12,Submitted
+3875,6929,2025-03-04,Submitted
+3876,6931,2024-03-08,Conviction Recommended
+3877,6932,2025-01-29,Conviction Recommended
+3878,6933,2026-07-15,Pending
+3879,6935,2025-11-10,Submitted
+3880,6936,2025-07-20,Submitted
+3881,6938,2024-01-02,Submitted
+3882,6939,2025-02-06,Conviction Recommended
+3883,6942,2024-03-12,Conviction Recommended
+3884,6943,2025-02-08,Conviction Recommended
+3885,6945,2025-07-25,Submitted
+3886,6946,2024-09-28,Pending
+3887,6948,2026-08-15,Pending
+3888,6949,2025-04-17,Pending
+3889,6950,2025-12-29,Submitted
+3890,6952,2025-03-23,Conviction Recommended
+3891,6954,2024-05-13,Pending
+3892,6955,2024-02-09,Pending
+3893,6956,2024-07-27,Conviction Recommended
+3894,6957,2025-02-09,Conviction Recommended
+3895,6958,2024-04-21,Submitted
+3896,6960,2025-10-29,Pending
+3897,6961,2026-02-16,Submitted
+3898,6963,2026-05-07,Pending
+3899,6964,2023-10-25,Submitted
+3900,6965,2026-07-30,Conviction Recommended
+3901,6966,2024-06-06,Conviction Recommended
+3902,6968,2025-10-01,Pending
+3903,6970,2025-04-01,Pending
+3904,6971,2024-04-17,Conviction Recommended
+3905,6972,2026-11-24,Submitted
+3906,6974,2025-05-09,Conviction Recommended
+3907,6976,2024-02-18,Submitted
+3908,6977,2025-03-02,Submitted
+3909,6981,2024-09-21,Pending
+3910,6983,2026-02-04,Pending
+3911,6985,2024-03-16,Conviction Recommended
+3912,6987,2024-05-08,Conviction Recommended
+3913,6990,2024-12-17,Pending
+3914,6991,2024-07-11,Submitted
+3915,6992,2024-06-30,Conviction Recommended
+3916,6994,2026-09-08,Conviction Recommended
+3917,6997,2025-05-06,Submitted
+3918,6998,2025-12-13,Submitted
+3919,7001,2024-12-20,Pending
+3920,7002,2024-06-30,Submitted
+3921,7003,2024-06-08,Submitted
+3922,7004,2026-01-07,Pending
+3923,7006,2024-02-19,Pending
+3924,7008,2025-03-28,Conviction Recommended
+3925,7009,2025-11-18,Submitted
+3926,7012,2026-01-10,Conviction Recommended
+3927,7014,2025-12-03,Pending
+3928,7016,2023-09-01,Submitted
+3929,7017,2023-08-28,Conviction Recommended
+3930,7018,2024-01-23,Pending
+3931,7020,2024-11-09,Conviction Recommended
+3932,7022,2026-06-16,Conviction Recommended
+3933,7024,2024-02-06,Pending
+3934,7026,2026-08-05,Pending
+3935,7027,2026-06-29,Conviction Recommended
+3936,7029,2025-03-27,Conviction Recommended
+3937,7030,2025-03-15,Conviction Recommended
+3938,7031,2026-04-09,Submitted
+3939,7032,2026-10-26,Pending
+3940,7035,2024-08-23,Submitted
+3941,7037,2025-02-14,Pending
+3942,7038,2025-03-30,Pending
+3943,7039,2026-09-11,Submitted
+3944,7044,2025-01-07,Pending
+3945,7045,2025-12-28,Submitted
+3946,7046,2026-05-30,Conviction Recommended
+3947,7047,2024-11-25,Conviction Recommended
+3948,7048,2025-05-28,Pending
+3949,7049,2024-06-28,Submitted
+3950,7050,2025-02-08,Pending
+3951,7051,2024-08-24,Conviction Recommended
+3952,7052,2024-12-14,Pending
+3953,7056,2026-04-11,Pending
+3954,7057,2024-04-26,Submitted
+3955,7058,2025-09-30,Conviction Recommended
+3956,7059,2025-01-11,Conviction Recommended
+3957,7060,2024-09-11,Submitted
+3958,7064,2026-09-28,Pending
+3959,7065,2026-03-09,Submitted
+3960,7066,2026-07-31,Pending
+3961,7068,2024-09-07,Submitted
+3962,7070,2025-01-02,Conviction Recommended
+3963,7071,2023-12-26,Pending
+3964,7075,2024-02-22,Conviction Recommended
+3965,7076,2025-07-23,Submitted
+3966,7077,2026-01-26,Conviction Recommended
+3967,7078,2026-12-17,Submitted
+3968,7080,2025-03-23,Pending
+3969,7081,2024-01-07,Conviction Recommended
+3970,7082,2026-01-19,Conviction Recommended
+3971,7086,2025-10-05,Pending
+3972,7087,2025-07-29,Conviction Recommended
+3973,7089,2024-03-01,Pending
+3974,7090,2023-11-03,Conviction Recommended
+3975,7091,2026-03-31,Pending
+3976,7093,2024-01-21,Submitted
+3977,7094,2025-10-18,Conviction Recommended
+3978,7095,2024-05-16,Pending
+3979,7096,2025-12-27,Pending
+3980,7097,2025-04-19,Submitted
+3981,7098,2024-10-24,Pending
+3982,7099,2026-03-26,Submitted
+3983,7100,2024-02-29,Pending
+3984,7101,2025-10-29,Pending
+3985,7103,2024-10-14,Pending
+3986,7104,2024-06-11,Conviction Recommended
+3987,7110,2024-03-23,Submitted
+3988,7115,2025-01-21,Submitted
+3989,7117,2026-03-01,Pending
+3990,7119,2025-08-27,Pending
+3991,7122,2025-11-02,Pending
+3992,7123,2024-09-04,Pending
+3993,7124,2026-04-07,Pending
+3994,7125,2024-03-19,Submitted
+3995,7126,2023-12-29,Submitted
+3996,7128,2024-10-03,Submitted
+3997,7129,2024-12-15,Submitted
+3998,7132,2024-02-09,Conviction Recommended
+3999,7133,2025-08-03,Submitted
+4000,7134,2025-12-30,Conviction Recommended
+4001,7135,2025-05-27,Pending
+4002,7137,2024-01-13,Pending
+4003,7139,2026-07-17,Pending
+4004,7140,2026-03-02,Submitted
+4005,7141,2026-01-05,Conviction Recommended
+4006,7143,2024-05-24,Pending
+4007,7144,2026-02-05,Pending
+4008,7147,2025-08-13,Conviction Recommended
+4009,7149,2025-12-03,Pending
+4010,7150,2026-05-08,Conviction Recommended
+4011,7151,2025-03-04,Submitted
+4012,7152,2023-12-02,Pending
+4013,7154,2024-06-13,Submitted
+4014,7155,2025-03-12,Conviction Recommended
+4015,7156,2025-07-04,Conviction Recommended
+4016,7159,2024-07-27,Submitted
+4017,7160,2026-08-03,Conviction Recommended
+4018,7161,2024-10-21,Submitted
+4019,7162,2026-09-11,Submitted
+4020,7163,2025-02-01,Conviction Recommended
+4021,7168,2025-08-08,Conviction Recommended
+4022,7169,2024-10-12,Conviction Recommended
+4023,7171,2023-12-18,Submitted
+4024,7172,2024-03-23,Pending
+4025,7173,2025-01-10,Submitted
+4026,7174,2025-06-06,Pending
+4027,7176,2024-11-26,Conviction Recommended
+4028,7177,2026-07-18,Submitted
+4029,7179,2025-08-13,Conviction Recommended
+4030,7182,2025-08-23,Submitted
+4031,7185,2025-09-20,Pending
+4032,7188,2025-03-22,Submitted
+4033,7190,2026-03-26,Submitted
+4034,7194,2026-02-11,Submitted
+4035,7197,2024-11-21,Submitted
+4036,7198,2025-03-13,Pending
+4037,7201,2024-08-20,Conviction Recommended
+4038,7204,2024-02-22,Conviction Recommended
+4039,7205,2023-12-27,Submitted
+4040,7207,2024-02-13,Submitted
+4041,7208,2026-04-15,Conviction Recommended
+4042,7209,2024-03-02,Pending
+4043,7210,2024-10-20,Conviction Recommended
+4044,7213,2025-12-10,Submitted
+4045,7214,2025-03-17,Conviction Recommended
+4046,7217,2025-02-21,Pending
+4047,7218,2026-06-25,Submitted
+4048,7220,2026-05-17,Conviction Recommended
+4049,7221,2026-06-04,Pending
+4050,7222,2023-09-01,Conviction Recommended
+4051,7223,2025-11-19,Pending
+4052,7225,2026-02-13,Submitted
+4053,7227,2025-06-26,Conviction Recommended
+4054,7228,2024-03-03,Submitted
+4055,7229,2024-04-07,Pending
+4056,7230,2026-09-17,Conviction Recommended
+4057,7232,2024-01-15,Pending
+4058,7233,2025-10-22,Conviction Recommended
+4059,7234,2024-03-04,Submitted
+4060,7235,2023-12-27,Conviction Recommended
+4061,7236,2026-09-30,Conviction Recommended
+4062,7239,2025-09-12,Pending
+4063,7240,2024-09-22,Conviction Recommended
+4064,7247,2024-10-08,Submitted
+4065,7248,2026-11-03,Pending
+4066,7250,2023-10-13,Pending
+4067,7253,2026-06-28,Submitted
+4068,7256,2024-07-09,Pending
+4069,7258,2024-06-10,Conviction Recommended
+4070,7261,2024-03-28,Pending
+4071,7262,2024-11-21,Submitted
+4072,7269,2024-07-09,Conviction Recommended
+4073,7270,2024-03-02,Pending
+4074,7272,2026-08-12,Submitted
+4075,7273,2026-02-17,Conviction Recommended
+4076,7276,2026-03-13,Conviction Recommended
+4077,7278,2026-03-05,Submitted
+4078,7285,2025-05-30,Conviction Recommended
+4079,7288,2024-06-17,Conviction Recommended
+4080,7289,2025-08-06,Conviction Recommended
+4081,7292,2026-09-15,Conviction Recommended
+4082,7293,2023-10-25,Conviction Recommended
+4083,7294,2023-12-08,Submitted
+4084,7295,2026-08-23,Conviction Recommended
+4085,7296,2026-06-30,Pending
+4086,7297,2026-01-04,Pending
+4087,7298,2025-12-02,Submitted
+4088,7299,2023-10-07,Pending
+4089,7302,2023-09-25,Pending
+4090,7305,2026-06-15,Conviction Recommended
+4091,7306,2026-06-03,Pending
+4092,7310,2026-01-28,Submitted
+4093,7311,2026-06-08,Conviction Recommended
+4094,7312,2025-01-24,Submitted
+4095,7318,2025-11-23,Pending
+4096,7319,2024-06-26,Pending
+4097,7321,2025-04-17,Conviction Recommended
+4098,7323,2025-12-27,Conviction Recommended
+4099,7324,2025-05-19,Submitted
+4100,7325,2025-05-14,Conviction Recommended
+4101,7328,2024-05-24,Pending
+4102,7329,2024-05-18,Conviction Recommended
+4103,7332,2024-07-01,Submitted
+4104,7334,2025-04-16,Pending
+4105,7335,2025-10-28,Submitted
+4106,7336,2025-06-18,Pending
+4107,7338,2025-03-17,Conviction Recommended
+4108,7342,2025-12-12,Conviction Recommended
+4109,7349,2026-10-23,Pending
+4110,7350,2025-02-19,Pending
+4111,7351,2025-03-04,Pending
+4112,7353,2026-04-16,Pending
+4113,7354,2024-06-08,Submitted
+4114,7358,2024-05-24,Conviction Recommended
+4115,7360,2024-09-10,Pending
+4116,7361,2026-10-07,Conviction Recommended
+4117,7363,2024-04-29,Pending
+4118,7365,2025-07-31,Pending
+4119,7366,2026-11-21,Submitted
+4120,7367,2025-07-29,Conviction Recommended
+4121,7368,2024-02-16,Conviction Recommended
+4122,7369,2026-10-05,Pending
+4123,7370,2025-03-16,Submitted
+4124,7373,2024-02-25,Submitted
+4125,7375,2026-09-04,Conviction Recommended
+4126,7386,2024-03-29,Submitted
+4127,7389,2025-09-08,Conviction Recommended
+4128,7390,2025-08-12,Conviction Recommended
+4129,7391,2026-02-15,Conviction Recommended
+4130,7392,2024-04-17,Conviction Recommended
+4131,7393,2026-11-17,Conviction Recommended
+4132,7394,2024-04-16,Pending
+4133,7396,2024-09-10,Pending
+4134,7398,2026-02-25,Pending
+4135,7400,2026-04-21,Pending
+4136,7403,2025-06-24,Conviction Recommended
+4137,7404,2026-03-13,Conviction Recommended
+4138,7406,2025-08-01,Submitted
+4139,7407,2024-09-12,Pending
+4140,7409,2025-08-16,Conviction Recommended
+4141,7410,2026-07-13,Submitted
+4142,7411,2024-03-07,Submitted
+4143,7413,2024-02-26,Pending
+4144,7416,2025-08-08,Submitted
+4145,7417,2024-12-10,Pending
+4146,7418,2026-01-09,Pending
+4147,7421,2026-08-11,Pending
+4148,7422,2024-02-03,Submitted
+4149,7423,2024-03-29,Pending
+4150,7424,2026-09-25,Conviction Recommended
+4151,7425,2026-07-17,Submitted
+4152,7426,2026-01-30,Conviction Recommended
+4153,7427,2025-01-19,Submitted
+4154,7428,2026-02-19,Submitted
+4155,7429,2024-09-19,Pending
+4156,7432,2024-10-31,Conviction Recommended
+4157,7433,2026-06-22,Submitted
+4158,7434,2024-07-14,Submitted
+4159,7436,2025-09-01,Pending
+4160,7437,2025-12-02,Conviction Recommended
+4161,7438,2025-04-29,Conviction Recommended
+4162,7439,2026-10-15,Conviction Recommended
+4163,7442,2025-01-22,Pending
+4164,7446,2026-04-25,Submitted
+4165,7447,2025-02-27,Pending
+4166,7448,2026-08-02,Pending
+4167,7449,2025-02-08,Pending
+4168,7450,2025-07-18,Conviction Recommended
+4169,7451,2024-09-19,Pending
+4170,7452,2025-01-16,Pending
+4171,7455,2024-09-13,Conviction Recommended
+4172,7458,2024-01-04,Submitted
+4173,7461,2024-11-25,Conviction Recommended
+4174,7462,2024-10-03,Submitted
+4175,7464,2025-05-29,Conviction Recommended
+4176,7465,2025-03-11,Conviction Recommended
+4177,7466,2023-12-18,Submitted
+4178,7467,2025-03-21,Submitted
+4179,7468,2024-05-30,Conviction Recommended
+4180,7469,2024-06-02,Submitted
+4181,7470,2026-05-01,Conviction Recommended
+4182,7474,2025-08-05,Submitted
+4183,7475,2025-03-10,Submitted
+4184,7480,2024-12-25,Conviction Recommended
+4185,7481,2025-02-04,Submitted
+4186,7483,2024-11-09,Pending
+4187,7485,2025-05-29,Submitted
+4188,7486,2024-02-20,Conviction Recommended
+4189,7488,2024-07-28,Submitted
+4190,7489,2025-11-27,Submitted
+4191,7491,2025-05-20,Pending
+4192,7493,2026-01-24,Conviction Recommended
+4193,7496,2025-03-14,Conviction Recommended
+4194,7497,2025-08-15,Submitted
+4195,7498,2024-08-11,Conviction Recommended
+4196,7500,2025-10-27,Conviction Recommended
+4197,7501,2024-09-24,Submitted
+4198,7502,2024-08-19,Conviction Recommended
+4199,7503,2024-04-17,Submitted
+4200,7508,2024-12-28,Conviction Recommended
+4201,7512,2025-02-12,Conviction Recommended
+4202,7514,2024-07-12,Conviction Recommended
+4203,7516,2026-01-07,Conviction Recommended
+4204,7517,2024-10-18,Submitted
+4205,7520,2026-06-15,Submitted
+4206,7522,2026-10-09,Pending
+4207,7526,2025-02-27,Conviction Recommended
+4208,7531,2024-03-02,Submitted
+4209,7533,2026-06-01,Pending
+4210,7534,2024-06-11,Pending
+4211,7535,2023-11-26,Conviction Recommended
+4212,7540,2026-07-22,Conviction Recommended
+4213,7542,2024-08-09,Submitted
+4214,7543,2025-01-17,Pending
+4215,7544,2024-10-04,Conviction Recommended
+4216,7545,2024-04-13,Pending
+4217,7546,2026-06-08,Conviction Recommended
+4218,7547,2026-02-28,Conviction Recommended
+4219,7548,2024-11-07,Submitted
+4220,7550,2026-07-23,Pending
+4221,7552,2024-01-11,Submitted
+4222,7554,2026-02-15,Pending
+4223,7556,2024-08-07,Conviction Recommended
+4224,7559,2024-10-08,Submitted
+4225,7561,2024-09-25,Pending
+4226,7563,2023-11-12,Conviction Recommended
+4227,7565,2026-11-17,Conviction Recommended
+4228,7566,2024-01-31,Conviction Recommended
+4229,7567,2025-02-09,Submitted
+4230,7568,2023-12-25,Conviction Recommended
+4231,7574,2024-05-15,Pending
+4232,7576,2026-05-14,Conviction Recommended
+4233,7577,2023-12-16,Pending
+4234,7578,2025-09-02,Submitted
+4235,7579,2026-02-07,Pending
+4236,7581,2025-09-17,Submitted
+4237,7584,2026-08-19,Submitted
+4238,7586,2024-04-23,Submitted
+4239,7587,2024-12-09,Conviction Recommended
+4240,7588,2023-12-02,Submitted
+4241,7590,2024-11-13,Pending
+4242,7591,2026-02-22,Conviction Recommended
+4243,7593,2025-05-25,Submitted
+4244,7595,2024-07-23,Pending
+4245,7598,2025-07-06,Pending
+4246,7599,2026-02-13,Pending
+4247,7600,2024-03-23,Pending
+4248,7605,2024-03-20,Pending
+4249,7607,2026-05-09,Pending
+4250,7608,2025-06-30,Pending
+4251,7609,2026-04-02,Submitted
+4252,7610,2024-11-12,Conviction Recommended
+4253,7611,2026-05-26,Pending
+4254,7613,2024-11-10,Pending
+4255,7614,2024-06-07,Submitted
+4256,7615,2024-10-24,Pending
+4257,7616,2025-07-16,Submitted
+4258,7618,2024-04-30,Submitted
+4259,7619,2025-06-22,Submitted
+4260,7620,2024-05-14,Submitted
+4261,7621,2024-02-27,Pending
+4262,7622,2025-02-03,Submitted
+4263,7623,2026-04-09,Conviction Recommended
+4264,7624,2024-08-06,Conviction Recommended
+4265,7625,2024-01-22,Conviction Recommended
+4266,7626,2026-08-03,Pending
+4267,7628,2026-01-17,Pending
+4268,7631,2025-08-20,Submitted
+4269,7636,2024-06-27,Submitted
+4270,7638,2024-11-10,Conviction Recommended
+4271,7639,2025-12-04,Pending
+4272,7642,2025-03-03,Conviction Recommended
+4273,7643,2026-08-14,Pending
+4274,7644,2026-05-04,Conviction Recommended
+4275,7647,2025-12-03,Submitted
+4276,7649,2026-01-27,Conviction Recommended
+4277,7650,2023-12-09,Conviction Recommended
+4278,7651,2025-06-18,Submitted
+4279,7652,2025-07-02,Pending
+4280,7654,2026-10-06,Conviction Recommended
+4281,7655,2025-01-31,Pending
+4282,7657,2026-03-10,Submitted
+4283,7658,2025-07-09,Conviction Recommended
+4284,7661,2024-05-21,Submitted
+4285,7662,2024-10-05,Conviction Recommended
+4286,7664,2025-07-15,Submitted
+4287,7665,2025-04-23,Pending
+4288,7669,2024-02-07,Conviction Recommended
+4289,7673,2024-01-17,Submitted
+4290,7675,2026-06-22,Pending
+4291,7676,2024-07-26,Submitted
+4292,7677,2025-07-09,Conviction Recommended
+4293,7678,2025-08-07,Submitted
+4294,7679,2025-03-25,Pending
+4295,7680,2023-12-26,Submitted
+4296,7681,2025-08-17,Pending
+4297,7682,2024-04-18,Pending
+4298,7684,2023-10-20,Pending
+4299,7687,2026-02-08,Conviction Recommended
+4300,7690,2024-07-22,Conviction Recommended
+4301,7691,2024-09-28,Conviction Recommended
+4302,7693,2025-04-24,Submitted
+4303,7701,2025-10-23,Conviction Recommended
+4304,7702,2024-03-02,Pending
+4305,7707,2025-08-09,Pending
+4306,7708,2025-10-07,Conviction Recommended
+4307,7711,2023-09-21,Submitted
+4308,7712,2023-12-17,Submitted
+4309,7713,2025-10-13,Conviction Recommended
+4310,7718,2025-06-12,Pending
+4311,7719,2025-04-07,Pending
+4312,7723,2025-07-18,Conviction Recommended
+4313,7725,2024-04-26,Submitted
+4314,7726,2024-10-20,Submitted
+4315,7731,2025-11-22,Pending
+4316,7732,2026-01-26,Conviction Recommended
+4317,7733,2025-11-16,Conviction Recommended
+4318,7737,2025-03-07,Submitted
+4319,7738,2024-01-29,Submitted
+4320,7739,2024-10-14,Submitted
+4321,7742,2026-09-19,Submitted
+4322,7745,2026-06-01,Submitted
+4323,7747,2024-01-18,Submitted
+4324,7748,2026-07-12,Pending
+4325,7752,2025-03-30,Submitted
+4326,7754,2026-04-15,Pending
+4327,7755,2024-03-12,Pending
+4328,7756,2024-09-06,Conviction Recommended
+4329,7757,2026-07-31,Conviction Recommended
+4330,7758,2026-04-07,Pending
+4331,7759,2026-11-27,Submitted
+4332,7763,2024-06-26,Conviction Recommended
+4333,7764,2025-05-25,Submitted
+4334,7766,2024-05-05,Conviction Recommended
+4335,7767,2026-11-27,Submitted
+4336,7769,2024-01-19,Pending
+4337,7770,2023-12-27,Pending
+4338,7771,2024-08-17,Conviction Recommended
+4339,7773,2025-03-21,Submitted
+4340,7775,2025-07-28,Conviction Recommended
+4341,7777,2025-06-06,Submitted
+4342,7780,2025-04-18,Conviction Recommended
+4343,7781,2023-11-18,Pending
+4344,7782,2024-12-29,Pending
+4345,7783,2026-08-18,Pending
+4346,7785,2024-01-18,Submitted
+4347,7788,2023-10-15,Submitted
+4348,7790,2025-04-07,Pending
+4349,7791,2024-12-21,Submitted
+4350,7792,2024-11-17,Conviction Recommended
+4351,7793,2024-08-09,Pending
+4352,7797,2025-06-23,Submitted
+4353,7798,2025-10-24,Submitted
+4354,7800,2025-01-31,Conviction Recommended
+4355,7802,2024-11-16,Conviction Recommended
+4356,7805,2026-03-31,Submitted
+4357,7806,2024-02-14,Conviction Recommended
+4358,7807,2024-07-22,Conviction Recommended
+4359,7808,2025-05-10,Conviction Recommended
+4360,7810,2024-03-18,Conviction Recommended
+4361,7811,2024-03-18,Pending
+4362,7812,2025-08-22,Submitted
+4363,7813,2025-08-20,Pending
+4364,7815,2026-05-29,Submitted
+4365,7816,2026-01-27,Submitted
+4366,7818,2025-12-24,Submitted
+4367,7819,2025-02-05,Conviction Recommended
+4368,7820,2026-08-15,Pending
+4369,7821,2024-09-01,Submitted
+4370,7824,2026-04-30,Submitted
+4371,7826,2026-02-19,Conviction Recommended
+4372,7828,2025-01-14,Submitted
+4373,7829,2024-09-26,Pending
+4374,7831,2023-10-07,Pending
+4375,7832,2023-10-30,Submitted
+4376,7835,2025-08-25,Pending
+4377,7838,2024-05-17,Conviction Recommended
+4378,7839,2025-11-22,Submitted
+4379,7840,2024-03-27,Conviction Recommended
+4380,7841,2026-07-18,Submitted
+4381,7842,2024-02-06,Conviction Recommended
+4382,7843,2024-10-16,Pending
+4383,7844,2026-05-04,Pending
+4384,7847,2026-02-18,Submitted
+4385,7848,2026-08-04,Pending
+4386,7849,2026-02-11,Conviction Recommended
+4387,7852,2025-07-28,Pending
+4388,7853,2024-12-30,Pending
+4389,7854,2026-08-25,Submitted
+4390,7855,2024-10-08,Conviction Recommended
+4391,7856,2026-09-28,Pending
+4392,7858,2026-08-26,Submitted
+4393,7860,2026-07-11,Conviction Recommended
+4394,7861,2024-11-25,Pending
+4395,7863,2025-08-10,Conviction Recommended
+4396,7864,2024-03-24,Pending
+4397,7866,2026-03-30,Submitted
+4398,7867,2026-03-16,Submitted
+4399,7869,2024-10-15,Conviction Recommended
+4400,7870,2024-06-13,Submitted
+4401,7871,2025-11-25,Pending
+4402,7872,2026-08-26,Submitted
+4403,7873,2025-01-23,Submitted
+4404,7876,2026-09-22,Pending
+4405,7879,2025-07-12,Conviction Recommended
+4406,7880,2025-07-11,Pending
+4407,7881,2025-12-03,Pending
+4408,7882,2024-08-20,Pending
+4409,7883,2026-01-22,Conviction Recommended
+4410,7884,2026-02-03,Conviction Recommended
+4411,7887,2026-09-20,Conviction Recommended
+4412,7889,2025-01-22,Submitted
+4413,7892,2026-09-12,Submitted
+4414,7893,2026-03-23,Conviction Recommended
+4415,7895,2024-02-24,Pending
+4416,7897,2025-11-06,Pending
+4417,7898,2025-03-14,Conviction Recommended
+4418,7899,2025-03-25,Submitted
+4419,7902,2025-06-08,Conviction Recommended
+4420,7904,2024-04-02,Submitted
+4421,7905,2025-12-13,Submitted
+4422,7906,2024-12-27,Pending
+4423,7907,2024-06-28,Conviction Recommended
+4424,7910,2026-05-04,Conviction Recommended
+4425,7912,2024-10-17,Conviction Recommended
+4426,7914,2024-11-03,Submitted
+4427,7916,2026-03-14,Submitted
+4428,7917,2026-05-28,Conviction Recommended
+4429,7921,2025-12-31,Conviction Recommended
+4430,7922,2025-08-07,Submitted
+4431,7924,2025-09-11,Pending
+4432,7926,2024-07-04,Submitted
+4433,7929,2025-08-20,Pending
+4434,7931,2023-09-11,Pending
+4435,7933,2025-11-27,Conviction Recommended
+4436,7934,2025-10-05,Submitted
+4437,7935,2024-08-19,Conviction Recommended
+4438,7937,2026-02-21,Submitted
+4439,7940,2024-02-03,Submitted
+4440,7942,2025-07-26,Submitted
+4441,7946,2024-12-19,Pending
+4442,7948,2026-02-14,Conviction Recommended
+4443,7952,2025-02-25,Submitted
+4444,7953,2025-05-12,Submitted
+4445,7959,2026-01-12,Submitted
+4446,7960,2025-11-20,Pending
+4447,7961,2026-02-28,Submitted
+4448,7963,2025-11-09,Conviction Recommended
+4449,7965,2026-03-25,Submitted
+4450,7966,2025-10-27,Pending
+4451,7967,2024-01-21,Submitted
+4452,7969,2025-11-07,Submitted
+4453,7971,2025-11-28,Submitted
+4454,7972,2025-08-08,Conviction Recommended
+4455,7973,2025-07-07,Submitted
+4456,7975,2026-02-08,Conviction Recommended
+4457,7979,2025-07-09,Conviction Recommended
+4458,7981,2026-08-30,Pending
+4459,7983,2023-12-04,Conviction Recommended
+4460,7986,2024-01-18,Submitted
+4461,7987,2024-02-28,Conviction Recommended
+4462,7988,2025-03-20,Pending
+4463,7989,2025-12-10,Pending
+4464,7992,2024-06-19,Conviction Recommended
+4465,7993,2023-12-21,Submitted
+4466,7996,2026-04-06,Pending
+4467,7997,2025-01-26,Pending
+4468,7999,2025-11-15,Submitted
+4469,8005,2025-09-29,Conviction Recommended
+4470,8006,2025-07-10,Pending
+4471,8007,2024-10-22,Conviction Recommended
+4472,8008,2026-07-27,Pending
+4473,8011,2025-06-17,Pending
+4474,8014,2023-12-14,Submitted
+4475,8015,2024-03-04,Pending
+4476,8016,2024-03-01,Submitted
+4477,8018,2024-02-14,Conviction Recommended
+4478,8019,2026-01-14,Submitted
+4479,8020,2024-12-07,Submitted
+4480,8024,2024-03-22,Conviction Recommended
+4481,8025,2025-02-18,Pending
+4482,8029,2025-09-29,Conviction Recommended
+4483,8030,2026-01-31,Pending
+4484,8031,2024-02-11,Submitted
+4485,8033,2024-12-20,Pending
+4486,8039,2026-01-11,Pending
+4487,8040,2025-03-24,Submitted
+4488,8041,2024-02-18,Pending
+4489,8042,2025-04-23,Submitted
+4490,8046,2024-10-02,Pending
+4491,8048,2025-06-04,Pending
+4492,8050,2023-11-18,Submitted
+4493,8051,2026-09-28,Pending
+4494,8052,2026-03-23,Submitted
+4495,8054,2025-01-03,Conviction Recommended
+4496,8055,2026-04-10,Conviction Recommended
+4497,8057,2023-09-27,Submitted
+4498,8059,2024-06-14,Conviction Recommended
+4499,8060,2026-08-14,Conviction Recommended
+4500,8062,2025-08-09,Submitted
+4501,8065,2024-06-22,Submitted
+4502,8066,2025-03-25,Pending
+4503,8067,2025-05-15,Pending
+4504,8070,2026-11-12,Submitted
+4505,8074,2026-07-10,Conviction Recommended
+4506,8076,2026-01-15,Pending
+4507,8078,2026-01-07,Submitted
+4508,8085,2025-08-29,Pending
+4509,8087,2024-02-01,Conviction Recommended
+4510,8088,2025-02-05,Submitted
+4511,8089,2024-05-08,Pending
+4512,8091,2024-01-02,Pending
+4513,8092,2025-02-13,Submitted
+4514,8093,2026-05-06,Conviction Recommended
+4515,8097,2026-06-24,Pending
+4516,8099,2025-10-01,Pending
+4517,8101,2026-03-25,Pending
+4518,8102,2025-02-04,Conviction Recommended
+4519,8103,2025-12-29,Conviction Recommended
+4520,8105,2024-08-07,Submitted
+4521,8109,2025-05-29,Submitted
+4522,8110,2025-06-03,Conviction Recommended
+4523,8111,2024-10-16,Submitted
+4524,8112,2024-08-04,Pending
+4525,8115,2024-07-12,Submitted
+4526,8118,2024-12-25,Pending
+4527,8121,2024-03-30,Submitted
+4528,8122,2025-11-14,Conviction Recommended
+4529,8123,2024-07-22,Submitted
+4530,8124,2024-07-17,Conviction Recommended
+4531,8125,2024-08-27,Pending
+4532,8126,2024-06-11,Submitted
+4533,8128,2024-08-09,Submitted
+4534,8134,2025-07-06,Conviction Recommended
+4535,8135,2024-01-13,Submitted
+4536,8137,2025-06-01,Conviction Recommended
+4537,8138,2024-01-03,Pending
+4538,8139,2024-02-19,Submitted
+4539,8142,2023-08-09,Pending
+4540,8143,2025-09-11,Pending
+4541,8144,2025-07-21,Pending
+4542,8145,2025-01-04,Conviction Recommended
+4543,8146,2025-07-11,Pending
+4544,8148,2024-03-25,Submitted
+4545,8149,2024-01-09,Submitted
+4546,8150,2024-07-26,Pending
+4547,8152,2025-04-06,Pending
+4548,8154,2025-12-30,Submitted
+4549,8156,2026-09-04,Conviction Recommended
+4550,8160,2025-04-09,Submitted
+4551,8163,2024-09-09,Submitted
+4552,8168,2026-09-11,Pending
+4553,8169,2024-07-01,Pending
+4554,8170,2026-01-16,Pending
+4555,8171,2024-09-08,Conviction Recommended
+4556,8172,2025-04-13,Submitted
+4557,8173,2024-12-08,Conviction Recommended
+4558,8176,2024-06-29,Submitted
+4559,8177,2025-12-18,Submitted
+4560,8178,2025-04-16,Submitted
+4561,8179,2025-12-17,Submitted
+4562,8180,2025-12-09,Pending
+4563,8181,2025-10-24,Submitted
+4564,8183,2024-08-14,Pending
+4565,8184,2024-11-26,Conviction Recommended
+4566,8185,2025-03-12,Submitted
+4567,8186,2024-05-03,Pending
+4568,8187,2025-09-21,Submitted
+4569,8188,2024-02-02,Pending
+4570,8189,2024-02-16,Conviction Recommended
+4571,8191,2026-01-17,Pending
+4572,8192,2023-10-17,Conviction Recommended
+4573,8193,2024-10-03,Pending
+4574,8196,2025-04-26,Submitted
+4575,8201,2024-08-21,Pending
+4576,8202,2024-05-29,Pending
+4577,8205,2025-12-28,Conviction Recommended
+4578,8206,2025-01-23,Submitted
+4579,8209,2026-09-01,Conviction Recommended
+4580,8210,2026-03-12,Pending
+4581,8211,2025-12-06,Pending
+4582,8212,2024-08-02,Submitted
+4583,8214,2024-10-25,Conviction Recommended
+4584,8218,2026-08-10,Conviction Recommended
+4585,8220,2026-10-26,Submitted
+4586,8221,2025-12-17,Pending
+4587,8224,2023-10-25,Submitted
+4588,8227,2023-11-29,Submitted
+4589,8228,2024-11-17,Conviction Recommended
+4590,8229,2024-11-24,Conviction Recommended
+4591,8231,2025-07-08,Conviction Recommended
+4592,8232,2026-04-09,Submitted
+4593,8234,2025-08-01,Submitted
+4594,8235,2025-12-25,Pending
+4595,8236,2025-12-30,Submitted
+4596,8237,2024-08-07,Pending
+4597,8243,2023-09-08,Conviction Recommended
+4598,8245,2024-01-26,Conviction Recommended
+4599,8246,2025-01-02,Pending
+4600,8247,2024-06-27,Conviction Recommended
+4601,8248,2023-12-02,Conviction Recommended
+4602,8249,2024-10-23,Pending
+4603,8254,2025-01-20,Pending
+4604,8255,2025-12-06,Conviction Recommended
+4605,8259,2026-02-19,Submitted
+4606,8260,2024-02-16,Submitted
+4607,8261,2024-11-23,Pending
+4608,8270,2024-11-11,Pending
+4609,8272,2026-01-30,Conviction Recommended
+4610,8276,2026-08-19,Pending
+4611,8278,2025-08-01,Conviction Recommended
+4612,8283,2024-05-23,Conviction Recommended
+4613,8284,2024-12-29,Conviction Recommended
+4614,8286,2025-01-02,Submitted
+4615,8287,2025-07-14,Submitted
+4616,8289,2026-01-30,Pending
+4617,8290,2025-05-23,Submitted
+4618,8291,2025-08-30,Submitted
+4619,8292,2025-10-06,Pending
+4620,8293,2025-09-04,Pending
+4621,8294,2024-02-19,Conviction Recommended
+4622,8299,2024-02-09,Conviction Recommended
+4623,8301,2025-09-09,Submitted
+4624,8302,2024-01-08,Conviction Recommended
+4625,8303,2025-08-10,Submitted
+4626,8304,2026-09-15,Conviction Recommended
+4627,8305,2025-07-27,Pending
+4628,8306,2025-08-30,Pending
+4629,8309,2024-08-30,Pending
+4630,8314,2025-05-17,Conviction Recommended
+4631,8315,2024-01-25,Pending
+4632,8316,2025-05-17,Pending
+4633,8317,2025-10-09,Pending
+4634,8318,2024-09-11,Submitted
+4635,8319,2024-03-16,Submitted
+4636,8320,2023-11-15,Conviction Recommended
+4637,8322,2026-09-29,Pending
+4638,8324,2026-09-11,Submitted
+4639,8325,2025-09-15,Submitted
+4640,8326,2023-12-05,Pending
+4641,8327,2026-04-23,Submitted
+4642,8328,2024-05-12,Submitted
+4643,8329,2026-06-18,Conviction Recommended
+4644,8332,2024-02-25,Pending
+4645,8333,2026-04-09,Pending
+4646,8334,2026-08-20,Submitted
+4647,8335,2025-05-24,Submitted
+4648,8336,2026-05-29,Conviction Recommended
+4649,8339,2024-09-12,Pending
+4650,8341,2025-09-19,Submitted
+4651,8343,2024-09-06,Submitted
+4652,8345,2025-08-23,Submitted
+4653,8351,2024-06-18,Conviction Recommended
+4654,8353,2024-10-14,Pending
+4655,8354,2024-04-14,Conviction Recommended
+4656,8358,2025-12-05,Submitted
+4657,8359,2026-04-01,Submitted
+4658,8360,2024-04-30,Submitted
+4659,8363,2026-10-01,Pending
+4660,8365,2025-03-02,Submitted
+4661,8370,2026-04-16,Conviction Recommended
+4662,8371,2025-02-11,Pending
+4663,8372,2025-08-02,Pending
+4664,8374,2023-12-04,Pending
+4665,8375,2026-07-20,Conviction Recommended
+4666,8376,2023-10-01,Submitted
+4667,8378,2025-11-01,Pending
+4668,8379,2025-04-25,Pending
+4669,8382,2024-04-13,Pending
+4670,8383,2026-03-11,Submitted
+4671,8384,2024-08-05,Submitted
+4672,8385,2024-07-15,Submitted
+4673,8387,2026-08-22,Pending
+4674,8389,2025-04-06,Submitted
+4675,8391,2024-01-02,Pending
+4676,8392,2024-05-23,Submitted
+4677,8393,2026-09-02,Pending
+4678,8396,2025-01-04,Pending
+4679,8397,2025-11-04,Pending
+4680,8398,2025-03-23,Submitted
+4681,8399,2026-05-21,Conviction Recommended
+4682,8401,2025-08-30,Pending
+4683,8402,2023-11-16,Submitted
+4684,8403,2024-04-25,Conviction Recommended
+4685,8404,2026-03-25,Conviction Recommended
+4686,8405,2025-04-15,Submitted
+4687,8406,2026-07-07,Conviction Recommended
+4688,8409,2025-08-09,Conviction Recommended
+4689,8410,2025-02-16,Pending
+4690,8412,2026-09-18,Conviction Recommended
+4691,8413,2026-07-30,Pending
+4692,8414,2026-06-30,Submitted
+4693,8415,2025-06-25,Pending
+4694,8416,2026-05-28,Conviction Recommended
+4695,8418,2025-06-10,Conviction Recommended
+4696,8419,2024-08-15,Submitted
+4697,8420,2026-01-23,Pending
+4698,8424,2025-02-25,Submitted
+4699,8425,2024-03-27,Pending
+4700,8427,2026-05-04,Pending
+4701,8429,2024-10-07,Pending
+4702,8430,2024-06-26,Conviction Recommended
+4703,8431,2024-05-26,Pending
+4704,8434,2025-09-27,Pending
+4705,8435,2025-04-02,Conviction Recommended
+4706,8436,2026-07-04,Pending
+4707,8437,2024-09-30,Submitted
+4708,8440,2025-10-02,Conviction Recommended
+4709,8441,2026-12-02,Conviction Recommended
+4710,8442,2026-04-14,Conviction Recommended
+4711,8446,2024-08-22,Submitted
+4712,8447,2026-08-14,Pending
+4713,8448,2025-02-18,Conviction Recommended
+4714,8453,2026-07-19,Submitted
+4715,8454,2025-09-15,Submitted
+4716,8455,2024-12-31,Submitted
+4717,8457,2024-05-03,Pending
+4718,8458,2023-10-25,Submitted
+4719,8460,2025-09-03,Conviction Recommended
+4720,8462,2025-02-02,Pending
+4721,8465,2026-09-28,Submitted
+4722,8467,2024-09-27,Conviction Recommended
+4723,8468,2025-11-02,Pending
+4724,8470,2026-10-21,Conviction Recommended
+4725,8471,2025-10-15,Submitted
+4726,8472,2025-05-29,Conviction Recommended
+4727,8475,2023-10-30,Pending
+4728,8477,2026-04-28,Submitted
+4729,8478,2024-11-24,Submitted
+4730,8479,2024-12-25,Pending
+4731,8481,2024-01-25,Submitted
+4732,8482,2024-06-17,Conviction Recommended
+4733,8485,2026-04-12,Submitted
+4734,8487,2024-11-07,Conviction Recommended
+4735,8488,2026-01-03,Conviction Recommended
+4736,8489,2024-08-25,Pending
+4737,8490,2026-04-28,Pending
+4738,8491,2023-11-22,Submitted
+4739,8493,2024-07-08,Pending
+4740,8496,2026-06-07,Pending
+4741,8497,2024-06-17,Submitted
+4742,8501,2024-11-14,Pending
+4743,8502,2024-02-04,Conviction Recommended
+4744,8503,2026-08-03,Conviction Recommended
+4745,8507,2024-02-06,Pending
+4746,8508,2024-01-01,Submitted
+4747,8509,2026-03-12,Conviction Recommended
+4748,8510,2025-11-30,Conviction Recommended
+4749,8511,2025-06-26,Submitted
+4750,8513,2026-09-02,Pending
+4751,8516,2024-03-07,Pending
+4752,8517,2024-12-23,Submitted
+4753,8519,2025-08-06,Conviction Recommended
+4754,8522,2024-02-19,Submitted
+4755,8525,2025-02-26,Submitted
+4756,8526,2024-03-22,Submitted
+4757,8527,2025-08-24,Submitted
+4758,8531,2024-10-18,Pending
+4759,8532,2025-04-12,Conviction Recommended
+4760,8535,2025-06-20,Submitted
+4761,8536,2023-12-28,Pending
+4762,8538,2023-11-29,Submitted
+4763,8540,2024-03-20,Conviction Recommended
+4764,8544,2024-07-11,Submitted
+4765,8547,2025-02-10,Conviction Recommended
+4766,8552,2026-08-17,Conviction Recommended
+4767,8553,2025-01-02,Submitted
+4768,8554,2024-09-04,Submitted
+4769,8556,2025-09-29,Conviction Recommended
+4770,8557,2024-07-28,Submitted
+4771,8560,2023-11-16,Conviction Recommended
+4772,8562,2026-02-07,Conviction Recommended
+4773,8563,2024-04-23,Conviction Recommended
+4774,8565,2026-04-21,Conviction Recommended
+4775,8566,2025-07-27,Conviction Recommended
+4776,8569,2025-01-28,Pending
+4777,8570,2024-06-16,Submitted
+4778,8572,2025-05-01,Conviction Recommended
+4779,8573,2024-04-03,Conviction Recommended
+4780,8576,2025-09-19,Pending
+4781,8577,2026-05-05,Pending
+4782,8578,2025-03-12,Pending
+4783,8579,2024-11-26,Submitted
+4784,8582,2026-09-20,Submitted
+4785,8583,2024-03-18,Pending
+4786,8584,2024-08-05,Pending
+4787,8586,2025-06-29,Pending
+4788,8588,2024-12-05,Conviction Recommended
+4789,8589,2025-02-11,Submitted
+4790,8590,2026-06-27,Submitted
+4791,8591,2026-04-15,Conviction Recommended
+4792,8593,2026-01-26,Pending
+4793,8594,2025-05-23,Submitted
+4794,8595,2025-03-19,Submitted
+4795,8596,2026-08-31,Submitted
+4796,8601,2026-01-08,Pending
+4797,8602,2023-09-30,Submitted
+4798,8604,2023-11-13,Submitted
+4799,8605,2026-07-28,Pending
+4800,8606,2026-09-08,Conviction Recommended
+4801,8610,2024-08-17,Conviction Recommended
+4802,8611,2024-08-19,Conviction Recommended
+4803,8612,2026-02-19,Pending
+4804,8613,2025-10-29,Pending
+4805,8615,2025-07-15,Pending
+4806,8616,2025-02-16,Conviction Recommended
+4807,8619,2025-06-02,Conviction Recommended
+4808,8620,2026-11-07,Pending
+4809,8621,2025-07-11,Pending
+4810,8622,2024-02-13,Conviction Recommended
+4811,8623,2025-02-08,Pending
+4812,8626,2025-05-03,Conviction Recommended
+4813,8627,2024-08-12,Conviction Recommended
+4814,8631,2024-05-10,Submitted
+4815,8632,2023-12-16,Submitted
+4816,8633,2024-10-14,Conviction Recommended
+4817,8634,2024-05-31,Pending
+4818,8635,2024-03-01,Submitted
+4819,8638,2024-11-19,Submitted
+4820,8641,2026-04-25,Submitted
+4821,8646,2025-05-13,Pending
+4822,8647,2025-01-28,Conviction Recommended
+4823,8649,2024-12-16,Conviction Recommended
+4824,8650,2025-10-19,Conviction Recommended
+4825,8651,2026-05-11,Pending
+4826,8653,2024-10-05,Submitted
+4827,8655,2024-07-24,Pending
+4828,8656,2025-12-09,Submitted
+4829,8657,2025-01-03,Submitted
+4830,8661,2025-06-05,Submitted
+4831,8662,2024-04-30,Submitted
+4832,8664,2026-11-04,Submitted
+4833,8665,2024-03-31,Pending
+4834,8667,2025-11-13,Submitted
+4835,8669,2024-07-06,Pending
+4836,8670,2024-10-13,Conviction Recommended
+4837,8671,2026-08-15,Submitted
+4838,8672,2025-05-13,Pending
+4839,8673,2025-05-08,Pending
+4840,8678,2025-11-10,Submitted
+4841,8679,2024-09-20,Pending
+4842,8682,2023-11-04,Pending
+4843,8683,2024-07-17,Conviction Recommended
+4844,8686,2024-05-25,Conviction Recommended
+4845,8690,2026-08-15,Pending
+4846,8691,2024-09-15,Pending
+4847,8692,2025-11-04,Pending
+4848,8693,2024-01-11,Pending
+4849,8695,2023-09-30,Submitted
+4850,8697,2023-12-04,Submitted
+4851,8699,2023-11-06,Conviction Recommended
+4852,8701,2026-08-22,Pending
+4853,8703,2024-07-16,Submitted
+4854,8706,2025-03-20,Conviction Recommended
+4855,8708,2026-06-24,Submitted
+4856,8711,2025-07-06,Submitted
+4857,8714,2025-07-29,Pending
+4858,8715,2023-12-25,Pending
+4859,8716,2024-12-17,Submitted
+4860,8717,2026-09-12,Submitted
+4861,8723,2024-08-03,Submitted
+4862,8728,2024-01-10,Submitted
+4863,8729,2024-11-06,Submitted
+4864,8733,2024-08-24,Submitted
+4865,8734,2025-06-20,Conviction Recommended
+4866,8737,2026-08-20,Conviction Recommended
+4867,8739,2025-01-30,Pending
+4868,8740,2024-03-28,Pending
+4869,8741,2024-01-10,Submitted
+4870,8742,2023-09-21,Conviction Recommended
+4871,8744,2023-11-07,Pending
+4872,8746,2026-04-27,Conviction Recommended
+4873,8747,2025-02-13,Submitted
+4874,8748,2024-04-25,Submitted
+4875,8749,2024-09-15,Pending
+4876,8750,2025-03-17,Pending
+4877,8753,2024-05-25,Pending
+4878,8754,2024-05-11,Submitted
+4879,8755,2024-09-21,Submitted
+4880,8756,2023-10-21,Submitted
+4881,8757,2024-01-07,Conviction Recommended
+4882,8758,2026-05-10,Submitted
+4883,8759,2024-05-08,Submitted
+4884,8762,2025-08-02,Submitted
+4885,8765,2024-05-12,Pending
+4886,8767,2025-01-19,Pending
+4887,8768,2026-02-04,Pending
+4888,8770,2024-11-15,Pending
+4889,8771,2023-11-03,Submitted
+4890,8772,2023-09-19,Submitted
+4891,8773,2024-07-05,Pending
+4892,8774,2024-09-18,Submitted
+4893,8776,2024-09-29,Submitted
+4894,8777,2025-06-24,Submitted
+4895,8778,2025-06-22,Pending
+4896,8780,2025-05-23,Pending
+4897,8781,2025-09-09,Conviction Recommended
+4898,8783,2024-02-28,Conviction Recommended
+4899,8787,2024-01-04,Conviction Recommended
+4900,8788,2026-02-13,Conviction Recommended
+4901,8789,2026-02-19,Submitted
+4902,8790,2026-11-27,Pending
+4903,8792,2026-09-28,Conviction Recommended
+4904,8794,2025-11-05,Pending
+4905,8795,2025-09-23,Conviction Recommended
+4906,8796,2024-01-21,Pending
+4907,8797,2025-01-13,Submitted
+4908,8799,2025-01-11,Submitted
+4909,8800,2025-11-05,Conviction Recommended
+4910,8801,2025-08-04,Conviction Recommended
+4911,8803,2026-04-13,Conviction Recommended
+4912,8804,2024-10-04,Pending
+4913,8805,2024-08-26,Pending
+4914,8808,2026-09-03,Conviction Recommended
+4915,8811,2025-11-19,Conviction Recommended
+4916,8814,2025-12-07,Submitted
+4917,8815,2025-02-25,Pending
+4918,8817,2026-01-10,Submitted
+4919,8818,2025-08-28,Conviction Recommended
+4920,8821,2025-10-06,Pending
+4921,8824,2024-05-09,Conviction Recommended
+4922,8825,2024-10-14,Submitted
+4923,8827,2024-03-14,Conviction Recommended
+4924,8828,2024-09-11,Pending
+4925,8829,2025-01-22,Conviction Recommended
+4926,8832,2024-08-31,Conviction Recommended
+4927,8836,2025-09-27,Submitted
+4928,8837,2024-03-15,Conviction Recommended
+4929,8839,2026-08-14,Conviction Recommended
+4930,8840,2024-02-29,Pending
+4931,8841,2023-10-30,Pending
+4932,8843,2026-06-02,Pending
+4933,8844,2025-09-02,Submitted
+4934,8845,2026-04-29,Submitted
+4935,8846,2025-06-20,Pending
+4936,8849,2023-10-16,Conviction Recommended
+4937,8853,2025-03-10,Submitted
+4938,8857,2026-01-21,Pending
+4939,8858,2024-05-26,Submitted
+4940,8861,2024-01-23,Submitted
+4941,8862,2023-10-21,Pending
+4942,8863,2026-05-03,Submitted
+4943,8867,2024-04-08,Conviction Recommended
+4944,8869,2024-06-19,Pending
+4945,8870,2025-09-12,Conviction Recommended
+4946,8871,2024-06-05,Conviction Recommended
+4947,8872,2025-05-05,Pending
+4948,8873,2024-12-06,Submitted
+4949,8878,2025-10-12,Conviction Recommended
+4950,8879,2024-12-22,Conviction Recommended
+4951,8882,2025-03-07,Pending
+4952,8883,2024-07-04,Submitted
+4953,8884,2025-08-29,Conviction Recommended
+4954,8887,2024-06-06,Conviction Recommended
+4955,8888,2026-02-26,Submitted
+4956,8889,2024-07-31,Pending
+4957,8890,2024-05-23,Submitted
+4958,8891,2024-02-23,Submitted
+4959,8893,2025-01-24,Pending
+4960,8894,2026-02-23,Conviction Recommended
+4961,8895,2025-04-14,Pending
+4962,8897,2023-10-31,Submitted
+4963,8900,2025-11-25,Submitted
+4964,8901,2024-12-25,Pending
+4965,8903,2026-09-26,Conviction Recommended
+4966,8905,2025-06-23,Pending
+4967,8906,2024-12-28,Pending
+4968,8907,2024-11-17,Conviction Recommended
+4969,8908,2026-02-19,Submitted
+4970,8910,2023-10-12,Conviction Recommended
+4971,8911,2025-03-27,Submitted
+4972,8914,2024-08-06,Conviction Recommended
+4973,8915,2024-03-18,Submitted
+4974,8916,2023-10-13,Conviction Recommended
+4975,8920,2026-06-14,Conviction Recommended
+4976,8921,2025-05-10,Pending
+4977,8922,2026-10-22,Pending
+4978,8927,2024-03-05,Conviction Recommended
+4979,8929,2025-02-01,Conviction Recommended
+4980,8930,2024-09-03,Pending
+4981,8931,2024-01-15,Pending
+4982,8932,2024-11-12,Pending
+4983,8934,2024-08-27,Conviction Recommended
+4984,8936,2025-08-07,Conviction Recommended
+4985,8939,2024-05-04,Conviction Recommended
+4986,8940,2024-12-01,Conviction Recommended
+4987,8942,2024-02-28,Conviction Recommended
+4988,8943,2024-08-14,Pending
+4989,8945,2023-11-10,Pending
+4990,8947,2026-02-04,Conviction Recommended
+4991,8949,2025-02-02,Conviction Recommended
+4992,8950,2024-01-17,Pending
+4993,8951,2025-01-23,Pending
+4994,8953,2026-02-25,Submitted
+4995,8955,2025-02-02,Conviction Recommended
+4996,8958,2024-12-29,Submitted
+4997,8959,2024-04-04,Pending
+4998,8960,2025-05-09,Submitted
+4999,8963,2023-11-28,Conviction Recommended
+5000,8964,2026-06-19,Submitted
+5001,8965,2024-04-21,Submitted
+5002,8966,2025-10-28,Conviction Recommended
+5003,8967,2024-12-31,Pending
+5004,8971,2025-04-20,Pending
+5005,8975,2024-09-07,Pending
+5006,8976,2024-04-29,Pending
+5007,8977,2025-05-12,Pending
+5008,8978,2026-10-13,Pending
+5009,8979,2026-02-21,Conviction Recommended
+5010,8981,2025-08-10,Submitted
+5011,8982,2025-08-09,Pending
+5012,8983,2026-02-24,Submitted
+5013,8984,2024-05-03,Submitted
+5014,8985,2026-02-28,Submitted
+5015,8989,2024-04-27,Submitted
+5016,8990,2025-03-20,Pending
+5017,8991,2025-06-13,Conviction Recommended
+5018,8992,2025-01-06,Pending
+5019,8993,2025-12-23,Submitted
+5020,8995,2025-02-14,Conviction Recommended
+5021,8998,2024-12-15,Pending
+5022,8999,2025-04-02,Conviction Recommended
+5023,9001,2026-08-04,Conviction Recommended
+5024,9003,2024-03-05,Pending
+5025,9004,2025-06-20,Conviction Recommended
+5026,9006,2026-07-26,Submitted
+5027,9007,2024-03-11,Submitted
+5028,9009,2024-01-07,Submitted
+5029,9013,2025-05-12,Conviction Recommended
+5030,9014,2025-06-06,Pending
+5031,9015,2025-12-07,Submitted
+5032,9018,2026-06-26,Pending
+5033,9019,2026-04-15,Pending
+5034,9020,2024-07-02,Submitted
+5035,9021,2025-02-24,Conviction Recommended
+5036,9026,2024-11-12,Submitted
+5037,9029,2026-06-25,Conviction Recommended
+5038,9031,2025-11-06,Conviction Recommended
+5039,9032,2026-07-10,Submitted
+5040,9033,2026-05-25,Submitted
+5041,9034,2026-08-20,Submitted
+5042,9036,2025-08-28,Submitted
+5043,9037,2025-05-11,Submitted
+5044,9039,2024-03-18,Pending
+5045,9043,2024-06-19,Submitted
+5046,9047,2025-12-22,Conviction Recommended
+5047,9048,2026-03-18,Conviction Recommended
+5048,9050,2024-07-22,Submitted
+5049,9051,2026-06-11,Conviction Recommended
+5050,9053,2024-03-29,Conviction Recommended
+5051,9054,2026-01-24,Conviction Recommended
+5052,9055,2026-06-08,Conviction Recommended
+5053,9056,2023-12-16,Conviction Recommended
+5054,9057,2024-12-31,Pending
+5055,9058,2026-04-25,Pending
+5056,9059,2026-04-20,Pending
+5057,9060,2024-03-27,Conviction Recommended
+5058,9061,2025-12-14,Pending
+5059,9063,2026-01-01,Pending
+5060,9069,2024-03-04,Submitted
+5061,9070,2024-05-03,Pending
+5062,9071,2025-07-23,Pending
+5063,9072,2024-10-09,Conviction Recommended
+5064,9073,2025-05-03,Pending
+5065,9077,2026-08-07,Conviction Recommended
+5066,9079,2025-08-31,Pending
+5067,9081,2023-11-03,Pending
+5068,9082,2025-05-16,Submitted
+5069,9083,2024-04-10,Pending
+5070,9086,2024-01-29,Conviction Recommended
+5071,9090,2025-03-14,Conviction Recommended
+5072,9091,2025-03-13,Conviction Recommended
+5073,9092,2025-03-07,Pending
+5074,9093,2024-11-25,Pending
+5075,9094,2025-12-14,Conviction Recommended
+5076,9097,2024-08-04,Pending
+5077,9098,2023-12-13,Conviction Recommended
+5078,9099,2024-02-10,Pending
+5079,9100,2026-06-13,Pending
+5080,9101,2025-02-01,Conviction Recommended
+5081,9102,2024-08-06,Pending
+5082,9103,2024-10-15,Conviction Recommended
+5083,9104,2026-06-26,Pending
+5084,9106,2026-01-08,Pending
+5085,9108,2024-10-06,Pending
+5086,9109,2025-06-17,Pending
+5087,9111,2024-10-16,Submitted
+5088,9114,2024-03-23,Submitted
+5089,9115,2024-12-27,Pending
+5090,9116,2026-06-09,Conviction Recommended
+5091,9117,2025-07-30,Conviction Recommended
+5092,9118,2025-06-03,Pending
+5093,9119,2024-02-24,Pending
+5094,9120,2024-05-24,Pending
+5095,9121,2024-01-22,Submitted
+5096,9123,2025-07-11,Pending
+5097,9124,2025-05-14,Conviction Recommended
+5098,9126,2026-12-03,Pending
+5099,9127,2023-10-19,Submitted
+5100,9128,2026-01-05,Pending
+5101,9129,2025-05-24,Conviction Recommended
+5102,9131,2024-09-15,Conviction Recommended
+5103,9133,2024-12-18,Pending
+5104,9134,2024-09-15,Conviction Recommended
+5105,9135,2026-08-08,Pending
+5106,9137,2025-08-11,Pending
+5107,9139,2024-06-25,Pending
+5108,9141,2026-09-15,Conviction Recommended
+5109,9142,2025-05-03,Submitted
+5110,9143,2025-08-24,Submitted
+5111,9145,2025-07-11,Conviction Recommended
+5112,9146,2024-02-20,Pending
+5113,9150,2026-05-01,Submitted
+5114,9151,2026-02-24,Pending
+5115,9152,2025-08-19,Submitted
+5116,9153,2024-07-14,Conviction Recommended
+5117,9154,2025-10-13,Conviction Recommended
+5118,9156,2025-01-04,Conviction Recommended
+5119,9158,2024-03-30,Submitted
+5120,9160,2025-10-11,Submitted
+5121,9163,2026-11-16,Submitted
+5122,9164,2023-09-11,Conviction Recommended
+5123,9168,2024-04-23,Pending
+5124,9169,2024-04-19,Conviction Recommended
+5125,9171,2024-01-20,Pending
+5126,9175,2024-09-05,Pending
+5127,9177,2024-01-04,Conviction Recommended
+5128,9178,2024-06-05,Conviction Recommended
+5129,9180,2025-12-31,Conviction Recommended
+5130,9182,2026-01-24,Submitted
+5131,9183,2023-09-30,Conviction Recommended
+5132,9184,2025-09-11,Submitted
+5133,9185,2026-10-21,Submitted
+5134,9186,2026-01-31,Pending
+5135,9187,2025-11-10,Pending
+5136,9190,2024-08-18,Pending
+5137,9193,2024-09-25,Submitted
+5138,9195,2024-08-28,Conviction Recommended
+5139,9196,2026-01-24,Pending
+5140,9198,2025-12-24,Submitted
+5141,9200,2026-01-27,Submitted
+5142,9201,2023-11-29,Conviction Recommended
+5143,9202,2025-03-16,Submitted
+5144,9203,2026-02-08,Conviction Recommended
+5145,9204,2024-09-15,Submitted
+5146,9205,2025-08-23,Submitted
+5147,9210,2026-05-24,Pending
+5148,9213,2024-11-30,Submitted
+5149,9214,2026-04-10,Conviction Recommended
+5150,9215,2025-08-17,Pending
+5151,9217,2025-05-01,Conviction Recommended
+5152,9218,2024-03-08,Submitted
+5153,9219,2024-08-17,Conviction Recommended
+5154,9221,2026-03-01,Submitted
+5155,9223,2024-10-18,Submitted
+5156,9226,2025-02-07,Submitted
+5157,9228,2025-06-30,Conviction Recommended
+5158,9229,2026-03-17,Submitted
+5159,9231,2024-06-08,Submitted
+5160,9234,2025-06-20,Submitted
+5161,9237,2024-04-14,Submitted
+5162,9239,2024-12-30,Submitted
+5163,9240,2025-05-27,Pending
+5164,9242,2023-12-27,Pending
+5165,9246,2025-08-24,Pending
+5166,9248,2025-11-03,Pending
+5167,9250,2026-02-20,Submitted
+5168,9253,2026-01-05,Conviction Recommended
+5169,9257,2025-02-04,Conviction Recommended
+5170,9259,2025-10-11,Pending
+5171,9265,2026-02-05,Pending
+5172,9266,2026-01-21,Conviction Recommended
+5173,9267,2026-01-07,Pending
+5174,9268,2025-04-30,Conviction Recommended
+5175,9270,2025-08-07,Submitted
+5176,9271,2026-02-03,Submitted
+5177,9272,2024-12-17,Conviction Recommended
+5178,9274,2025-04-18,Submitted
+5179,9275,2025-02-10,Conviction Recommended
+5180,9276,2025-02-17,Submitted
+5181,9277,2026-01-12,Submitted
+5182,9278,2025-02-16,Pending
+5183,9279,2024-10-24,Submitted
+5184,9280,2024-01-06,Conviction Recommended
+5185,9281,2024-10-20,Pending
+5186,9282,2025-04-26,Conviction Recommended
+5187,9287,2024-12-28,Conviction Recommended
+5188,9288,2023-10-27,Pending
+5189,9290,2025-01-31,Submitted
+5190,9292,2025-10-24,Conviction Recommended
+5191,9295,2026-06-24,Conviction Recommended
+5192,9297,2025-01-30,Conviction Recommended
+5193,9298,2025-07-30,Submitted
+5194,9300,2024-04-13,Conviction Recommended
+5195,9301,2026-02-22,Pending
+5196,9302,2026-01-01,Submitted
+5197,9303,2024-10-09,Pending
+5198,9305,2026-07-03,Submitted
+5199,9306,2024-08-17,Conviction Recommended
+5200,9308,2025-08-09,Submitted
+5201,9309,2024-09-18,Submitted
+5202,9311,2026-08-22,Pending
+5203,9314,2026-05-07,Conviction Recommended
+5204,9315,2026-06-02,Conviction Recommended
+5205,9317,2025-11-04,Pending
+5206,9318,2023-09-18,Pending
+5207,9319,2026-07-10,Submitted
+5208,9320,2023-08-18,Submitted
+5209,9321,2026-10-14,Pending
+5210,9323,2024-03-24,Submitted
+5211,9324,2024-01-15,Conviction Recommended
+5212,9325,2025-12-28,Pending
+5213,9326,2026-09-22,Submitted
+5214,9327,2026-06-22,Submitted
+5215,9330,2026-07-23,Submitted
+5216,9335,2024-02-03,Pending
+5217,9336,2026-08-02,Submitted
+5218,9341,2023-10-24,Pending
+5219,9347,2025-12-24,Conviction Recommended
+5220,9348,2025-05-29,Conviction Recommended
+5221,9351,2025-05-10,Pending
+5222,9355,2026-01-21,Submitted
+5223,9357,2023-11-08,Submitted
+5224,9358,2025-11-01,Pending
+5225,9360,2024-10-09,Pending
+5226,9361,2026-02-06,Pending
+5227,9363,2025-04-05,Conviction Recommended
+5228,9364,2025-03-09,Pending
+5229,9366,2024-11-27,Submitted
+5230,9371,2025-01-27,Conviction Recommended
+5231,9372,2023-12-19,Submitted
+5232,9374,2023-08-26,Conviction Recommended
+5233,9376,2025-12-25,Pending
+5234,9377,2025-05-28,Pending
+5235,9378,2024-10-21,Conviction Recommended
+5236,9379,2026-03-21,Pending
+5237,9380,2026-09-13,Pending
+5238,9383,2026-01-09,Submitted
+5239,9385,2025-12-29,Conviction Recommended
+5240,9386,2025-05-11,Submitted
+5241,9387,2026-07-02,Submitted
+5242,9388,2026-03-09,Submitted
+5243,9389,2024-06-27,Submitted
+5244,9391,2025-06-01,Conviction Recommended
+5245,9392,2025-02-25,Submitted
+5246,9395,2026-03-31,Conviction Recommended
+5247,9396,2025-01-17,Submitted
+5248,9397,2025-08-15,Conviction Recommended
+5249,9398,2025-04-17,Conviction Recommended
+5250,9400,2024-02-24,Submitted
+5251,9402,2025-03-05,Pending
+5252,9405,2026-06-09,Pending
+5253,9406,2025-02-14,Pending
+5254,9410,2024-04-08,Conviction Recommended
+5255,9413,2026-03-22,Submitted
+5256,9415,2024-04-05,Conviction Recommended
+5257,9416,2026-02-18,Pending
+5258,9417,2023-12-08,Pending
+5259,9418,2025-06-24,Conviction Recommended
+5260,9420,2025-03-07,Conviction Recommended
+5261,9421,2026-03-01,Submitted
+5262,9422,2025-01-02,Submitted
+5263,9423,2025-05-03,Conviction Recommended
+5264,9424,2026-03-10,Conviction Recommended
+5265,9427,2026-03-22,Pending
+5266,9428,2024-04-25,Conviction Recommended
+5267,9429,2025-07-24,Pending
+5268,9430,2024-02-24,Pending
+5269,9431,2026-03-06,Submitted
+5270,9432,2025-04-04,Submitted
+5271,9433,2024-09-14,Submitted
+5272,9437,2025-05-20,Conviction Recommended
+5273,9438,2026-08-31,Conviction Recommended
+5274,9440,2023-09-06,Submitted
+5275,9441,2024-08-01,Pending
+5276,9445,2025-02-17,Submitted
+5277,9447,2026-03-14,Conviction Recommended
+5278,9449,2026-01-10,Submitted
+5279,9455,2025-03-11,Pending
+5280,9456,2023-11-11,Conviction Recommended
+5281,9458,2025-05-08,Pending
+5282,9459,2026-07-01,Conviction Recommended
+5283,9461,2024-07-03,Submitted
+5284,9462,2024-09-06,Conviction Recommended
+5285,9463,2025-10-18,Pending
+5286,9465,2026-02-25,Pending
+5287,9471,2025-01-20,Conviction Recommended
+5288,9472,2025-03-20,Conviction Recommended
+5289,9474,2023-11-29,Conviction Recommended
+5290,9475,2024-02-24,Conviction Recommended
+5291,9476,2025-11-06,Submitted
+5292,9477,2026-02-07,Conviction Recommended
+5293,9480,2026-01-29,Conviction Recommended
+5294,9488,2024-12-05,Pending
+5295,9490,2025-04-02,Pending
+5296,9491,2024-05-06,Submitted
+5297,9492,2025-01-08,Conviction Recommended
+5298,9495,2023-12-03,Pending
+5299,9496,2025-03-31,Conviction Recommended
+5300,9497,2025-02-15,Submitted
+5301,9499,2025-08-10,Submitted
+5302,9501,2023-11-13,Conviction Recommended
+5303,9502,2026-10-10,Submitted
+5304,9503,2025-12-21,Submitted
+5305,9504,2025-08-06,Submitted
+5306,9507,2024-01-13,Conviction Recommended
+5307,9511,2024-04-25,Conviction Recommended
+5308,9512,2026-03-31,Pending
+5309,9513,2025-03-03,Pending
+5310,9516,2025-11-04,Pending
+5311,9517,2025-10-22,Submitted
+5312,9521,2024-04-30,Submitted
+5313,9523,2026-05-20,Pending
+5314,9525,2024-05-22,Pending
+5315,9526,2026-05-05,Conviction Recommended
+5316,9528,2024-05-24,Pending
+5317,9529,2023-12-02,Conviction Recommended
+5318,9531,2025-07-08,Conviction Recommended
+5319,9535,2026-05-31,Pending
+5320,9536,2025-05-04,Conviction Recommended
+5321,9538,2025-06-06,Submitted
+5322,9539,2023-08-03,Pending
+5323,9540,2024-04-17,Conviction Recommended
+5324,9545,2024-12-06,Submitted
+5325,9548,2026-12-02,Conviction Recommended
+5326,9549,2024-01-04,Submitted
+5327,9553,2024-01-04,Conviction Recommended
+5328,9554,2026-10-24,Conviction Recommended
+5329,9555,2024-02-18,Pending
+5330,9556,2025-06-22,Submitted
+5331,9557,2025-04-29,Submitted
+5332,9558,2024-03-02,Conviction Recommended
+5333,9564,2023-11-12,Submitted
+5334,9565,2025-01-26,Conviction Recommended
+5335,9566,2025-07-14,Conviction Recommended
+5336,9567,2024-02-27,Conviction Recommended
+5337,9570,2024-01-21,Pending
+5338,9571,2026-02-25,Submitted
+5339,9573,2026-07-15,Conviction Recommended
+5340,9574,2024-02-15,Submitted
+5341,9576,2026-06-03,Pending
+5342,9577,2025-04-20,Submitted
+5343,9578,2024-04-15,Conviction Recommended
+5344,9583,2026-02-01,Submitted
+5345,9584,2024-12-20,Pending
+5346,9585,2024-02-05,Submitted
+5347,9586,2026-07-09,Conviction Recommended
+5348,9587,2025-08-30,Pending
+5349,9589,2025-11-23,Conviction Recommended
+5350,9590,2024-05-01,Pending
+5351,9591,2024-02-22,Conviction Recommended
+5352,9595,2024-09-26,Pending
+5353,9596,2025-11-02,Pending
+5354,9597,2026-03-02,Pending
+5355,9598,2026-05-01,Conviction Recommended
+5356,9599,2026-06-09,Submitted
+5357,9602,2026-09-22,Conviction Recommended
+5358,9603,2024-10-05,Submitted
+5359,9607,2026-03-10,Submitted
+5360,9611,2023-10-14,Conviction Recommended
+5361,9613,2025-07-13,Conviction Recommended
+5362,9614,2026-09-28,Pending
+5363,9615,2025-02-05,Pending
+5364,9616,2025-07-29,Pending
+5365,9617,2025-07-12,Conviction Recommended
+5366,9621,2023-09-21,Submitted
+5367,9623,2025-02-08,Submitted
+5368,9625,2026-05-22,Conviction Recommended
+5369,9628,2025-08-04,Submitted
+5370,9629,2025-10-19,Conviction Recommended
+5371,9633,2026-06-13,Submitted
+5372,9634,2023-08-24,Submitted
+5373,9637,2025-05-27,Conviction Recommended
+5374,9638,2025-09-14,Conviction Recommended
+5375,9639,2024-08-26,Conviction Recommended
+5376,9640,2024-05-07,Conviction Recommended
+5377,9641,2025-12-13,Pending
+5378,9642,2025-03-29,Submitted
+5379,9644,2024-08-28,Pending
+5380,9651,2024-10-31,Pending
+5381,9652,2023-12-10,Submitted
+5382,9653,2025-08-16,Conviction Recommended
+5383,9655,2024-12-05,Pending
+5384,9656,2025-01-20,Conviction Recommended
+5385,9657,2026-09-23,Conviction Recommended
+5386,9659,2025-04-27,Pending
+5387,9661,2025-12-14,Submitted
+5388,9662,2026-04-05,Conviction Recommended
+5389,9666,2024-03-30,Submitted
+5390,9667,2026-05-14,Submitted
+5391,9669,2026-06-13,Conviction Recommended
+5392,9671,2026-07-09,Conviction Recommended
+5393,9672,2025-08-12,Submitted
+5394,9675,2024-11-01,Submitted
+5395,9676,2024-02-14,Submitted
+5396,9677,2024-09-06,Submitted
+5397,9678,2025-04-17,Conviction Recommended
+5398,9683,2026-08-27,Conviction Recommended
+5399,9684,2025-01-01,Submitted
+5400,9687,2024-06-22,Conviction Recommended
+5401,9688,2024-03-24,Pending
+5402,9692,2024-10-16,Pending
+5403,9696,2024-07-21,Pending
+5404,9700,2026-02-18,Pending
+5405,9702,2026-04-25,Conviction Recommended
+5406,9703,2025-02-24,Submitted
+5407,9705,2025-06-19,Submitted
+5408,9706,2024-09-15,Submitted
+5409,9707,2024-01-13,Pending
+5410,9709,2026-03-26,Conviction Recommended
+5411,9711,2024-06-19,Pending
+5412,9712,2024-05-18,Conviction Recommended
+5413,9716,2025-03-27,Submitted
+5414,9718,2025-11-08,Submitted
+5415,9719,2025-10-22,Pending
+5416,9724,2023-12-28,Submitted
+5417,9725,2024-05-08,Submitted
+5418,9728,2025-12-23,Submitted
+5419,9730,2024-01-26,Pending
+5420,9731,2026-02-14,Conviction Recommended
+5421,9733,2024-03-06,Submitted
+5422,9734,2025-09-01,Pending
+5423,9737,2026-02-01,Submitted
+5424,9740,2026-04-04,Submitted
+5425,9744,2025-04-07,Submitted
+5426,9746,2024-11-12,Pending
+5427,9747,2026-06-30,Submitted
+5428,9752,2024-07-20,Conviction Recommended
+5429,9756,2024-03-04,Submitted
+5430,9758,2026-10-13,Conviction Recommended
+5431,9759,2025-08-06,Pending
+5432,9760,2024-05-18,Pending
+5433,9762,2025-01-08,Pending
+5434,9763,2026-08-14,Submitted
+5435,9770,2025-10-28,Pending
+5436,9771,2025-04-23,Conviction Recommended
+5437,9773,2024-08-21,Submitted
+5438,9777,2024-12-22,Submitted
+5439,9778,2025-04-15,Conviction Recommended
+5440,9779,2023-11-17,Pending
+5441,9783,2026-09-02,Conviction Recommended
+5442,9784,2025-06-20,Pending
+5443,9787,2025-09-04,Conviction Recommended
+5444,9788,2024-02-05,Conviction Recommended
+5445,9790,2024-04-17,Conviction Recommended
+5446,9791,2025-05-24,Pending
+5447,9793,2025-05-20,Pending
+5448,9797,2026-10-04,Submitted
+5449,9798,2024-03-13,Conviction Recommended
+5450,9799,2026-07-15,Conviction Recommended
+5451,9800,2026-07-24,Submitted
+5452,9802,2025-03-24,Conviction Recommended
+5453,9803,2026-07-02,Pending
+5454,9805,2026-01-30,Pending
+5455,9808,2024-11-02,Pending
+5456,9809,2024-08-20,Submitted
+5457,9810,2025-05-05,Pending
+5458,9811,2026-05-26,Submitted
+5459,9813,2026-06-11,Pending
+5460,9816,2026-06-09,Submitted
+5461,9819,2024-09-25,Pending
+5462,9820,2024-07-16,Pending
+5463,9823,2024-08-29,Pending
+5464,9824,2024-03-19,Conviction Recommended
+5465,9825,2025-11-27,Pending
+5466,9827,2025-06-14,Submitted
+5467,9828,2024-07-31,Pending
+5468,9830,2024-02-17,Pending
+5469,9833,2026-10-07,Conviction Recommended
+5470,9835,2024-09-24,Submitted
+5471,9836,2024-03-30,Pending
+5472,9837,2024-09-20,Submitted
+5473,9838,2024-04-11,Conviction Recommended
+5474,9841,2024-09-17,Conviction Recommended
+5475,9842,2025-03-21,Submitted
+5476,9843,2026-08-12,Pending
+5477,9845,2024-09-12,Submitted
+5478,9846,2025-04-06,Submitted
+5479,9847,2024-02-27,Submitted
+5480,9848,2026-10-15,Pending
+5481,9849,2024-03-29,Submitted
+5482,9850,2024-03-23,Conviction Recommended
+5483,9854,2026-01-06,Submitted
+5484,9859,2025-06-22,Pending
+5485,9862,2026-03-08,Conviction Recommended
+5486,9863,2024-12-23,Conviction Recommended
+5487,9864,2025-11-09,Pending
+5488,9865,2024-12-07,Pending
+5489,9869,2025-09-30,Pending
+5490,9871,2026-07-17,Submitted
+5491,9873,2025-10-10,Submitted
+5492,9874,2026-03-25,Submitted
+5493,9877,2023-10-17,Pending
+5494,9879,2026-01-09,Pending
+5495,9880,2025-01-16,Submitted
+5496,9881,2024-12-15,Conviction Recommended
+5497,9882,2026-05-14,Submitted
+5498,9883,2024-07-30,Submitted
+5499,9884,2026-04-04,Conviction Recommended
+5500,9885,2025-01-24,Conviction Recommended
+5501,9887,2025-09-10,Pending
+5502,9889,2024-06-21,Pending
+5503,9891,2025-12-06,Conviction Recommended
+5504,9892,2024-09-07,Pending
+5505,9893,2026-08-31,Pending
+5506,9894,2024-10-03,Submitted
+5507,9896,2026-09-27,Submitted
+5508,9899,2024-01-03,Conviction Recommended
+5509,9900,2025-12-06,Conviction Recommended
+5510,9901,2025-02-20,Conviction Recommended
+5511,9902,2026-08-02,Conviction Recommended
+5512,9903,2026-01-24,Pending
+5513,9904,2025-10-03,Submitted
+5514,9908,2026-04-04,Pending
+5515,9910,2024-02-12,Submitted
+5516,9911,2025-03-16,Submitted
+5517,9912,2024-07-20,Pending
+5518,9914,2026-10-17,Submitted
+5519,9917,2024-03-08,Conviction Recommended
+5520,9918,2026-02-03,Submitted
+5521,9919,2024-01-04,Conviction Recommended
+5522,9920,2024-09-09,Pending
+5523,9922,2025-05-04,Submitted
+5524,9927,2026-04-01,Submitted
+5525,9928,2023-12-30,Pending
+5526,9931,2026-08-30,Conviction Recommended
+5527,9932,2025-04-30,Pending
+5528,9933,2025-05-03,Pending
+5529,9937,2024-11-15,Conviction Recommended
+5530,9938,2025-02-15,Conviction Recommended
+5531,9940,2026-08-30,Pending
+5532,9945,2024-02-14,Conviction Recommended
+5533,9946,2025-06-22,Submitted
+5534,9947,2025-06-30,Conviction Recommended
+5535,9950,2024-06-06,Submitted
+5536,9952,2026-04-11,Conviction Recommended
+5537,9956,2026-05-24,Conviction Recommended
+5538,9957,2024-05-02,Submitted
+5539,9958,2024-03-09,Submitted
+5540,9959,2026-02-09,Pending
+5541,9961,2026-08-30,Conviction Recommended
+5542,9962,2025-04-12,Conviction Recommended
+5543,9964,2024-11-19,Submitted
+5544,9965,2024-03-25,Pending
+5545,9967,2025-03-21,Pending
+5546,9971,2024-07-25,Pending
+5547,9973,2026-11-16,Conviction Recommended
+5548,9974,2026-05-24,Pending
+5549,9975,2026-07-14,Pending
+5550,9976,2025-05-15,Conviction Recommended
+5551,9977,2026-05-31,Submitted
+5552,9978,2025-04-24,Conviction Recommended
+5553,9979,2024-08-13,Submitted
+5554,9980,2023-10-21,Pending
+5555,9981,2025-12-20,Submitted
+5556,9983,2026-02-04,Submitted
+5557,9984,2025-09-11,Pending
+5558,9986,2024-12-11,Conviction Recommended
+5559,9987,2026-10-16,Submitted
+5560,9988,2025-09-08,Pending
+5561,9989,2024-11-22,Submitted
+5562,9992,2024-08-15,Pending
+5563,9993,2025-03-13,Conviction Recommended
+5564,9994,2026-03-05,Pending
+5565,9995,2023-11-09,Submitted
+5566,9996,2026-03-27,Submitted
+5567,9999,2025-06-30,Submitted

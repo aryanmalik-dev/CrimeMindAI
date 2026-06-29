@@ -1,0 +1,9 @@
+from generators.lookup_generator import generate_lookup_tables
+from generators.police_generator import generate_police_tables
+from generators.case_generator import generate_case_tables
+from generators.relation_generator import generate_relation_tables
+
+generate_lookup_tables()
+generate_police_tables()
+generate_case_tables()
+generate_relation_tables()

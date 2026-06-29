@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { NavLink } from "react-router-dom";
 import { BarChart3, Bot, LayoutDashboard, Shield, X } from "lucide-react";
 
 const navigation = [
@@ -52,15 +52,22 @@ function Sidebar({ open, onClose }) {
 
         <nav className="flex flex-1 flex-col gap-2">
           {navigation.map(({ to, label, icon: Icon }) => (
-            <Link
+            <NavLink
               key={to}
               to={to}
               onClick={onClose}
-              className="group flex items-center gap-3 rounded-2xl px-4 py-3 text-sm font-medium text-slate-300 transition hover:bg-white/5 hover:text-white"
+              className={({ isActive }) =>
+                [
+                  "group flex items-center gap-3 rounded-2xl px-4 py-3 text-sm font-medium transition-all duration-200",
+                  isActive
+                    ? "border border-cyan-400/20 bg-cyan-400/10 text-cyan-100 shadow-[0_0_30px_rgba(34,211,238,0.12)]"
+                    : "text-slate-300 hover:-translate-y-0.5 hover:bg-white/5 hover:text-white",
+                ].join(" ")
+              }
             >
               <Icon className="h-4 w-4 text-slate-400 transition group-hover:text-cyan-300" />
               {label}
-            </Link>
+            </NavLink>
           ))}
         </nav>
 

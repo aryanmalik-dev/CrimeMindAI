@@ -1,0 +1,61 @@
+UnitID,UnitName,TypeID,ParentUnit,NationalityID,StateID,DistrictID,Active
+1,Bengaluru Urban PS 1,1,,1,1,1,1
+2,Bengaluru Urban PS 2,1,,1,1,1,1
+3,Bengaluru Urban PS 3,1,,1,1,1,1
+4,Bengaluru Rural PS 1,1,,1,1,2,1
+5,Bengaluru Rural PS 2,1,,1,1,2,1
+6,Bengaluru Rural PS 3,1,,1,1,2,1
+7,Mysuru PS 1,1,,1,1,3,1
+8,Mysuru PS 2,1,,1,1,3,1
+9,Mysuru PS 3,1,,1,1,3,1
+10,Mangaluru PS 1,1,,1,1,4,1
+11,Mangaluru PS 2,1,,1,1,4,1
+12,Mangaluru PS 3,1,,1,1,4,1
+13,Hubballi-Dharwad PS 1,1,,1,1,5,1
+14,Hubballi-Dharwad PS 2,1,,1,1,5,1
+15,Hubballi-Dharwad PS 3,1,,1,1,5,1
+16,Belagavi PS 1,1,,1,1,6,1
+17,Belagavi PS 2,1,,1,1,6,1
+18,Belagavi PS 3,1,,1,1,6,1
+19,Shivamogga PS 1,1,,1,1,7,1
+20,Shivamogga PS 2,1,,1,1,7,1
+21,Shivamogga PS 3,1,,1,1,7,1
+22,Tumakuru PS 1,1,,1,1,8,1
+23,Tumakuru PS 2,1,,1,1,8,1
+24,Tumakuru PS 3,1,,1,1,8,1
+25,Ballari PS 1,1,,1,1,9,1
+26,Ballari PS 2,1,,1,1,9,1
+27,Ballari PS 3,1,,1,1,9,1
+28,Kalaburagi PS 1,1,,1,1,10,1
+29,Kalaburagi PS 2,1,,1,1,10,1
+30,Kalaburagi PS 3,1,,1,1,10,1
+31,Raichur PS 1,1,,1,1,11,1
+32,Raichur PS 2,1,,1,1,11,1
+33,Raichur PS 3,1,,1,1,11,1
+34,Bidar PS 1,1,,1,1,12,1
+35,Bidar PS 2,1,,1,1,12,1
+36,Bidar PS 3,1,,1,1,12,1
+37,Koppal PS 1,1,,1,1,13,1
+38,Koppal PS 2,1,,1,1,13,1
+39,Koppal PS 3,1,,1,1,13,1
+40,Chikkamagaluru PS 1,1,,1,1,14,1
+41,Chikkamagaluru PS 2,1,,1,1,14,1
+42,Chikkamagaluru PS 3,1,,1,1,14,1
+43,Hassan PS 1,1,,1,1,15,1
+44,Hassan PS 2,1,,1,1,15,1
+45,Hassan PS 3,1,,1,1,15,1
+46,Mandya PS 1,1,,1,1,16,1
+47,Mandya PS 2,1,,1,1,16,1
+48,Mandya PS 3,1,,1,1,16,1
+49,Kodagu PS 1,1,,1,1,17,1
+50,Kodagu PS 2,1,,1,1,17,1
+51,Kodagu PS 3,1,,1,1,17,1
+52,Vijayapura PS 1,1,,1,1,18,1
+53,Vijayapura PS 2,1,,1,1,18,1
+54,Vijayapura PS 3,1,,1,1,18,1
+55,Davanagere PS 1,1,,1,1,19,1
+56,Davanagere PS 2,1,,1,1,19,1
+57,Davanagere PS 3,1,,1,1,19,1
+58,Udupi PS 1,1,,1,1,20,1
+59,Udupi PS 2,1,,1,1,20,1
+60,Udupi PS 3,1,,1,1,20,1
