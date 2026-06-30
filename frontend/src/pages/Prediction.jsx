@@ -1,3 +1,5 @@
+import { useEffect, useState } from "react";
+import { fetchPrediction } from "../services/predict";
 import Layout from "../components/Layout";
 import PageHeader from "../components/PageHeader";
 import StatCard from "../components/StatCard";
@@ -14,13 +16,6 @@ import {
   YAxis,
 } from "recharts";
 
-const kpis = [
-  { title: "High Risk Zones", value: "18", trend: "+4 new zones monitored", icon: Radar },
-  { title: "Predicted Crime Surge", value: "+12%", trend: "Up from prior forecast", icon: Flame },
-  { title: "Active Alerts", value: "6", trend: "2 urgent escalations", icon: AlertTriangle },
-  { title: "Risk Level", value: "High", trend: "Requires operational attention", icon: ShieldAlert },
-];
-
 const hotspots = [
   { name: "Bangalore East", level: "critical", top: "18%", left: "62%" },
   { name: "Mysore South", level: "high", top: "72%", left: "28%" },
@@ -35,13 +30,6 @@ const forecastData = [
   { month: "Oct", Theft: 125, Robbery: 73, Assault: 43 },
   { month: "Nov", Theft: 132, Robbery: 79, Assault: 44 },
   { month: "Dec", Theft: 141, Robbery: 84, Assault: 45 },
-];
-
-const intelligenceItems = [
-  { label: "Vehicle theft expected to rise in Whitefield", severity: "High" },
-  { label: "Robbery cases increasing in Bangalore East", severity: "High" },
-  { label: "Assault incidents stable in Mysore", severity: "Low" },
-  { label: "New hotspot cluster emerging near Electronic City", severity: "Medium" },
 ];
 
 const alertCards = [
@@ -70,6 +58,37 @@ function SeverityBadge({ label }) {
 }
 
 function Prediction() {
+  const [predictionData, setPredictionData] = useState(null);
+  const [loading, setLoading] = useState(true);
+  const [offenderId, setOffenderId] = useState(2426);
+  const intelligenceItems = predictionData
+    ? predictionData.reasons.map((reason) => ({
+        label: reason,
+        severity:
+          predictionData.risk_level === "HIGH"
+            ? "High"
+            : predictionData.risk_level === "MEDIUM"
+            ? "Medium"
+            : "Low",
+      }))
+    : [];
+  async function loadPrediction(id = offenderId) {
+    setLoading(true);
+
+    try {
+      const data = await fetchPrediction(id);
+      console.log(data);
+      setPredictionData(data);
+    } catch (err) {
+      console.error(err);
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  useEffect(() => {
+    loadPrediction(2426);
+  }, []);
   return (
     <Layout>
       <div className="space-y-6">
@@ -79,16 +98,62 @@ function Prediction() {
           subtitle="Predict crime hotspots and emerging threats using AI-powered analytics"
         />
 
+        <div className="flex gap-3">
+          <input
+            type="number"
+            value={offenderId}
+            onChange={(e) => setOffenderId(Number(e.target.value))}
+            placeholder="Enter offender ID"
+            className="rounded-xl border border-white/10 bg-slate-900 px-4 py-3 text-white"
+          />
+
+          <button
+            onClick={() => loadPrediction(offenderId)}
+            className="rounded-xl bg-cyan-500 px-6 py-3 font-medium text-black"
+          >
+            Predict
+          </button>
+        </div>
+
         <section className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
-          {kpis.map((item) => (
-            <StatCard
-              key={item.title}
-              title={item.title}
-              value={item.value}
-              icon={item.icon}
-              trend={item.trend}
-            />
-          ))}
+          {loading ? (
+            <div className="text-white">Loading...</div>
+          ) : (
+            [
+              {
+                title: "Risk Score",
+                value: predictionData?.risk_score ?? 0,
+                trend: "Calculated from network intelligence",
+                icon: Radar,
+              },
+              {
+                title: "Risk Level",
+                value: predictionData?.risk_level ?? "Unknown",
+                trend: "Threat classification",
+                icon: ShieldAlert,
+              },
+              {
+                title: "Reoffend %",
+                value: `${predictionData?.reoffend_probability ?? 0}%`,
+                trend: "Future risk probability",
+                icon: Flame,
+              },
+              {
+                title: "Offender ID",
+                value: predictionData?.offender_id ?? 0,
+                trend: "Currently analyzed",
+                icon: AlertTriangle,
+              },
+            ].map((item) => (
+              <StatCard
+                key={item.title}
+                title={item.title}
+                value={item.value}
+                icon={item.icon}
+                trend={item.trend}
+              />
+            ))
+          )}
         </section>
 
         <section className="grid gap-6 xl:grid-cols-[minmax(0,1.55fr)_minmax(340px,0.85fr)]">

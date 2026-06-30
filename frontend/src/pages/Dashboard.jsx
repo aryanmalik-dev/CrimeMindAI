@@ -1,3 +1,5 @@
+import { useEffect, useState } from "react";
+import { fetchDashboardAnalytics } from "../services/analytics";
 import Layout from "../components/Layout";
 import PageHeader from "../components/PageHeader";
 import StatCard from "../components/StatCard";
@@ -40,30 +42,50 @@ const crimeTrends = [
   { month: "Jul", incidents: 360 },
 ];
 
-const districtData = [
-  { district: "North", count: 92 },
-  { district: "Central", count: 128 },
-  { district: "South", count: 74 },
-  { district: "East", count: 143 },
-  { district: "West", count: 108 },
-];
 
-const categoryData = [
-  { name: "Fraud", value: 28, color: "#22d3ee" },
-  { name: "Theft", value: 22, color: "#818cf8" },
-  { name: "Violence", value: 18, color: "#fb7185" },
-  { name: "Cyber", value: 17, color: "#34d399" },
-  { name: "Narcotics", value: 15, color: "#fbbf24" },
-];
-
-const watchlist = [
-  "Suspicious activity cluster detected in Central district",
-  "Repeat offender linked to 3 active case files",
-  "Spike in vehicle thefts observed during late-night hours",
-  "Forensic review queued for high-priority fraud case",
-];
 
 function Dashboard() {
+  const [dashboardData, setDashboardData] = useState(null);
+  const [loading, setLoading] = useState(true);
+  const watchlist = dashboardData
+  ? [
+      `Arrest rate currently at ${dashboardData.arrest_rate}%`,
+      `${dashboardData.total_chargesheets} chargesheets filed`,
+      `${dashboardData.top_districts?.[0]?.district} showing highest crime activity`,
+      `${dashboardData.top_crimes?.[0]?.crime} is most reported crime`,
+    ]
+  : [];
+  const districtData = dashboardData?.top_districts?.map((d) => ({
+    district: d.district.length > 12 ? d.district.slice(0, 12) + "..." : d.district,
+    count: d.count,
+  })) || [];
+
+  const categoryData = dashboardData?.top_crimes?.map((c, index) => {
+    const colors = ["#22d3ee", "#818cf8", "#fb7185", "#34d399", "#fbbf24"];
+
+    return {
+      name: c.crime,
+      value: c.count,
+      color: colors[index % colors.length],
+    };
+  }) || [];
+
+  useEffect(() => {
+    async function loadDashboard() {
+      try {
+        const data = await fetchDashboardAnalytics();
+        console.log(data);
+        setDashboardData(data);
+      } catch (error) {
+        console.error("Dashboard fetch failed:", error);
+      } finally {
+        setLoading(false);
+      }
+    }
+
+    loadDashboard();
+  }, []);
+
   return (
     <Layout>
       <div className="space-y-6">
@@ -73,15 +95,44 @@ function Dashboard() {
         />
 
         <section className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
-          {kpis.map((item) => (
-            <StatCard
-              key={item.label}
-              title={item.label}
-              value={item.value}
-              icon={item.icon}
-              trend={`${item.delta} from last month`}
-            />
-          ))}
+            {loading ? (
+                <div className="text-white">Loading...</div>
+                ) : (
+                [
+                    {
+                    label: "Total Cases",
+                    value: dashboardData?.total_cases ?? 0,
+                    delta: `${dashboardData?.arrest_rate ?? 0}% arrest rate`,
+                    icon: Activity,
+                    },
+                    {
+                    label: "Total Accused",
+                    value: dashboardData?.total_accused ?? 0,
+                    delta: "Live records",
+                    icon: ShieldCheck,
+                    },
+                    {
+                    label: "Arrests",
+                    value: dashboardData?.total_arrests ?? 0,
+                    delta: "Total arrests",
+                    icon: BadgeAlert,
+                    },
+                    {
+                    label: "Chargesheets",
+                    value: dashboardData?.total_chargesheets ?? 0,
+                    delta: `${dashboardData?.chargesheet_rate ?? 0}% filing rate`,
+                    icon: AlertTriangle,
+                    },
+                ].map((item) => (
+                    <StatCard
+                        key={item.label}
+                        title={item.label}
+                        value={item.value}
+                        icon={item.icon}
+                        trend={item.delta}
+                    />
+                ))
+            )}
         </section>
 
         <section className="grid gap-6 xl:grid-cols-[2fr_1fr]">

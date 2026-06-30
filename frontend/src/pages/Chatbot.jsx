@@ -1,6 +1,7 @@
 import Layout from "../components/Layout";
 import PageHeader from "../components/PageHeader";
 import ChatMessage from "../components/ChatMessage";
+import { sendChatMessage } from "../services/chatbot";
 import { useMemo, useState } from "react";
 import { Paperclip, Mic, Send, Sparkles } from "lucide-react";
 
@@ -11,8 +12,6 @@ const suggestedPrompts = [
   "Analyze robbery trends in last 6 months",
 ];
 
-const mockAiResponse =
-  "Found 12 repeat offenders in Bangalore East.\n3 are linked to vehicle theft and robbery.\n2 suspects appear in more than 5 FIRs.";
 
 function Chatbot() {
   const [messages, setMessages] = useState([
@@ -32,37 +31,49 @@ function Chatbot() {
     setInput(prompt);
   }
 
-  function handleSend(event) {
+  async function handleSend(event) {
     event.preventDefault();
 
     const trimmedInput = input.trim();
-    if (!trimmedInput || loading) {
-      return;
-    }
+    if (!trimmedInput || loading) return;
 
     const userMessage = {
-      id: `user-${Date.now()}`,
-      role: "user",
-      content: trimmedInput,
-      time: "Just now",
+        id: `user-${Date.now()}`,
+        role: "user",
+        content: trimmedInput,
+        time: "Just now",
     };
 
     setMessages((currentMessages) => [...currentMessages, userMessage]);
     setInput("");
     setLoading(true);
 
-    window.setTimeout(() => {
-      setMessages((currentMessages) => [
+    try {
+        const response = await sendChatMessage(trimmedInput);
+
+        const aiMessage = {
+        id: `assistant-${Date.now()}`,
+        role: "assistant",
+        content: response.response || "No response received.",
+        time: "Just now",
+        };
+
+        setMessages((currentMessages) => [...currentMessages, aiMessage]);
+    } catch (error) {
+        console.error("Chatbot error:", error);
+
+        setMessages((currentMessages) => [
         ...currentMessages,
         {
-          id: `assistant-${Date.now()}`,
-          role: "assistant",
-          content: mockAiResponse,
-          time: "Just now",
+            id: `assistant-error-${Date.now()}`,
+            role: "assistant",
+            content: "Backend connection failed.",
+            time: "Just now",
         },
-      ]);
-      setLoading(false);
-    }, 900);
+        ]);
+    } finally {
+        setLoading(false);
+    }
   }
 
   return (
