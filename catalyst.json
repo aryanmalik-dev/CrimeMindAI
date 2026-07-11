@@ -1,0 +1,24 @@
+{
+  "appsail": [
+    {
+      "source": "docker://crimemindai-backend:latest",
+      "name": "crimemindai-backend"
+    }
+  ],
+  "slate": [
+    {
+      "name": "crimemindai-slate",
+      "source": "C:\\Users\\utkar\\Desktop\\Projects\\CrimeMindAI\\crimemindai-slate"
+    }
+  ],
+  "functions": {
+    "targets": [
+      "chatbot_proxy"
+    ],
+    "ignore": [],
+    "source": "functions"
+  },
+  "apig": {
+    "enabled": true
+  }
+}

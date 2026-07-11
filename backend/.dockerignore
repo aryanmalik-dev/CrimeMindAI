@@ -1,0 +1,7 @@
+.venv
+functions
+scripts
+__pycache__
+*.pyc
+*.pyo
+.git

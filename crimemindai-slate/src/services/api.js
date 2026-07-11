@@ -9,21 +9,27 @@ function buildUrl(baseUrl, path) {
 }
 
 async function request(path, options = {}) {
+  const method = options.method || "GET";
+
+  const headers = {
+    ...(options.headers ?? {}),
+  };
+
+  if (method !== "GET" && !headers["Content-Type"]) {
+    headers["Content-Type"] = "text/plain";
+  }
+
   const response = await fetch(buildUrl(API_BASE_URL, path), {
-    headers: {
-      "Content-Type": "application/json",
-      ...(options.headers ?? {}),
-    },
     ...options,
+    headers,
   });
 
   if (!response.ok) {
-    const error = new Error(`Request failed with status ${response.status}`);
-    error.status = response.status;
-    throw error;
+    throw new Error(`Request failed with status ${response.status}`);
   }
 
   const contentType = response.headers.get("content-type") ?? "";
+
   if (contentType.includes("application/json")) {
     return response.json();
   }

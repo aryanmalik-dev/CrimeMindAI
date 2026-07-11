@@ -1,15 +1,11 @@
 from fastapi import APIRouter
-from pydantic import BaseModel
+from fastapi import APIRouter, Request
 from app.services.chat_service import process_query
+
 
 router = APIRouter()
 
-
-class ChatRequest(BaseModel):
-    message: str
-    context: dict = {}
-
-
 @router.post("/message")
-def chatbot_message(req: ChatRequest):
-    return process_query(req.message)
+async def chatbot_message(request: Request):
+    message = (await request.body()).decode("utf-8")
+    return process_query(message)
